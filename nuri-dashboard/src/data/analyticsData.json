@@ -1,0 +1,7326 @@
+{
+  "meta": {
+    "sourceFile": "Sales_transactions_2022_2025.csv",
+    "rawRows": 18045,
+    "cleanRows": 18000,
+    "duplicatesRemoved": 45,
+    "dateMin": "2022-01-01",
+    "dateMax": "2025-12-31",
+    "categories": [
+      "Furniture",
+      "Electronics",
+      "Office Supplies",
+      "Appliances"
+    ],
+    "segments": [
+      "Consumer",
+      "Corporate",
+      "New Customer",
+      "Premium",
+      "Returning Customer",
+      "Small Business"
+    ]
+  },
+  "overview": {
+    "all": {
+      "salesRaw": 8234090.6,
+      "profitRaw": 1645439.4,
+      "sales": "$8.23M",
+      "profit": "+$1.65M",
+      "margin": "19.98%",
+      "volume": "18,000",
+      "quarters": [
+        {
+          "q": "Q1 22",
+          "rev": 0.3607,
+          "prof": 0.0782,
+          "revRaw": 360742.91,
+          "profRaw": 78241.57
+        },
+        {
+          "q": "Q2 22",
+          "rev": 0.5032,
+          "prof": 0.1069,
+          "revRaw": 503231.43,
+          "profRaw": 106888.27
+        },
+        {
+          "q": "Q3 22",
+          "rev": 0.4754,
+          "prof": 0.1101,
+          "revRaw": 475399.25,
+          "profRaw": 110140.33
+        },
+        {
+          "q": "Q4 22",
+          "rev": 0.6693,
+          "prof": 0.1113,
+          "revRaw": 669269.95,
+          "profRaw": 111306.47
+        },
+        {
+          "q": "Q1 23",
+          "rev": 0.427,
+          "prof": 0.0902,
+          "revRaw": 427002.44,
+          "profRaw": 90209.73
+        },
+        {
+          "q": "Q2 23",
+          "rev": 0.5016,
+          "prof": 0.1045,
+          "revRaw": 501634.53,
+          "profRaw": 104508.97
+        },
+        {
+          "q": "Q3 23",
+          "rev": 0.4409,
+          "prof": 0.101,
+          "revRaw": 440898.68,
+          "profRaw": 101040.71
+        },
+        {
+          "q": "Q4 23",
+          "rev": 0.6518,
+          "prof": 0.1055,
+          "revRaw": 651817.23,
+          "profRaw": 105499.6
+        },
+        {
+          "q": "Q1 24",
+          "rev": 0.4046,
+          "prof": 0.0854,
+          "revRaw": 404629.16,
+          "profRaw": 85448.39
+        },
+        {
+          "q": "Q2 24",
+          "rev": 0.4225,
+          "prof": 0.0907,
+          "revRaw": 422519.38,
+          "profRaw": 90655.64
+        },
+        {
+          "q": "Q3 24",
+          "rev": 0.458,
+          "prof": 0.1071,
+          "revRaw": 457954.73,
+          "profRaw": 107120.81
+        },
+        {
+          "q": "Q4 24",
+          "rev": 0.6201,
+          "prof": 0.0996,
+          "revRaw": 620104.41,
+          "profRaw": 99574.56
+        },
+        {
+          "q": "Q1 25",
+          "rev": 0.518,
+          "prof": 0.1116,
+          "revRaw": 517970.18,
+          "profRaw": 111560.59
+        },
+        {
+          "q": "Q2 25",
+          "rev": 0.5197,
+          "prof": 0.1097,
+          "revRaw": 519736.11,
+          "profRaw": 109730.65
+        },
+        {
+          "q": "Q3 25",
+          "rev": 0.5048,
+          "prof": 0.1159,
+          "revRaw": 504835.03,
+          "profRaw": 115921.65
+        },
+        {
+          "q": "Q4 25",
+          "rev": 0.7563,
+          "prof": 0.1176,
+          "revRaw": 756345.18,
+          "profRaw": 117591.46
+        }
+      ],
+      "regions": [
+        {
+          "name": "England",
+          "amount": 1.3269,
+          "amountRaw": 1326891.54,
+          "profit": 0.2698,
+          "profitRaw": 269790.34,
+          "margin": 20.33
+        },
+        {
+          "name": "Northeast",
+          "amount": 1.0067,
+          "amountRaw": 1006729.1,
+          "profit": 0.2004,
+          "profitRaw": 200433.45,
+          "margin": 19.91
+        },
+        {
+          "name": "West",
+          "amount": 0.9923,
+          "amountRaw": 992310.33,
+          "profit": 0.201,
+          "profitRaw": 200950.05,
+          "margin": 20.25
+        },
+        {
+          "name": "South",
+          "amount": 0.7603,
+          "amountRaw": 760346.85,
+          "profit": 0.1545,
+          "profitRaw": 154539.86,
+          "margin": 20.32
+        },
+        {
+          "name": "Midwest",
+          "amount": 0.7405,
+          "amountRaw": 740473.12,
+          "profit": 0.1427,
+          "profitRaw": 142699.05,
+          "margin": 19.27
+        },
+        {
+          "name": "Île-de-France",
+          "amount": 0.7257,
+          "amountRaw": 725734.88,
+          "profit": 0.1447,
+          "profitRaw": 144662.55,
+          "margin": 19.93
+        },
+        {
+          "name": "Ontario",
+          "amount": 0.6828,
+          "amountRaw": 682772.22,
+          "profit": 0.1352,
+          "profitRaw": 135187.48,
+          "margin": 19.8
+        },
+        {
+          "name": "Bavaria",
+          "amount": 0.5838,
+          "amountRaw": 583796.46,
+          "profit": 0.1139,
+          "profitRaw": 113943.02,
+          "margin": 19.52
+        },
+        {
+          "name": "British Columbia",
+          "amount": 0.5156,
+          "amountRaw": 515617.56,
+          "profit": 0.1053,
+          "profitRaw": 105341.13,
+          "margin": 20.43
+        },
+        {
+          "name": "New South Wales",
+          "amount": 0.5129,
+          "amountRaw": 512876.23,
+          "profit": 0.101,
+          "profitRaw": 101048.71,
+          "margin": 19.7
+        },
+        {
+          "name": "North Rhine-Westphalia",
+          "amount": 0.3801,
+          "amountRaw": 380085.19,
+          "profit": 0.0752,
+          "profitRaw": 75226.93,
+          "margin": 19.79
+        },
+        {
+          "name": "North East",
+          "amount": 0.004,
+          "amountRaw": 4026.4,
+          "profit": 0.001,
+          "profitRaw": 977.83,
+          "margin": 24.29
+        },
+        {
+          "name": "NRW",
+          "amount": 0.0013,
+          "amountRaw": 1310.35,
+          "profit": 0.0004,
+          "profitRaw": 373.9,
+          "margin": 28.53
+        },
+        {
+          "name": "British columbia",
+          "amount": 0.0011,
+          "amountRaw": 1120.37,
+          "profit": 0.0003,
+          "profitRaw": 265.1,
+          "margin": 23.66
+        }
+      ],
+      "channels": [
+        {
+          "name": "Online",
+          "value": 3112092.21,
+          "pct": 37.8,
+          "val": "$3.11M",
+          "profit": "$629.8K",
+          "color": "#4B3587"
+        },
+        {
+          "name": "Retail Store",
+          "value": 2449189.44,
+          "pct": 29.7,
+          "val": "$2.45M",
+          "profit": "$487.4K",
+          "color": "#6650A3"
+        },
+        {
+          "name": "B2B Portal",
+          "value": 2121499.06,
+          "pct": 25.8,
+          "val": "$2.12M",
+          "profit": "$419.8K",
+          "color": "#9983DA"
+        },
+        {
+          "name": "Phone Order",
+          "value": 551309.89,
+          "pct": 6.7,
+          "val": "$551.3K",
+          "profit": "$108.4K",
+          "color": "#CEBDFF"
+        }
+      ]
+    },
+    "2025": {
+      "salesRaw": 2298886.5,
+      "profitRaw": 454804.35,
+      "sales": "$2.30M",
+      "profit": "+$454.8K",
+      "margin": "19.78%",
+      "volume": "4,969",
+      "quarters": [
+        {
+          "q": "Q1 25",
+          "rev": 0.518,
+          "prof": 0.1116,
+          "revRaw": 517970.18,
+          "profRaw": 111560.59
+        },
+        {
+          "q": "Q2 25",
+          "rev": 0.5197,
+          "prof": 0.1097,
+          "revRaw": 519736.11,
+          "profRaw": 109730.65
+        },
+        {
+          "q": "Q3 25",
+          "rev": 0.5048,
+          "prof": 0.1159,
+          "revRaw": 504835.03,
+          "profRaw": 115921.65
+        },
+        {
+          "q": "Q4 25",
+          "rev": 0.7563,
+          "prof": 0.1176,
+          "revRaw": 756345.18,
+          "profRaw": 117591.46
+        }
+      ],
+      "regions": [
+        {
+          "name": "England",
+          "amount": 0.3549,
+          "amountRaw": 354930.74,
+          "profit": 0.0742,
+          "profitRaw": 74207.55,
+          "margin": 20.91
+        },
+        {
+          "name": "Northeast",
+          "amount": 0.2976,
+          "amountRaw": 297550.54,
+          "profit": 0.0561,
+          "profitRaw": 56075.35,
+          "margin": 18.85
+        },
+        {
+          "name": "West",
+          "amount": 0.2774,
+          "amountRaw": 277447.53,
+          "profit": 0.054,
+          "profitRaw": 53968.21,
+          "margin": 19.45
+        },
+        {
+          "name": "South",
+          "amount": 0.2187,
+          "amountRaw": 218650.39,
+          "profit": 0.0443,
+          "profitRaw": 44263.13,
+          "margin": 20.24
+        },
+        {
+          "name": "Midwest",
+          "amount": 0.2102,
+          "amountRaw": 210182.24,
+          "profit": 0.04,
+          "profitRaw": 40010.56,
+          "margin": 19.04
+        },
+        {
+          "name": "Île-de-France",
+          "amount": 0.2092,
+          "amountRaw": 209180.87,
+          "profit": 0.0413,
+          "profitRaw": 41348.96,
+          "margin": 19.77
+        },
+        {
+          "name": "Bavaria",
+          "amount": 0.1769,
+          "amountRaw": 176854.07,
+          "profit": 0.033,
+          "profitRaw": 32957.29,
+          "margin": 18.64
+        },
+        {
+          "name": "Ontario",
+          "amount": 0.1636,
+          "amountRaw": 163595.69,
+          "profit": 0.0343,
+          "profitRaw": 34258.52,
+          "margin": 20.94
+        },
+        {
+          "name": "British Columbia",
+          "amount": 0.1449,
+          "amountRaw": 144856.32,
+          "profit": 0.0279,
+          "profitRaw": 27884.6,
+          "margin": 19.25
+        },
+        {
+          "name": "New South Wales",
+          "amount": 0.1313,
+          "amountRaw": 131317.72,
+          "profit": 0.0262,
+          "profitRaw": 26194.28,
+          "margin": 19.95
+        },
+        {
+          "name": "North Rhine-Westphalia",
+          "amount": 0.1129,
+          "amountRaw": 112948.79,
+          "profit": 0.0233,
+          "profitRaw": 23282.21,
+          "margin": 20.61
+        },
+        {
+          "name": "North East",
+          "amount": 0.0009,
+          "amountRaw": 918.45,
+          "profit": 0.0002,
+          "profitRaw": 216.39,
+          "margin": 23.56
+        },
+        {
+          "name": "NRW",
+          "amount": 0.0003,
+          "amountRaw": 266.47,
+          "profit": 0.0001,
+          "profitRaw": 75.8,
+          "margin": 28.45
+        },
+        {
+          "name": "British columbia",
+          "amount": 0.0002,
+          "amountRaw": 186.68,
+          "profit": 0.0001,
+          "profitRaw": 61.5,
+          "margin": 32.94
+        }
+      ],
+      "channels": [
+        {
+          "name": "Online",
+          "value": 852441.19,
+          "pct": 37.1,
+          "val": "$852.4K",
+          "profit": "$173.3K",
+          "color": "#4B3587"
+        },
+        {
+          "name": "Retail Store",
+          "value": 698147.99,
+          "pct": 30.4,
+          "val": "$698.1K",
+          "profit": "$138.1K",
+          "color": "#6650A3"
+        },
+        {
+          "name": "B2B Portal",
+          "value": 595159.37,
+          "pct": 25.9,
+          "val": "$595.2K",
+          "profit": "$113.2K",
+          "color": "#9983DA"
+        },
+        {
+          "name": "Phone Order",
+          "value": 153137.95,
+          "pct": 6.7,
+          "val": "$153.1K",
+          "profit": "$30.3K",
+          "color": "#CEBDFF"
+        }
+      ]
+    },
+    "2024": {
+      "salesRaw": 1905207.68,
+      "profitRaw": 382799.4,
+      "sales": "$1.91M",
+      "profit": "+$382.8K",
+      "margin": "20.09%",
+      "volume": "4,345",
+      "quarters": [
+        {
+          "q": "Q1 24",
+          "rev": 0.4046,
+          "prof": 0.0854,
+          "revRaw": 404629.16,
+          "profRaw": 85448.39
+        },
+        {
+          "q": "Q2 24",
+          "rev": 0.4225,
+          "prof": 0.0907,
+          "revRaw": 422519.38,
+          "profRaw": 90655.64
+        },
+        {
+          "q": "Q3 24",
+          "rev": 0.458,
+          "prof": 0.1071,
+          "revRaw": 457954.73,
+          "profRaw": 107120.81
+        },
+        {
+          "q": "Q4 24",
+          "rev": 0.6201,
+          "prof": 0.0996,
+          "revRaw": 620104.41,
+          "profRaw": 99574.56
+        }
+      ],
+      "regions": [
+        {
+          "name": "England",
+          "amount": 0.278,
+          "amountRaw": 278026.19,
+          "profit": 0.0565,
+          "profitRaw": 56498.52,
+          "margin": 20.32
+        },
+        {
+          "name": "West",
+          "amount": 0.2393,
+          "amountRaw": 239294.59,
+          "profit": 0.0488,
+          "profitRaw": 48814.3,
+          "margin": 20.4
+        },
+        {
+          "name": "Northeast",
+          "amount": 0.2286,
+          "amountRaw": 228593.24,
+          "profit": 0.0475,
+          "profitRaw": 47492.28,
+          "margin": 20.78
+        },
+        {
+          "name": "South",
+          "amount": 0.2006,
+          "amountRaw": 200563.83,
+          "profit": 0.0433,
+          "profitRaw": 43295.85,
+          "margin": 21.59
+        },
+        {
+          "name": "Île-de-France",
+          "amount": 0.1912,
+          "amountRaw": 191214.86,
+          "profit": 0.0358,
+          "profitRaw": 35768.52,
+          "margin": 18.71
+        },
+        {
+          "name": "Midwest",
+          "amount": 0.176,
+          "amountRaw": 175950.21,
+          "profit": 0.0326,
+          "profitRaw": 32564.25,
+          "margin": 18.51
+        },
+        {
+          "name": "Ontario",
+          "amount": 0.1644,
+          "amountRaw": 164439.24,
+          "profit": 0.0318,
+          "profitRaw": 31787.22,
+          "margin": 19.33
+        },
+        {
+          "name": "New South Wales",
+          "amount": 0.1244,
+          "amountRaw": 124442.78,
+          "profit": 0.0245,
+          "profitRaw": 24521.2,
+          "margin": 19.7
+        },
+        {
+          "name": "Bavaria",
+          "amount": 0.119,
+          "amountRaw": 118988.31,
+          "profit": 0.0251,
+          "profitRaw": 25140.24,
+          "margin": 21.13
+        },
+        {
+          "name": "British Columbia",
+          "amount": 0.1065,
+          "amountRaw": 106492.8,
+          "profit": 0.0219,
+          "profitRaw": 21928.15,
+          "margin": 20.59
+        },
+        {
+          "name": "North Rhine-Westphalia",
+          "amount": 0.0747,
+          "amountRaw": 74714.68,
+          "profit": 0.0144,
+          "profitRaw": 14445.06,
+          "margin": 19.33
+        },
+        {
+          "name": "North East",
+          "amount": 0.0023,
+          "amountRaw": 2308.65,
+          "profit": 0.0005,
+          "profitRaw": 506.1,
+          "margin": 21.92
+        },
+        {
+          "name": "British columbia",
+          "amount": 0.0002,
+          "amountRaw": 178.3,
+          "profit": 0.0,
+          "profitRaw": 37.71,
+          "margin": 21.15
+        }
+      ],
+      "channels": [
+        {
+          "name": "Online",
+          "value": 740997.99,
+          "pct": 38.9,
+          "val": "$741.0K",
+          "profit": "$152.9K",
+          "color": "#4B3587"
+        },
+        {
+          "name": "Retail Store",
+          "value": 548162.45,
+          "pct": 28.8,
+          "val": "$548.2K",
+          "profit": "$110.0K",
+          "color": "#6650A3"
+        },
+        {
+          "name": "B2B Portal",
+          "value": 478384.54,
+          "pct": 25.1,
+          "val": "$478.4K",
+          "profit": "$93.2K",
+          "color": "#9983DA"
+        },
+        {
+          "name": "Phone Order",
+          "value": 137662.7,
+          "pct": 7.2,
+          "val": "$137.7K",
+          "profit": "$26.7K",
+          "color": "#CEBDFF"
+        }
+      ]
+    },
+    "2023": {
+      "salesRaw": 2021352.88,
+      "profitRaw": 401259.01,
+      "sales": "$2.02M",
+      "profit": "+$401.3K",
+      "margin": "19.85%",
+      "volume": "4,599",
+      "quarters": [
+        {
+          "q": "Q1 23",
+          "rev": 0.427,
+          "prof": 0.0902,
+          "revRaw": 427002.44,
+          "profRaw": 90209.73
+        },
+        {
+          "q": "Q2 23",
+          "rev": 0.5016,
+          "prof": 0.1045,
+          "revRaw": 501634.53,
+          "profRaw": 104508.97
+        },
+        {
+          "q": "Q3 23",
+          "rev": 0.4409,
+          "prof": 0.101,
+          "revRaw": 440898.68,
+          "profRaw": 101040.71
+        },
+        {
+          "q": "Q4 23",
+          "rev": 0.6518,
+          "prof": 0.1055,
+          "revRaw": 651817.23,
+          "profRaw": 105499.6
+        }
+      ],
+      "regions": [
+        {
+          "name": "England",
+          "amount": 0.3197,
+          "amountRaw": 319738.59,
+          "profit": 0.0646,
+          "profitRaw": 64610.27,
+          "margin": 20.21
+        },
+        {
+          "name": "Northeast",
+          "amount": 0.2482,
+          "amountRaw": 248193.06,
+          "profit": 0.049,
+          "profitRaw": 48990.41,
+          "margin": 19.74
+        },
+        {
+          "name": "West",
+          "amount": 0.2237,
+          "amountRaw": 223748.92,
+          "profit": 0.0454,
+          "profitRaw": 45441.13,
+          "margin": 20.31
+        },
+        {
+          "name": "Midwest",
+          "amount": 0.1924,
+          "amountRaw": 192361.42,
+          "profit": 0.0371,
+          "profitRaw": 37090.8,
+          "margin": 19.28
+        },
+        {
+          "name": "Île-de-France",
+          "amount": 0.1869,
+          "amountRaw": 186862.1,
+          "profit": 0.0385,
+          "profitRaw": 38533.01,
+          "margin": 20.62
+        },
+        {
+          "name": "Ontario",
+          "amount": 0.1704,
+          "amountRaw": 170380.73,
+          "profit": 0.0328,
+          "profitRaw": 32806.41,
+          "margin": 19.25
+        },
+        {
+          "name": "South",
+          "amount": 0.1661,
+          "amountRaw": 166073.37,
+          "profit": 0.0327,
+          "profitRaw": 32712.3,
+          "margin": 19.7
+        },
+        {
+          "name": "Bavaria",
+          "amount": 0.1565,
+          "amountRaw": 156493.55,
+          "profit": 0.0301,
+          "profitRaw": 30114.81,
+          "margin": 19.24
+        },
+        {
+          "name": "British Columbia",
+          "amount": 0.141,
+          "amountRaw": 141008.98,
+          "profit": 0.03,
+          "profitRaw": 29961.48,
+          "margin": 21.25
+        },
+        {
+          "name": "New South Wales",
+          "amount": 0.1277,
+          "amountRaw": 127660.9,
+          "profit": 0.0246,
+          "profitRaw": 24581.4,
+          "margin": 19.26
+        },
+        {
+          "name": "North Rhine-Westphalia",
+          "amount": 0.0873,
+          "amountRaw": 87307.64,
+          "profit": 0.016,
+          "profitRaw": 16012.8,
+          "margin": 18.34
+        },
+        {
+          "name": "British columbia",
+          "amount": 0.0006,
+          "amountRaw": 644.68,
+          "profit": 0.0001,
+          "profitRaw": 129.01,
+          "margin": 20.01
+        },
+        {
+          "name": "North East",
+          "amount": 0.0006,
+          "amountRaw": 571.92,
+          "profit": 0.0002,
+          "profitRaw": 173.9,
+          "margin": 30.41
+        },
+        {
+          "name": "NRW",
+          "amount": 0.0003,
+          "amountRaw": 307.02,
+          "profit": 0.0001,
+          "profitRaw": 101.28,
+          "margin": 32.99
+        }
+      ],
+      "channels": [
+        {
+          "name": "Online",
+          "value": 761171.22,
+          "pct": 37.7,
+          "val": "$761.2K",
+          "profit": "$154.7K",
+          "color": "#4B3587"
+        },
+        {
+          "name": "Retail Store",
+          "value": 622219.53,
+          "pct": 30.8,
+          "val": "$622.2K",
+          "profit": "$122.6K",
+          "color": "#6650A3"
+        },
+        {
+          "name": "B2B Portal",
+          "value": 501495.27,
+          "pct": 24.8,
+          "val": "$501.5K",
+          "profit": "$97.4K",
+          "color": "#9983DA"
+        },
+        {
+          "name": "Phone Order",
+          "value": 136466.86,
+          "pct": 6.8,
+          "val": "$136.5K",
+          "profit": "$26.6K",
+          "color": "#CEBDFF"
+        }
+      ]
+    },
+    "2022": {
+      "salesRaw": 2008643.54,
+      "profitRaw": 406576.64,
+      "sales": "$2.01M",
+      "profit": "+$406.6K",
+      "margin": "20.24%",
+      "volume": "4,087",
+      "quarters": [
+        {
+          "q": "Q1 22",
+          "rev": 0.3607,
+          "prof": 0.0782,
+          "revRaw": 360742.91,
+          "profRaw": 78241.57
+        },
+        {
+          "q": "Q2 22",
+          "rev": 0.5032,
+          "prof": 0.1069,
+          "revRaw": 503231.43,
+          "profRaw": 106888.27
+        },
+        {
+          "q": "Q3 22",
+          "rev": 0.4754,
+          "prof": 0.1101,
+          "revRaw": 475399.25,
+          "profRaw": 110140.33
+        },
+        {
+          "q": "Q4 22",
+          "rev": 0.6693,
+          "prof": 0.1113,
+          "revRaw": 669269.95,
+          "profRaw": 111306.47
+        }
+      ],
+      "regions": [
+        {
+          "name": "England",
+          "amount": 0.3742,
+          "amountRaw": 374196.02,
+          "profit": 0.0745,
+          "profitRaw": 74474.0,
+          "margin": 19.9
+        },
+        {
+          "name": "West",
+          "amount": 0.2518,
+          "amountRaw": 251819.29,
+          "profit": 0.0527,
+          "profitRaw": 52726.41,
+          "margin": 20.94
+        },
+        {
+          "name": "Northeast",
+          "amount": 0.2324,
+          "amountRaw": 232392.26,
+          "profit": 0.0479,
+          "profitRaw": 47875.41,
+          "margin": 20.6
+        },
+        {
+          "name": "Ontario",
+          "amount": 0.1844,
+          "amountRaw": 184356.56,
+          "profit": 0.0363,
+          "profitRaw": 36335.33,
+          "margin": 19.71
+        },
+        {
+          "name": "South",
+          "amount": 0.1751,
+          "amountRaw": 175059.26,
+          "profit": 0.0343,
+          "profitRaw": 34268.58,
+          "margin": 19.58
+        },
+        {
+          "name": "Midwest",
+          "amount": 0.162,
+          "amountRaw": 161979.25,
+          "profit": 0.033,
+          "profitRaw": 33033.44,
+          "margin": 20.39
+        },
+        {
+          "name": "Île-de-France",
+          "amount": 0.1385,
+          "amountRaw": 138477.05,
+          "profit": 0.029,
+          "profitRaw": 29012.06,
+          "margin": 20.95
+        },
+        {
+          "name": "Bavaria",
+          "amount": 0.1315,
+          "amountRaw": 131460.53,
+          "profit": 0.0257,
+          "profitRaw": 25730.68,
+          "margin": 19.57
+        },
+        {
+          "name": "New South Wales",
+          "amount": 0.1295,
+          "amountRaw": 129454.83,
+          "profit": 0.0258,
+          "profitRaw": 25751.83,
+          "margin": 19.89
+        },
+        {
+          "name": "British Columbia",
+          "amount": 0.1233,
+          "amountRaw": 123259.46,
+          "profit": 0.0256,
+          "profitRaw": 25566.9,
+          "margin": 20.74
+        },
+        {
+          "name": "North Rhine-Westphalia",
+          "amount": 0.1051,
+          "amountRaw": 105114.08,
+          "profit": 0.0215,
+          "profitRaw": 21486.86,
+          "margin": 20.44
+        },
+        {
+          "name": "NRW",
+          "amount": 0.0007,
+          "amountRaw": 736.86,
+          "profit": 0.0002,
+          "profitRaw": 196.82,
+          "margin": 26.71
+        },
+        {
+          "name": "North East",
+          "amount": 0.0002,
+          "amountRaw": 227.38,
+          "profit": 0.0001,
+          "profitRaw": 81.44,
+          "margin": 35.82
+        },
+        {
+          "name": "British columbia",
+          "amount": 0.0001,
+          "amountRaw": 110.71,
+          "profit": 0.0,
+          "profitRaw": 36.88,
+          "margin": 33.31
+        }
+      ],
+      "channels": [
+        {
+          "name": "Online",
+          "value": 757481.81,
+          "pct": 37.7,
+          "val": "$757.5K",
+          "profit": "$149.0K",
+          "color": "#4B3587"
+        },
+        {
+          "name": "Retail Store",
+          "value": 580659.47,
+          "pct": 28.9,
+          "val": "$580.7K",
+          "profit": "$116.8K",
+          "color": "#6650A3"
+        },
+        {
+          "name": "B2B Portal",
+          "value": 546459.88,
+          "pct": 27.2,
+          "val": "$546.5K",
+          "profit": "$116.0K",
+          "color": "#9983DA"
+        },
+        {
+          "name": "Phone Order",
+          "value": 124042.38,
+          "pct": 6.2,
+          "val": "$124.0K",
+          "profit": "$24.8K",
+          "color": "#CEBDFF"
+        }
+      ]
+    }
+  },
+  "products": {
+    "all": {
+      "topCat": "Electronics ($952.1K)",
+      "topCatSub": "Avg Margin 24.3% • Sales $4.92M",
+      "returnRate": "10.41%",
+      "delivery": "2.3 Hari",
+      "heatmap": [
+        {
+          "id": "Furniture",
+          "data": [
+            {
+              "x": "Q1",
+              "y": 27.1
+            },
+            {
+              "x": "Q2",
+              "y": 27.29
+            },
+            {
+              "x": "Q3",
+              "y": 29.44
+            },
+            {
+              "x": "Q4",
+              "y": 21.96
+            }
+          ]
+        },
+        {
+          "id": "Electronics",
+          "data": [
+            {
+              "x": "Q1",
+              "y": 25.81
+            },
+            {
+              "x": "Q2",
+              "y": 25.54
+            },
+            {
+              "x": "Q3",
+              "y": 27.15
+            },
+            {
+              "x": "Q4",
+              "y": 20.49
+            }
+          ]
+        },
+        {
+          "id": "Office Supplies",
+          "data": [
+            {
+              "x": "Q1",
+              "y": 24.39
+            },
+            {
+              "x": "Q2",
+              "y": 25.4
+            },
+            {
+              "x": "Q3",
+              "y": 26.93
+            },
+            {
+              "x": "Q4",
+              "y": 19.58
+            }
+          ]
+        },
+        {
+          "id": "Appliances",
+          "data": [
+            {
+              "x": "Q1",
+              "y": 24.64
+            },
+            {
+              "x": "Q2",
+              "y": 24.58
+            },
+            {
+              "x": "Q3",
+              "y": 26.05
+            },
+            {
+              "x": "Q4",
+              "y": 18.6
+            }
+          ]
+        }
+      ],
+      "returns": [
+        {
+          "cat": "Appliances",
+          "notRet": 1747,
+          "ret": 238,
+          "rate": 11.99,
+          "reasons": [
+            {
+              "reason": "Defective",
+              "count": 51
+            },
+            {
+              "reason": "Other",
+              "count": 44
+            },
+            {
+              "reason": "Wrong Item",
+              "count": 38
+            },
+            {
+              "reason": "Late Delivery",
+              "count": 38
+            }
+          ]
+        },
+        {
+          "cat": "Electronics",
+          "notRet": 7339,
+          "ret": 849,
+          "rate": 10.37,
+          "reasons": [
+            {
+              "reason": "Wrong Item",
+              "count": 154
+            },
+            {
+              "reason": "Late Delivery",
+              "count": 153
+            },
+            {
+              "reason": "Changed Mind",
+              "count": 142
+            },
+            {
+              "reason": "Other",
+              "count": 137
+            }
+          ]
+        },
+        {
+          "cat": "Furniture",
+          "notRet": 2966,
+          "ret": 337,
+          "rate": 10.2,
+          "reasons": [
+            {
+              "reason": "Damaged",
+              "count": 69
+            },
+            {
+              "reason": "Late Delivery",
+              "count": 61
+            },
+            {
+              "reason": "Other",
+              "count": 58
+            },
+            {
+              "reason": "Defective",
+              "count": 55
+            }
+          ]
+        },
+        {
+          "cat": "Office Supplies",
+          "notRet": 4075,
+          "ret": 449,
+          "rate": 9.92,
+          "reasons": [
+            {
+              "reason": "Wrong Item",
+              "count": 82
+            },
+            {
+              "reason": "Damaged",
+              "count": 82
+            },
+            {
+              "reason": "Late Delivery",
+              "count": 79
+            },
+            {
+              "reason": "Other",
+              "count": 72
+            }
+          ]
+        }
+      ],
+      "products": [
+        {
+          "sku": "P001",
+          "name": "AeroBook 14 Laptop",
+          "category": "Electronics",
+          "unitPrice": 897.54,
+          "unitsSold": 1638,
+          "sales": 1382381.54,
+          "margin": 16.7,
+          "inventory": 70,
+          "returnRate": 11.6,
+          "returnStatus": "Pantau"
+        },
+        {
+          "sku": "P002",
+          "name": "ProBook 16 Laptop",
+          "category": "Electronics",
+          "unitPrice": 1302.54,
+          "unitsSold": 1111,
+          "sales": 1346439.33,
+          "margin": 18.5,
+          "inventory": 70,
+          "returnRate": 7.6,
+          "returnStatus": "Normal"
+        },
+        {
+          "sku": "P003",
+          "name": "EdgeTab 11 Tablet",
+          "category": "Electronics",
+          "unitPrice": 498.54,
+          "unitsSold": 1439,
+          "sales": 675690.83,
+          "margin": 14.4,
+          "inventory": 70,
+          "returnRate": 11.9,
+          "returnStatus": "Pantau"
+        },
+        {
+          "sku": "P010",
+          "name": "Standing Desk",
+          "category": "Furniture",
+          "unitPrice": 700.77,
+          "unitsSold": 894,
+          "sales": 588721.39,
+          "margin": 19.9,
+          "inventory": 71,
+          "returnRate": 12.2,
+          "returnStatus": "Tinggi"
+        },
+        {
+          "sku": "P011",
+          "name": "Meeting Table",
+          "category": "Furniture",
+          "unitPrice": 901.4,
+          "unitsSold": 623,
+          "sales": 530253.01,
+          "margin": 15.5,
+          "inventory": 72,
+          "returnRate": 9.3,
+          "returnStatus": "Normal"
+        },
+        {
+          "sku": "P004",
+          "name": "Vision 27 Monitor",
+          "category": "Electronics",
+          "unitPrice": 328.94,
+          "unitsSold": 1476,
+          "sales": 455769.38,
+          "margin": 19.0,
+          "inventory": 71,
+          "returnRate": 10.4,
+          "returnStatus": "Pantau"
+        },
+        {
+          "sku": "P009",
+          "name": "Office Chair Pro",
+          "category": "Furniture",
+          "unitPrice": 448.7,
+          "unitsSold": 1041,
+          "sales": 436645.44,
+          "margin": 21.5,
+          "inventory": 70,
+          "returnRate": 9.6,
+          "returnStatus": "Normal"
+        },
+        {
+          "sku": "P015",
+          "name": "Printer Plus",
+          "category": "Office Supplies",
+          "unitPrice": 279.55,
+          "unitsSold": 967,
+          "sales": 255368.19,
+          "margin": 13.3,
+          "inventory": 72,
+          "returnRate": 8.2,
+          "returnStatus": "Normal"
+        },
+        {
+          "sku": "P022",
+          "name": "Air Purifier",
+          "category": "Appliances",
+          "unitPrice": 319.05,
+          "unitsSold": 783,
+          "sales": 236656.52,
+          "margin": 20.9,
+          "inventory": 72,
+          "returnRate": 10.7,
+          "returnStatus": "Pantau"
+        },
+        {
+          "sku": "P014",
+          "name": "Filing Cabinet",
+          "category": "Furniture",
+          "unitPrice": 248.89,
+          "unitsSold": 960,
+          "sales": 222637.74,
+          "margin": 24.4,
+          "inventory": 70,
+          "returnRate": 12.1,
+          "returnStatus": "Tinggi"
+        },
+        {
+          "sku": "P007",
+          "name": "NoiseCancel Headset",
+          "category": "Electronics",
+          "unitPrice": 148.75,
+          "unitsSold": 1529,
+          "sales": 212407.36,
+          "margin": 26.1,
+          "inventory": 70,
+          "returnRate": 9.4,
+          "returnStatus": "Normal"
+        },
+        {
+          "sku": "P016",
+          "name": "Laser Toner",
+          "category": "Office Supplies",
+          "unitPrice": 118.88,
+          "unitsSold": 1781,
+          "sales": 197877.78,
+          "margin": 17.2,
+          "inventory": 68,
+          "returnRate": 9.8,
+          "returnStatus": "Normal"
+        },
+        {
+          "sku": "P021",
+          "name": "Coffee Machine",
+          "category": "Appliances",
+          "unitPrice": 229.83,
+          "unitsSold": 768,
+          "sales": 165533.78,
+          "margin": 18.2,
+          "inventory": 71,
+          "returnRate": 13.2,
+          "returnStatus": "Tinggi"
+        },
+        {
+          "sku": "P008",
+          "name": "SmartDock USB-C",
+          "category": "Electronics",
+          "unitPrice": 118.92,
+          "unitsSold": 1338,
+          "sales": 149474.6,
+          "margin": 24.1,
+          "inventory": 71,
+          "returnRate": 9.5,
+          "returnStatus": "Normal"
+        },
+        {
+          "sku": "P028",
+          "name": "Backup Drive 2TB",
+          "category": "Electronics",
+          "unitPrice": 139.12,
+          "unitsSold": 1068,
+          "sales": 138445.13,
+          "margin": 21.7,
+          "inventory": 71,
+          "returnRate": 9.0,
+          "returnStatus": "Normal"
+        },
+        {
+          "sku": "P026",
+          "name": "Webcam HD",
+          "category": "Electronics",
+          "unitPrice": 89.07,
+          "unitsSold": 1628,
+          "sales": 135649.78,
+          "margin": 24.6,
+          "inventory": 70,
+          "returnRate": 11.8,
+          "returnStatus": "Pantau"
+        },
+        {
+          "sku": "P027",
+          "name": "Security Camera",
+          "category": "Electronics",
+          "unitPrice": 159.62,
+          "unitsSold": 889,
+          "sales": 132126.48,
+          "margin": 22.8,
+          "inventory": 70,
+          "returnRate": 9.6,
+          "returnStatus": "Normal"
+        },
+        {
+          "sku": "P005",
+          "name": "Office Keyboard",
+          "category": "Electronics",
+          "unitPrice": 59.13,
+          "unitsSold": 1818,
+          "sales": 100858.67,
+          "margin": 30.2,
+          "inventory": 70,
+          "returnRate": 10.1,
+          "returnStatus": "Pantau"
+        },
+        {
+          "sku": "P020",
+          "name": "Presentation Kit",
+          "category": "Office Supplies",
+          "unitPrice": 88.86,
+          "unitsSold": 1203,
+          "sales": 99939.01,
+          "margin": 28.0,
+          "inventory": 70,
+          "returnRate": 10.4,
+          "returnStatus": "Pantau"
+        },
+        {
+          "sku": "P012",
+          "name": "Ergo Footrest",
+          "category": "Furniture",
+          "unitPrice": 78.92,
+          "unitsSold": 1342,
+          "sales": 99790.28,
+          "margin": 31.7,
+          "inventory": 71,
+          "returnRate": 8.5,
+          "returnStatus": "Normal"
+        },
+        {
+          "sku": "P023",
+          "name": "Portable Heater",
+          "category": "Appliances",
+          "unitPrice": 99.27,
+          "unitsSold": 968,
+          "sales": 89983.31,
+          "margin": 23.1,
+          "inventory": 71,
+          "returnRate": 11.7,
+          "returnStatus": "Pantau"
+        },
+        {
+          "sku": "P013",
+          "name": "Desk Lamp",
+          "category": "Furniture",
+          "unitPrice": 69.05,
+          "unitsSold": 1377,
+          "sales": 89286.05,
+          "margin": 34.7,
+          "inventory": 70,
+          "returnRate": 10.4,
+          "returnStatus": "Pantau"
+        },
+        {
+          "sku": "P025",
+          "name": "USB Power Hub",
+          "category": "Electronics",
+          "unitPrice": 49.09,
+          "unitsSold": 1944,
+          "sales": 89202.54,
+          "margin": 31.3,
+          "inventory": 69,
+          "returnRate": 11.2,
+          "returnStatus": "Pantau"
+        },
+        {
+          "sku": "P017",
+          "name": "Copy Paper Box",
+          "category": "Office Supplies",
+          "unitPrice": 43.95,
+          "unitsSold": 2122,
+          "sales": 87311.56,
+          "margin": 12.1,
+          "inventory": 70,
+          "returnRate": 10.8,
+          "returnStatus": "Pantau"
+        },
+        {
+          "sku": "P024",
+          "name": "Desk Fan",
+          "category": "Appliances",
+          "unitPrice": 68.97,
+          "unitsSold": 1320,
+          "sales": 85597.99,
+          "margin": 27.2,
+          "inventory": 70,
+          "returnRate": 12.5,
+          "returnStatus": "Tinggi"
+        },
+        {
+          "sku": "P006",
+          "name": "Precision Mouse",
+          "category": "Electronics",
+          "unitPrice": 39.0,
+          "unitsSold": 2052,
+          "sales": 75577.72,
+          "margin": 33.5,
+          "inventory": 70,
+          "returnRate": 10.1,
+          "returnStatus": "Pantau"
+        },
+        {
+          "sku": "P019",
+          "name": "Notebook Pack",
+          "category": "Office Supplies",
+          "unitPrice": 29.05,
+          "unitsSold": 1979,
+          "sales": 53957.8,
+          "margin": 31.5,
+          "inventory": 71,
+          "returnRate": 10.3,
+          "returnStatus": "Pantau"
+        },
+        {
+          "sku": "P018",
+          "name": "Premium Pens",
+          "category": "Office Supplies",
+          "unitPrice": 24.06,
+          "unitsSold": 1918,
+          "sales": 43102.11,
+          "margin": 37.6,
+          "inventory": 70,
+          "returnRate": 9.4,
+          "returnStatus": "Normal"
+        },
+        {
+          "sku": "P011",
+          "name": "Unknown Product",
+          "category": "Furniture",
+          "unitPrice": 863.06,
+          "unitsSold": 9,
+          "sales": 7630.33,
+          "margin": 20.1,
+          "inventory": 32,
+          "returnRate": 0.0,
+          "returnStatus": "Normal"
+        },
+        {
+          "sku": "P004",
+          "name": "Unknown Product",
+          "category": "Electronics",
+          "unitPrice": 331.81,
+          "unitsSold": 24,
+          "sales": 7135.08,
+          "margin": 13.9,
+          "inventory": 70,
+          "returnRate": 27.3,
+          "returnStatus": "Tinggi"
+        },
+        {
+          "sku": "P010",
+          "name": "Unknown Product",
+          "category": "Furniture",
+          "unitPrice": 709.0,
+          "unitsSold": 9,
+          "sales": 5977.84,
+          "margin": 17.9,
+          "inventory": 69,
+          "returnRate": 0.0,
+          "returnStatus": "Normal"
+        },
+        {
+          "sku": "P001",
+          "name": "Unknown Product",
+          "category": "Electronics",
+          "unitPrice": 903.7,
+          "unitsSold": 6,
+          "sales": 5210.11,
+          "margin": 20.1,
+          "inventory": 61,
+          "returnRate": 0.0,
+          "returnStatus": "Normal"
+        },
+        {
+          "sku": "P003",
+          "name": "Unknown Product",
+          "category": "Electronics",
+          "unitPrice": 496.26,
+          "unitsSold": 10,
+          "sales": 4364.29,
+          "margin": 9.6,
+          "inventory": 69,
+          "returnRate": 0.0,
+          "returnStatus": "Normal"
+        },
+        {
+          "sku": "P021",
+          "name": "Unknown Product",
+          "category": "Appliances",
+          "unitPrice": 226.71,
+          "unitsSold": 17,
+          "sales": 3759.64,
+          "margin": 21.3,
+          "inventory": 78,
+          "returnRate": 0.0,
+          "returnStatus": "Normal"
+        },
+        {
+          "sku": "P002",
+          "name": "Unknown Product",
+          "category": "Electronics",
+          "unitPrice": 1326.49,
+          "unitsSold": 3,
+          "sales": 3541.78,
+          "margin": 14.9,
+          "inventory": 74,
+          "returnRate": 0.0,
+          "returnStatus": "Normal"
+        },
+        {
+          "sku": "P028",
+          "name": "Unknown Product",
+          "category": "Electronics",
+          "unitPrice": 141.11,
+          "unitsSold": 20,
+          "sales": 2696.86,
+          "margin": 22.8,
+          "inventory": 58,
+          "returnRate": 0.0,
+          "returnStatus": "Normal"
+        },
+        {
+          "sku": "P009",
+          "name": "Unknown Product",
+          "category": "Furniture",
+          "unitPrice": 460.44,
+          "unitsSold": 6,
+          "sales": 2435.35,
+          "margin": 17.5,
+          "inventory": 82,
+          "returnRate": 16.7,
+          "returnStatus": "Tinggi"
+        },
+        {
+          "sku": "P026",
+          "name": "Unknown Product",
+          "category": "Electronics",
+          "unitPrice": 88.64,
+          "unitsSold": 18,
+          "sales": 1548.96,
+          "margin": 27.4,
+          "inventory": 87,
+          "returnRate": 33.3,
+          "returnStatus": "Tinggi"
+        },
+        {
+          "sku": "P007",
+          "name": "Unknown Product",
+          "category": "Electronics",
+          "unitPrice": 146.86,
+          "unitsSold": 10,
+          "sales": 1405.21,
+          "margin": 29.5,
+          "inventory": 68,
+          "returnRate": 25.0,
+          "returnStatus": "Tinggi"
+        },
+        {
+          "sku": "P014",
+          "name": "Unknown Product",
+          "category": "Furniture",
+          "unitPrice": 246.51,
+          "unitsSold": 5,
+          "sales": 1210.02,
+          "margin": 28.6,
+          "inventory": 80,
+          "returnRate": 0.0,
+          "returnStatus": "Normal"
+        },
+        {
+          "sku": "P016",
+          "name": "Unknown Product",
+          "category": "Office Supplies",
+          "unitPrice": 118.09,
+          "unitsSold": 10,
+          "sales": 1141.79,
+          "margin": 20.2,
+          "inventory": 67,
+          "returnRate": 0.0,
+          "returnStatus": "Normal"
+        },
+        {
+          "sku": "P024",
+          "name": "Unknown Product",
+          "category": "Appliances",
+          "unitPrice": 67.57,
+          "unitsSold": 18,
+          "sales": 1060.33,
+          "margin": 24.3,
+          "inventory": 70,
+          "returnRate": 20.0,
+          "returnStatus": "Tinggi"
+        },
+        {
+          "sku": "P017",
+          "name": "Unknown Product",
+          "category": "Office Supplies",
+          "unitPrice": 44.54,
+          "unitsSold": 26,
+          "sales": 1045.85,
+          "margin": 7.2,
+          "inventory": 93,
+          "returnRate": 0.0,
+          "returnStatus": "Normal"
+        },
+        {
+          "sku": "P012",
+          "name": "Unknown Product",
+          "category": "Furniture",
+          "unitPrice": 78.66,
+          "unitsSold": 12,
+          "sales": 882.26,
+          "margin": 31.5,
+          "inventory": 68,
+          "returnRate": 0.0,
+          "returnStatus": "Normal"
+        },
+        {
+          "sku": "P023",
+          "name": "Unknown Product",
+          "category": "Appliances",
+          "unitPrice": 99.14,
+          "unitsSold": 9,
+          "sales": 851.27,
+          "margin": 25.6,
+          "inventory": 69,
+          "returnRate": 0.0,
+          "returnStatus": "Normal"
+        },
+        {
+          "sku": "P015",
+          "name": "Unknown Product",
+          "category": "Office Supplies",
+          "unitPrice": 274.64,
+          "unitsSold": 3,
+          "sales": 768.53,
+          "margin": 14.0,
+          "inventory": 63,
+          "returnRate": 0.0,
+          "returnStatus": "Normal"
+        },
+        {
+          "sku": "P013",
+          "name": "Unknown Product",
+          "category": "Furniture",
+          "unitPrice": 70.22,
+          "unitsSold": 10,
+          "sales": 675.14,
+          "margin": 34.2,
+          "inventory": 55,
+          "returnRate": 0.0,
+          "returnStatus": "Normal"
+        },
+        {
+          "sku": "P008",
+          "name": "Unknown Product",
+          "category": "Electronics",
+          "unitPrice": 120.59,
+          "unitsSold": 6,
+          "sales": 656.49,
+          "margin": 20.7,
+          "inventory": 82,
+          "returnRate": 0.0,
+          "returnStatus": "Normal"
+        },
+        {
+          "sku": "P022",
+          "name": "Unknown Product",
+          "category": "Appliances",
+          "unitPrice": 331.59,
+          "unitsSold": 2,
+          "sales": 646.64,
+          "margin": 26.0,
+          "inventory": 49,
+          "returnRate": 0.0,
+          "returnStatus": "Normal"
+        },
+        {
+          "sku": "P006",
+          "name": "Unknown Product",
+          "category": "Electronics",
+          "unitPrice": 38.76,
+          "unitsSold": 17,
+          "sales": 616.05,
+          "margin": 30.9,
+          "inventory": 68,
+          "returnRate": 16.7,
+          "returnStatus": "Tinggi"
+        }
+      ]
+    },
+    "2025": {
+      "topCat": "Electronics ($270.9K)",
+      "topCatSub": "Avg Margin 24.1% • Sales $1.43M",
+      "returnRate": "10.55%",
+      "delivery": "2.3 Hari",
+      "heatmap": [
+        {
+          "id": "Furniture",
+          "data": [
+            {
+              "x": "Q1",
+              "y": 27.14
+            },
+            {
+              "x": "Q2",
+              "y": 27.3
+            },
+            {
+              "x": "Q3",
+              "y": 29.88
+            },
+            {
+              "x": "Q4",
+              "y": 22.32
+            }
+          ]
+        },
+        {
+          "id": "Electronics",
+          "data": [
+            {
+              "x": "Q1",
+              "y": 25.59
+            },
+            {
+              "x": "Q2",
+              "y": 25.41
+            },
+            {
+              "x": "Q3",
+              "y": 27.12
+            },
+            {
+              "x": "Q4",
+              "y": 20.0
+            }
+          ]
+        },
+        {
+          "id": "Office Supplies",
+          "data": [
+            {
+              "x": "Q1",
+              "y": 21.39
+            },
+            {
+              "x": "Q2",
+              "y": 24.38
+            },
+            {
+              "x": "Q3",
+              "y": 27.3
+            },
+            {
+              "x": "Q4",
+              "y": 20.06
+            }
+          ]
+        },
+        {
+          "id": "Appliances",
+          "data": [
+            {
+              "x": "Q1",
+              "y": 25.76
+            },
+            {
+              "x": "Q2",
+              "y": 24.54
+            },
+            {
+              "x": "Q3",
+              "y": 25.44
+            },
+            {
+              "x": "Q4",
+              "y": 18.38
+            }
+          ]
+        }
+      ],
+      "returns": [
+        {
+          "cat": "Appliances",
+          "notRet": 467,
+          "ret": 68,
+          "rate": 12.71,
+          "reasons": [
+            {
+              "reason": "Other",
+              "count": 18
+            },
+            {
+              "reason": "Late Delivery",
+              "count": 12
+            },
+            {
+              "reason": "Defective",
+              "count": 11
+            },
+            {
+              "reason": "Damaged",
+              "count": 11
+            }
+          ]
+        },
+        {
+          "cat": "Office Supplies",
+          "notRet": 1089,
+          "ret": 137,
+          "rate": 11.17,
+          "reasons": [
+            {
+              "reason": "Damaged",
+              "count": 28
+            },
+            {
+              "reason": "Late Delivery",
+              "count": 25
+            },
+            {
+              "reason": "Defective",
+              "count": 23
+            },
+            {
+              "reason": "Other",
+              "count": 22
+            }
+          ]
+        },
+        {
+          "cat": "Furniture",
+          "notRet": 784,
+          "ret": 94,
+          "rate": 10.71,
+          "reasons": [
+            {
+              "reason": "Other",
+              "count": 19
+            },
+            {
+              "reason": "Damaged",
+              "count": 17
+            },
+            {
+              "reason": "Wrong Item",
+              "count": 16
+            },
+            {
+              "reason": "Changed Mind",
+              "count": 16
+            }
+          ]
+        },
+        {
+          "cat": "Electronics",
+          "notRet": 2105,
+          "ret": 225,
+          "rate": 9.66,
+          "reasons": [
+            {
+              "reason": "Defective",
+              "count": 44
+            },
+            {
+              "reason": "Wrong Item",
+              "count": 38
+            },
+            {
+              "reason": "Late Delivery",
+              "count": 37
+            },
+            {
+              "reason": "Changed Mind",
+              "count": 36
+            }
+          ]
+        }
+      ],
+      "products": [
+        {
+          "sku": "P002",
+          "name": "ProBook 16 Laptop",
+          "category": "Electronics",
+          "unitPrice": 1305.19,
+          "unitsSold": 329,
+          "sales": 396469.19,
+          "margin": 17.8,
+          "inventory": 73,
+          "returnRate": 6.9,
+          "returnStatus": "Normal"
+        },
+        {
+          "sku": "P001",
+          "name": "AeroBook 14 Laptop",
+          "category": "Electronics",
+          "unitPrice": 897.01,
+          "unitsSold": 437,
+          "sales": 368854.06,
+          "margin": 16.6,
+          "inventory": 68,
+          "returnRate": 11.2,
+          "returnStatus": "Pantau"
+        },
+        {
+          "sku": "P003",
+          "name": "EdgeTab 11 Tablet",
+          "category": "Electronics",
+          "unitPrice": 499.07,
+          "unitsSold": 489,
+          "sales": 230312.54,
+          "margin": 14.6,
+          "inventory": 71,
+          "returnRate": 11.6,
+          "returnStatus": "Pantau"
+        },
+        {
+          "sku": "P010",
+          "name": "Standing Desk",
+          "category": "Furniture",
+          "unitPrice": 700.21,
+          "unitsSold": 250,
+          "sales": 163547.02,
+          "margin": 19.8,
+          "inventory": 74,
+          "returnRate": 14.0,
+          "returnStatus": "Tinggi"
+        },
+        {
+          "sku": "P004",
+          "name": "Vision 27 Monitor",
+          "category": "Electronics",
+          "unitPrice": 328.46,
+          "unitsSold": 408,
+          "sales": 126873.55,
+          "margin": 18.4,
+          "inventory": 72,
+          "returnRate": 8.1,
+          "returnStatus": "Normal"
+        },
+        {
+          "sku": "P011",
+          "name": "Meeting Table",
+          "category": "Furniture",
+          "unitPrice": 898.67,
+          "unitsSold": 142,
+          "sales": 119844.2,
+          "margin": 15.4,
+          "inventory": 72,
+          "returnRate": 6.3,
+          "returnStatus": "Normal"
+        },
+        {
+          "sku": "P009",
+          "name": "Office Chair Pro",
+          "category": "Furniture",
+          "unitPrice": 450.24,
+          "unitsSold": 265,
+          "sales": 111216.8,
+          "margin": 21.4,
+          "inventory": 71,
+          "returnRate": 10.5,
+          "returnStatus": "Pantau"
+        },
+        {
+          "sku": "P014",
+          "name": "Filing Cabinet",
+          "category": "Furniture",
+          "unitPrice": 248.87,
+          "unitsSold": 284,
+          "sales": 65967.58,
+          "margin": 24.6,
+          "inventory": 70,
+          "returnRate": 13.2,
+          "returnStatus": "Tinggi"
+        },
+        {
+          "sku": "P015",
+          "name": "Printer Plus",
+          "category": "Office Supplies",
+          "unitPrice": 281.08,
+          "unitsSold": 229,
+          "sales": 60265.38,
+          "margin": 12.6,
+          "inventory": 72,
+          "returnRate": 4.3,
+          "returnStatus": "Normal"
+        },
+        {
+          "sku": "P022",
+          "name": "Air Purifier",
+          "category": "Appliances",
+          "unitPrice": 318.33,
+          "unitsSold": 188,
+          "sales": 57539.73,
+          "margin": 21.2,
+          "inventory": 70,
+          "returnRate": 12.3,
+          "returnStatus": "Tinggi"
+        },
+        {
+          "sku": "P007",
+          "name": "NoiseCancel Headset",
+          "category": "Electronics",
+          "unitPrice": 148.04,
+          "unitsSold": 406,
+          "sales": 56196.9,
+          "margin": 26.1,
+          "inventory": 71,
+          "returnRate": 10.2,
+          "returnStatus": "Pantau"
+        },
+        {
+          "sku": "P016",
+          "name": "Laser Toner",
+          "category": "Office Supplies",
+          "unitPrice": 119.27,
+          "unitsSold": 495,
+          "sales": 55252.82,
+          "margin": 17.7,
+          "inventory": 68,
+          "returnRate": 9.4,
+          "returnStatus": "Normal"
+        },
+        {
+          "sku": "P028",
+          "name": "Backup Drive 2TB",
+          "category": "Electronics",
+          "unitPrice": 138.34,
+          "unitsSold": 421,
+          "sales": 54322.67,
+          "margin": 21.5,
+          "inventory": 72,
+          "returnRate": 9.3,
+          "returnStatus": "Normal"
+        },
+        {
+          "sku": "P027",
+          "name": "Security Camera",
+          "category": "Electronics",
+          "unitPrice": 159.11,
+          "unitsSold": 302,
+          "sales": 45072.61,
+          "margin": 22.4,
+          "inventory": 70,
+          "returnRate": 11.4,
+          "returnStatus": "Pantau"
+        },
+        {
+          "sku": "P021",
+          "name": "Coffee Machine",
+          "category": "Appliances",
+          "unitPrice": 229.39,
+          "unitsSold": 207,
+          "sales": 44599.67,
+          "margin": 18.3,
+          "inventory": 72,
+          "returnRate": 11.7,
+          "returnStatus": "Pantau"
+        },
+        {
+          "sku": "P008",
+          "name": "SmartDock USB-C",
+          "category": "Electronics",
+          "unitPrice": 118.89,
+          "unitsSold": 346,
+          "sales": 38620.12,
+          "margin": 24.6,
+          "inventory": 70,
+          "returnRate": 7.9,
+          "returnStatus": "Normal"
+        },
+        {
+          "sku": "P026",
+          "name": "Webcam HD",
+          "category": "Electronics",
+          "unitPrice": 88.87,
+          "unitsSold": 421,
+          "sales": 34679.77,
+          "margin": 23.5,
+          "inventory": 69,
+          "returnRate": 11.7,
+          "returnStatus": "Pantau"
+        },
+        {
+          "sku": "P025",
+          "name": "USB Power Hub",
+          "category": "Electronics",
+          "unitPrice": 49.1,
+          "unitsSold": 590,
+          "sales": 27094.3,
+          "margin": 31.2,
+          "inventory": 69,
+          "returnRate": 6.5,
+          "returnStatus": "Normal"
+        },
+        {
+          "sku": "P005",
+          "name": "Office Keyboard",
+          "category": "Electronics",
+          "unitPrice": 59.44,
+          "unitsSold": 484,
+          "sales": 26893.36,
+          "margin": 31.8,
+          "inventory": 70,
+          "returnRate": 8.2,
+          "returnStatus": "Normal"
+        },
+        {
+          "sku": "P012",
+          "name": "Ergo Footrest",
+          "category": "Furniture",
+          "unitPrice": 79.02,
+          "unitsSold": 347,
+          "sales": 26300.62,
+          "margin": 32.7,
+          "inventory": 70,
+          "returnRate": 10.7,
+          "returnStatus": "Pantau"
+        },
+        {
+          "sku": "P017",
+          "name": "Copy Paper Box",
+          "category": "Office Supplies",
+          "unitPrice": 43.9,
+          "unitsSold": 631,
+          "sales": 26028.95,
+          "margin": 12.2,
+          "inventory": 71,
+          "returnRate": 10.3,
+          "returnStatus": "Pantau"
+        },
+        {
+          "sku": "P023",
+          "name": "Portable Heater",
+          "category": "Appliances",
+          "unitPrice": 98.86,
+          "unitsSold": 271,
+          "sales": 25160.47,
+          "margin": 22.9,
+          "inventory": 70,
+          "returnRate": 12.2,
+          "returnStatus": "Tinggi"
+        },
+        {
+          "sku": "P020",
+          "name": "Presentation Kit",
+          "category": "Office Supplies",
+          "unitPrice": 88.91,
+          "unitsSold": 285,
+          "sales": 23588.74,
+          "margin": 27.6,
+          "inventory": 71,
+          "returnRate": 15.6,
+          "returnStatus": "Tinggi"
+        },
+        {
+          "sku": "P013",
+          "name": "Desk Lamp",
+          "category": "Furniture",
+          "unitPrice": 69.14,
+          "unitsSold": 362,
+          "sales": 23379.03,
+          "margin": 34.7,
+          "inventory": 67,
+          "returnRate": 9.2,
+          "returnStatus": "Normal"
+        },
+        {
+          "sku": "P024",
+          "name": "Desk Fan",
+          "category": "Appliances",
+          "unitPrice": 68.85,
+          "unitsSold": 356,
+          "sales": 22861.25,
+          "margin": 26.7,
+          "inventory": 70,
+          "returnRate": 14.4,
+          "returnStatus": "Tinggi"
+        },
+        {
+          "sku": "P006",
+          "name": "Precision Mouse",
+          "category": "Electronics",
+          "unitPrice": 39.03,
+          "unitsSold": 552,
+          "sales": 20401.1,
+          "margin": 33.2,
+          "inventory": 70,
+          "returnRate": 12.4,
+          "returnStatus": "Tinggi"
+        },
+        {
+          "sku": "P019",
+          "name": "Notebook Pack",
+          "category": "Office Supplies",
+          "unitPrice": 28.94,
+          "unitsSold": 545,
+          "sales": 14788.63,
+          "margin": 28.5,
+          "inventory": 71,
+          "returnRate": 12.5,
+          "returnStatus": "Tinggi"
+        },
+        {
+          "sku": "P018",
+          "name": "Premium Pens",
+          "category": "Office Supplies",
+          "unitPrice": 24.06,
+          "unitsSold": 549,
+          "sales": 12249.58,
+          "margin": 37.0,
+          "inventory": 70,
+          "returnRate": 13.1,
+          "returnStatus": "Tinggi"
+        },
+        {
+          "sku": "P011",
+          "name": "Unknown Product",
+          "category": "Furniture",
+          "unitPrice": 863.06,
+          "unitsSold": 9,
+          "sales": 7630.33,
+          "margin": 20.1,
+          "inventory": 32,
+          "returnRate": 0.0,
+          "returnStatus": "Normal"
+        },
+        {
+          "sku": "P021",
+          "name": "Unknown Product",
+          "category": "Appliances",
+          "unitPrice": 221.96,
+          "unitsSold": 12,
+          "sales": 2633.14,
+          "margin": 23.5,
+          "inventory": 78,
+          "returnRate": 0.0,
+          "returnStatus": "Normal"
+        },
+        {
+          "sku": "P010",
+          "name": "Unknown Product",
+          "category": "Furniture",
+          "unitPrice": 712.56,
+          "unitsSold": 3,
+          "sales": 2137.67,
+          "margin": 26.3,
+          "inventory": 54,
+          "returnRate": 0.0,
+          "returnStatus": "Normal"
+        },
+        {
+          "sku": "P001",
+          "name": "Unknown Product",
+          "category": "Electronics",
+          "unitPrice": 868.74,
+          "unitsSold": 2,
+          "sales": 1650.61,
+          "margin": 19.4,
+          "inventory": 30,
+          "returnRate": 0.0,
+          "returnStatus": "Normal"
+        },
+        {
+          "sku": "P004",
+          "name": "Unknown Product",
+          "category": "Electronics",
+          "unitPrice": 349.48,
+          "unitsSold": 4,
+          "sales": 1304.32,
+          "margin": 12.1,
+          "inventory": 54,
+          "returnRate": 0.0,
+          "returnStatus": "Normal"
+        },
+        {
+          "sku": "P009",
+          "name": "Unknown Product",
+          "category": "Furniture",
+          "unitPrice": 478.62,
+          "unitsSold": 2,
+          "sales": 809.46,
+          "margin": 13.4,
+          "inventory": 81,
+          "returnRate": 0.0,
+          "returnStatus": "Normal"
+        },
+        {
+          "sku": "P028",
+          "name": "Unknown Product",
+          "category": "Electronics",
+          "unitPrice": 140.28,
+          "unitsSold": 5,
+          "sales": 646.58,
+          "margin": 22.7,
+          "inventory": 40,
+          "returnRate": 0.0,
+          "returnStatus": "Normal"
+        },
+        {
+          "sku": "P026",
+          "name": "Unknown Product",
+          "category": "Electronics",
+          "unitPrice": 87.83,
+          "unitsSold": 7,
+          "sales": 580.95,
+          "margin": 26.5,
+          "inventory": 94,
+          "returnRate": 25.0,
+          "returnStatus": "Tinggi"
+        },
+        {
+          "sku": "P012",
+          "name": "Unknown Product",
+          "category": "Furniture",
+          "unitPrice": 79.67,
+          "unitsSold": 7,
+          "sales": 520.53,
+          "margin": 33.5,
+          "inventory": 62,
+          "returnRate": 0.0,
+          "returnStatus": "Normal"
+        },
+        {
+          "sku": "P016",
+          "name": "Unknown Product",
+          "category": "Office Supplies",
+          "unitPrice": 116.78,
+          "unitsSold": 4,
+          "sales": 443.75,
+          "margin": 21.0,
+          "inventory": 44,
+          "returnRate": 0.0,
+          "returnStatus": "Normal"
+        },
+        {
+          "sku": "P017",
+          "name": "Unknown Product",
+          "category": "Office Supplies",
+          "unitPrice": 43.8,
+          "unitsSold": 11,
+          "sales": 410.91,
+          "margin": -3.0,
+          "inventory": 93,
+          "returnRate": 0.0,
+          "returnStatus": "Normal"
+        },
+        {
+          "sku": "P003",
+          "name": "Unknown Product",
+          "category": "Electronics",
+          "unitPrice": 513.15,
+          "unitsSold": 1,
+          "sales": 410.52,
+          "margin": 4.7,
+          "inventory": 40,
+          "returnRate": 0.0,
+          "returnStatus": "Normal"
+        },
+        {
+          "sku": "P019",
+          "name": "Unknown Product",
+          "category": "Office Supplies",
+          "unitPrice": 28.45,
+          "unitsSold": 8,
+          "sales": 203.73,
+          "margin": 29.5,
+          "inventory": 78,
+          "returnRate": 0.0,
+          "returnStatus": "Normal"
+        },
+        {
+          "sku": "P024",
+          "name": "Unknown Product",
+          "category": "Appliances",
+          "unitPrice": 67.76,
+          "unitsSold": 3,
+          "sales": 203.28,
+          "margin": 33.6,
+          "inventory": 50,
+          "returnRate": 0.0,
+          "returnStatus": "Normal"
+        },
+        {
+          "sku": "P008",
+          "name": "Unknown Product",
+          "category": "Electronics",
+          "unitPrice": 117.25,
+          "unitsSold": 2,
+          "sales": 193.24,
+          "margin": 16.0,
+          "inventory": 76,
+          "returnRate": 0.0,
+          "returnStatus": "Normal"
+        },
+        {
+          "sku": "P013",
+          "name": "Unknown Product",
+          "category": "Furniture",
+          "unitPrice": 70.56,
+          "unitsSold": 3,
+          "sales": 190.74,
+          "margin": 32.4,
+          "inventory": 53,
+          "returnRate": 0.0,
+          "returnStatus": "Normal"
+        },
+        {
+          "sku": "P006",
+          "name": "Unknown Product",
+          "category": "Electronics",
+          "unitPrice": 39.59,
+          "unitsSold": 5,
+          "sales": 181.58,
+          "margin": 29.1,
+          "inventory": 75,
+          "returnRate": 0.0,
+          "returnStatus": "Normal"
+        },
+        {
+          "sku": "P025",
+          "name": "Unknown Product",
+          "category": "Electronics",
+          "unitPrice": 47.52,
+          "unitsSold": 3,
+          "sales": 141.22,
+          "margin": 36.1,
+          "inventory": 73,
+          "returnRate": 50.0,
+          "returnStatus": "Tinggi"
+        },
+        {
+          "sku": "P023",
+          "name": "Unknown Product",
+          "category": "Appliances",
+          "unitPrice": 100.58,
+          "unitsSold": 1,
+          "sales": 95.55,
+          "margin": 24.1,
+          "inventory": 74,
+          "returnRate": 0.0,
+          "returnStatus": "Normal"
+        },
+        {
+          "sku": "P018",
+          "name": "Unknown Product",
+          "category": "Office Supplies",
+          "unitPrice": 23.99,
+          "unitsSold": 3,
+          "sales": 63.68,
+          "margin": 35.0,
+          "inventory": 100,
+          "returnRate": 33.3,
+          "returnStatus": "Tinggi"
+        },
+        {
+          "sku": "P005",
+          "name": "Unknown Product",
+          "category": "Electronics",
+          "unitPrice": 60.07,
+          "unitsSold": 1,
+          "sales": 54.07,
+          "margin": 28.2,
+          "inventory": 64,
+          "returnRate": 0.0,
+          "returnStatus": "Normal"
+        }
+      ]
+    },
+    "2024": {
+      "topCat": "Electronics ($227.6K)",
+      "topCatSub": "Avg Margin 24.5% • Sales $1.16M",
+      "returnRate": "10.96%",
+      "delivery": "2.2 Hari",
+      "heatmap": [
+        {
+          "id": "Furniture",
+          "data": [
+            {
+              "x": "Q1",
+              "y": 26.78
+            },
+            {
+              "x": "Q2",
+              "y": 27.7
+            },
+            {
+              "x": "Q3",
+              "y": 29.95
+            },
+            {
+              "x": "Q4",
+              "y": 22.08
+            }
+          ]
+        },
+        {
+          "id": "Electronics",
+          "data": [
+            {
+              "x": "Q1",
+              "y": 26.11
+            },
+            {
+              "x": "Q2",
+              "y": 25.64
+            },
+            {
+              "x": "Q3",
+              "y": 27.34
+            },
+            {
+              "x": "Q4",
+              "y": 20.75
+            }
+          ]
+        },
+        {
+          "id": "Office Supplies",
+          "data": [
+            {
+              "x": "Q1",
+              "y": 25.54
+            },
+            {
+              "x": "Q2",
+              "y": 26.12
+            },
+            {
+              "x": "Q3",
+              "y": 27.07
+            },
+            {
+              "x": "Q4",
+              "y": 20.33
+            }
+          ]
+        },
+        {
+          "id": "Appliances",
+          "data": [
+            {
+              "x": "Q1",
+              "y": 24.44
+            },
+            {
+              "x": "Q2",
+              "y": 24.31
+            },
+            {
+              "x": "Q3",
+              "y": 25.93
+            },
+            {
+              "x": "Q4",
+              "y": 19.46
+            }
+          ]
+        }
+      ],
+      "returns": [
+        {
+          "cat": "Furniture",
+          "notRet": 693,
+          "ret": 95,
+          "rate": 12.06,
+          "reasons": [
+            {
+              "reason": "Defective",
+              "count": 23
+            },
+            {
+              "reason": "Damaged",
+              "count": 19
+            },
+            {
+              "reason": "Late Delivery",
+              "count": 18
+            },
+            {
+              "reason": "Changed Mind",
+              "count": 15
+            }
+          ]
+        },
+        {
+          "cat": "Appliances",
+          "notRet": 391,
+          "ret": 53,
+          "rate": 11.94,
+          "reasons": [
+            {
+              "reason": "Defective",
+              "count": 15
+            },
+            {
+              "reason": "Late Delivery",
+              "count": 9
+            },
+            {
+              "reason": "Damaged",
+              "count": 8
+            },
+            {
+              "reason": "Wrong Item",
+              "count": 8
+            }
+          ]
+        },
+        {
+          "cat": "Electronics",
+          "notRet": 1790,
+          "ret": 226,
+          "rate": 11.21,
+          "reasons": [
+            {
+              "reason": "Wrong Item",
+              "count": 52
+            },
+            {
+              "reason": "Changed Mind",
+              "count": 39
+            },
+            {
+              "reason": "Other",
+              "count": 37
+            },
+            {
+              "reason": "Late Delivery",
+              "count": 36
+            }
+          ]
+        },
+        {
+          "cat": "Office Supplies",
+          "notRet": 995,
+          "ret": 102,
+          "rate": 9.3,
+          "reasons": [
+            {
+              "reason": "Wrong Item",
+              "count": 22
+            },
+            {
+              "reason": "Damaged",
+              "count": 21
+            },
+            {
+              "reason": "Other",
+              "count": 18
+            },
+            {
+              "reason": "Late Delivery",
+              "count": 17
+            }
+          ]
+        }
+      ],
+      "products": [
+        {
+          "sku": "P001",
+          "name": "AeroBook 14 Laptop",
+          "category": "Electronics",
+          "unitPrice": 896.53,
+          "unitsSold": 384,
+          "sales": 323221.02,
+          "margin": 17.0,
+          "inventory": 74,
+          "returnRate": 11.8,
+          "returnStatus": "Pantau"
+        },
+        {
+          "sku": "P002",
+          "name": "ProBook 16 Laptop",
+          "category": "Electronics",
+          "unitPrice": 1298.55,
+          "unitsSold": 246,
+          "sales": 297793.44,
+          "margin": 19.3,
+          "inventory": 66,
+          "returnRate": 7.1,
+          "returnStatus": "Normal"
+        },
+        {
+          "sku": "P003",
+          "name": "EdgeTab 11 Tablet",
+          "category": "Electronics",
+          "unitPrice": 500.8,
+          "unitsSold": 315,
+          "sales": 148137.23,
+          "margin": 14.3,
+          "inventory": 69,
+          "returnRate": 14.0,
+          "returnStatus": "Tinggi"
+        },
+        {
+          "sku": "P010",
+          "name": "Standing Desk",
+          "category": "Furniture",
+          "unitPrice": 699.44,
+          "unitsSold": 205,
+          "sales": 134703.24,
+          "margin": 20.3,
+          "inventory": 70,
+          "returnRate": 10.6,
+          "returnStatus": "Pantau"
+        },
+        {
+          "sku": "P011",
+          "name": "Meeting Table",
+          "category": "Furniture",
+          "unitPrice": 898.05,
+          "unitsSold": 148,
+          "sales": 122857.65,
+          "margin": 14.9,
+          "inventory": 73,
+          "returnRate": 14.1,
+          "returnStatus": "Tinggi"
+        },
+        {
+          "sku": "P004",
+          "name": "Vision 27 Monitor",
+          "category": "Electronics",
+          "unitPrice": 328.45,
+          "unitsSold": 349,
+          "sales": 107354.31,
+          "margin": 19.4,
+          "inventory": 72,
+          "returnRate": 8.9,
+          "returnStatus": "Normal"
+        },
+        {
+          "sku": "P009",
+          "name": "Office Chair Pro",
+          "category": "Furniture",
+          "unitPrice": 448.74,
+          "unitsSold": 252,
+          "sales": 106245.91,
+          "margin": 22.0,
+          "inventory": 67,
+          "returnRate": 10.5,
+          "returnStatus": "Pantau"
+        },
+        {
+          "sku": "P015",
+          "name": "Printer Plus",
+          "category": "Office Supplies",
+          "unitPrice": 279.35,
+          "unitsSold": 201,
+          "sales": 53776.49,
+          "margin": 14.1,
+          "inventory": 73,
+          "returnRate": 6.4,
+          "returnStatus": "Normal"
+        },
+        {
+          "sku": "P007",
+          "name": "NoiseCancel Headset",
+          "category": "Electronics",
+          "unitPrice": 148.63,
+          "unitsSold": 390,
+          "sales": 53589.89,
+          "margin": 25.9,
+          "inventory": 70,
+          "returnRate": 9.5,
+          "returnStatus": "Normal"
+        },
+        {
+          "sku": "P022",
+          "name": "Air Purifier",
+          "category": "Appliances",
+          "unitPrice": 318.69,
+          "unitsSold": 178,
+          "sales": 53215.23,
+          "margin": 21.1,
+          "inventory": 70,
+          "returnRate": 14.8,
+          "returnStatus": "Tinggi"
+        },
+        {
+          "sku": "P014",
+          "name": "Filing Cabinet",
+          "category": "Furniture",
+          "unitPrice": 249.39,
+          "unitsSold": 204,
+          "sales": 47233.25,
+          "margin": 23.9,
+          "inventory": 70,
+          "returnRate": 13.5,
+          "returnStatus": "Tinggi"
+        },
+        {
+          "sku": "P016",
+          "name": "Laser Toner",
+          "category": "Office Supplies",
+          "unitPrice": 118.63,
+          "unitsSold": 423,
+          "sales": 47149.69,
+          "margin": 17.5,
+          "inventory": 68,
+          "returnRate": 11.3,
+          "returnStatus": "Pantau"
+        },
+        {
+          "sku": "P008",
+          "name": "SmartDock USB-C",
+          "category": "Electronics",
+          "unitPrice": 118.73,
+          "unitsSold": 371,
+          "sales": 41378.57,
+          "margin": 23.9,
+          "inventory": 72,
+          "returnRate": 12.0,
+          "returnStatus": "Tinggi"
+        },
+        {
+          "sku": "P027",
+          "name": "Security Camera",
+          "category": "Electronics",
+          "unitPrice": 160.06,
+          "unitsSold": 270,
+          "sales": 40026.25,
+          "margin": 22.6,
+          "inventory": 71,
+          "returnRate": 7.3,
+          "returnStatus": "Normal"
+        },
+        {
+          "sku": "P028",
+          "name": "Backup Drive 2TB",
+          "category": "Electronics",
+          "unitPrice": 139.92,
+          "unitsSold": 292,
+          "sales": 38383.03,
+          "margin": 22.3,
+          "inventory": 70,
+          "returnRate": 9.9,
+          "returnStatus": "Normal"
+        },
+        {
+          "sku": "P026",
+          "name": "Webcam HD",
+          "category": "Electronics",
+          "unitPrice": 89.07,
+          "unitsSold": 398,
+          "sales": 33185.52,
+          "margin": 24.8,
+          "inventory": 69,
+          "returnRate": 14.4,
+          "returnStatus": "Tinggi"
+        },
+        {
+          "sku": "P021",
+          "name": "Coffee Machine",
+          "category": "Appliances",
+          "unitPrice": 229.89,
+          "unitsSold": 131,
+          "sales": 27630.4,
+          "margin": 17.5,
+          "inventory": 74,
+          "returnRate": 15.1,
+          "returnStatus": "Tinggi"
+        },
+        {
+          "sku": "P005",
+          "name": "Office Keyboard",
+          "category": "Electronics",
+          "unitPrice": 59.03,
+          "unitsSold": 476,
+          "sales": 26404.98,
+          "margin": 30.5,
+          "inventory": 69,
+          "returnRate": 10.4,
+          "returnStatus": "Pantau"
+        },
+        {
+          "sku": "P013",
+          "name": "Desk Lamp",
+          "category": "Furniture",
+          "unitPrice": 69.27,
+          "unitsSold": 371,
+          "sales": 24167.92,
+          "margin": 34.7,
+          "inventory": 70,
+          "returnRate": 12.0,
+          "returnStatus": "Tinggi"
+        },
+        {
+          "sku": "P012",
+          "name": "Ergo Footrest",
+          "category": "Furniture",
+          "unitPrice": 78.79,
+          "unitsSold": 311,
+          "sales": 23070.37,
+          "margin": 31.2,
+          "inventory": 73,
+          "returnRate": 12.1,
+          "returnStatus": "Tinggi"
+        },
+        {
+          "sku": "P025",
+          "name": "USB Power Hub",
+          "category": "Electronics",
+          "unitPrice": 49.11,
+          "unitsSold": 495,
+          "sales": 22682.13,
+          "margin": 31.4,
+          "inventory": 70,
+          "returnRate": 14.4,
+          "returnStatus": "Tinggi"
+        },
+        {
+          "sku": "P020",
+          "name": "Presentation Kit",
+          "category": "Office Supplies",
+          "unitPrice": 89.14,
+          "unitsSold": 268,
+          "sales": 22401.9,
+          "margin": 28.2,
+          "inventory": 69,
+          "returnRate": 10.3,
+          "returnStatus": "Pantau"
+        },
+        {
+          "sku": "P024",
+          "name": "Desk Fan",
+          "category": "Appliances",
+          "unitPrice": 69.16,
+          "unitsSold": 321,
+          "sales": 20503.77,
+          "margin": 26.8,
+          "inventory": 69,
+          "returnRate": 9.9,
+          "returnStatus": "Normal"
+        },
+        {
+          "sku": "P023",
+          "name": "Portable Heater",
+          "category": "Appliances",
+          "unitPrice": 99.81,
+          "unitsSold": 211,
+          "sales": 19835.34,
+          "margin": 23.0,
+          "inventory": 71,
+          "returnRate": 11.0,
+          "returnStatus": "Pantau"
+        },
+        {
+          "sku": "P017",
+          "name": "Copy Paper Box",
+          "category": "Office Supplies",
+          "unitPrice": 43.85,
+          "unitsSold": 463,
+          "sales": 19068.16,
+          "margin": 13.1,
+          "inventory": 70,
+          "returnRate": 11.3,
+          "returnStatus": "Pantau"
+        },
+        {
+          "sku": "P006",
+          "name": "Precision Mouse",
+          "category": "Electronics",
+          "unitPrice": 38.98,
+          "unitsSold": 466,
+          "sales": 17097.28,
+          "margin": 33.8,
+          "inventory": 70,
+          "returnRate": 11.1,
+          "returnStatus": "Pantau"
+        },
+        {
+          "sku": "P019",
+          "name": "Notebook Pack",
+          "category": "Office Supplies",
+          "unitPrice": 29.02,
+          "unitsSold": 447,
+          "sales": 12179.46,
+          "margin": 32.9,
+          "inventory": 72,
+          "returnRate": 6.1,
+          "returnStatus": "Normal"
+        },
+        {
+          "sku": "P018",
+          "name": "Premium Pens",
+          "category": "Office Supplies",
+          "unitPrice": 24.12,
+          "unitsSold": 413,
+          "sales": 9391.84,
+          "margin": 37.9,
+          "inventory": 71,
+          "returnRate": 9.2,
+          "returnStatus": "Normal"
+        },
+        {
+          "sku": "P004",
+          "name": "Unknown Product",
+          "category": "Electronics",
+          "unitPrice": 334.53,
+          "unitsSold": 9,
+          "sales": 2560.24,
+          "margin": 5.9,
+          "inventory": 68,
+          "returnRate": 33.3,
+          "returnStatus": "Tinggi"
+        },
+        {
+          "sku": "P002",
+          "name": "Unknown Product",
+          "category": "Electronics",
+          "unitPrice": 1361.95,
+          "unitsSold": 2,
+          "sales": 2315.31,
+          "margin": 9.7,
+          "inventory": 60,
+          "returnRate": 0.0,
+          "returnStatus": "Normal"
+        },
+        {
+          "sku": "P001",
+          "name": "Unknown Product",
+          "category": "Electronics",
+          "unitPrice": 917.49,
+          "unitsSold": 2,
+          "sales": 1834.97,
+          "margin": 22.8,
+          "inventory": 66,
+          "returnRate": 0.0,
+          "returnStatus": "Normal"
+        },
+        {
+          "sku": "P014",
+          "name": "Unknown Product",
+          "category": "Furniture",
+          "unitPrice": 241.66,
+          "unitsSold": 4,
+          "sales": 966.63,
+          "margin": 30.6,
+          "inventory": 78,
+          "returnRate": 0.0,
+          "returnStatus": "Normal"
+        },
+        {
+          "sku": "P028",
+          "name": "Unknown Product",
+          "category": "Electronics",
+          "unitPrice": 139.75,
+          "unitsSold": 7,
+          "sales": 929.34,
+          "margin": 20.9,
+          "inventory": 58,
+          "returnRate": 0.0,
+          "returnStatus": "Normal"
+        },
+        {
+          "sku": "P021",
+          "name": "Unknown Product",
+          "category": "Appliances",
+          "unitPrice": 228.73,
+          "unitsSold": 4,
+          "sales": 917.53,
+          "margin": 23.6,
+          "inventory": 68,
+          "returnRate": 0.0,
+          "returnStatus": "Normal"
+        },
+        {
+          "sku": "P009",
+          "name": "Unknown Product",
+          "category": "Furniture",
+          "unitPrice": 442.04,
+          "unitsSold": 2,
+          "sales": 751.47,
+          "margin": 16.4,
+          "inventory": 86,
+          "returnRate": 50.0,
+          "returnStatus": "Tinggi"
+        },
+        {
+          "sku": "P015",
+          "name": "Unknown Product",
+          "category": "Office Supplies",
+          "unitPrice": 273.09,
+          "unitsSold": 2,
+          "sales": 504.68,
+          "margin": 11.3,
+          "inventory": 60,
+          "returnRate": 0.0,
+          "returnStatus": "Normal"
+        },
+        {
+          "sku": "P008",
+          "name": "Unknown Product",
+          "category": "Electronics",
+          "unitPrice": 119.88,
+          "unitsSold": 3,
+          "sales": 341.66,
+          "margin": 24.1,
+          "inventory": 75,
+          "returnRate": 0.0,
+          "returnStatus": "Normal"
+        },
+        {
+          "sku": "P022",
+          "name": "Unknown Product",
+          "category": "Appliances",
+          "unitPrice": 332.51,
+          "unitsSold": 1,
+          "sales": 332.51,
+          "margin": 30.3,
+          "inventory": 35,
+          "returnRate": 0.0,
+          "returnStatus": "Normal"
+        },
+        {
+          "sku": "P026",
+          "name": "Unknown Product",
+          "category": "Electronics",
+          "unitPrice": 87.06,
+          "unitsSold": 3,
+          "sales": 252.83,
+          "margin": 25.1,
+          "inventory": 82,
+          "returnRate": 50.0,
+          "returnStatus": "Tinggi"
+        },
+        {
+          "sku": "P005",
+          "name": "Unknown Product",
+          "category": "Electronics",
+          "unitPrice": 59.14,
+          "unitsSold": 4,
+          "sales": 234.46,
+          "margin": 33.7,
+          "inventory": 71,
+          "returnRate": 0.0,
+          "returnStatus": "Normal"
+        },
+        {
+          "sku": "P018",
+          "name": "Unknown Product",
+          "category": "Office Supplies",
+          "unitPrice": 24.51,
+          "unitsSold": 8,
+          "sales": 183.47,
+          "margin": 33.4,
+          "inventory": 72,
+          "returnRate": 50.0,
+          "returnStatus": "Tinggi"
+        },
+        {
+          "sku": "P024",
+          "name": "Unknown Product",
+          "category": "Appliances",
+          "unitPrice": 63.75,
+          "unitsSold": 2,
+          "sales": 114.74,
+          "margin": 23.0,
+          "inventory": 101,
+          "returnRate": 0.0,
+          "returnStatus": "Normal"
+        },
+        {
+          "sku": "P020",
+          "name": "Unknown Product",
+          "category": "Office Supplies",
+          "unitPrice": 87.58,
+          "unitsSold": 1,
+          "sales": 87.58,
+          "margin": 32.5,
+          "inventory": 72,
+          "returnRate": 0.0,
+          "returnStatus": "Normal"
+        },
+        {
+          "sku": "P012",
+          "name": "Unknown Product",
+          "category": "Furniture",
+          "unitPrice": 79.64,
+          "unitsSold": 1,
+          "sales": 79.64,
+          "margin": 35.6,
+          "inventory": 85,
+          "returnRate": 0.0,
+          "returnStatus": "Normal"
+        },
+        {
+          "sku": "P019",
+          "name": "Unknown Product",
+          "category": "Office Supplies",
+          "unitPrice": 28.87,
+          "unitsSold": 3,
+          "sales": 78.2,
+          "margin": 29.6,
+          "inventory": 70,
+          "returnRate": 0.0,
+          "returnStatus": "Normal"
+        },
+        {
+          "sku": "P017",
+          "name": "Unknown Product",
+          "category": "Office Supplies",
+          "unitPrice": 47.68,
+          "unitsSold": 1,
+          "sales": 38.15,
+          "margin": 4.6,
+          "inventory": 99,
+          "returnRate": 0.0,
+          "returnStatus": "Normal"
+        }
+      ]
+    },
+    "2023": {
+      "topCat": "Electronics ($228.5K)",
+      "topCatSub": "Avg Margin 24.1% • Sales $1.19M",
+      "returnRate": "10.76%",
+      "delivery": "2.2 Hari",
+      "heatmap": [
+        {
+          "id": "Furniture",
+          "data": [
+            {
+              "x": "Q1",
+              "y": 27.45
+            },
+            {
+              "x": "Q2",
+              "y": 27.09
+            },
+            {
+              "x": "Q3",
+              "y": 28.99
+            },
+            {
+              "x": "Q4",
+              "y": 22.17
+            }
+          ]
+        },
+        {
+          "id": "Electronics",
+          "data": [
+            {
+              "x": "Q1",
+              "y": 25.81
+            },
+            {
+              "x": "Q2",
+              "y": 25.23
+            },
+            {
+              "x": "Q3",
+              "y": 26.75
+            },
+            {
+              "x": "Q4",
+              "y": 20.43
+            }
+          ]
+        },
+        {
+          "id": "Office Supplies",
+          "data": [
+            {
+              "x": "Q1",
+              "y": 25.21
+            },
+            {
+              "x": "Q2",
+              "y": 25.25
+            },
+            {
+              "x": "Q3",
+              "y": 27.13
+            },
+            {
+              "x": "Q4",
+              "y": 18.94
+            }
+          ]
+        },
+        {
+          "id": "Appliances",
+          "data": [
+            {
+              "x": "Q1",
+              "y": 24.32
+            },
+            {
+              "x": "Q2",
+              "y": 24.74
+            },
+            {
+              "x": "Q3",
+              "y": 26.32
+            },
+            {
+              "x": "Q4",
+              "y": 18.43
+            }
+          ]
+        }
+      ],
+      "returns": [
+        {
+          "cat": "Appliances",
+          "notRet": 439,
+          "ret": 60,
+          "rate": 12.02,
+          "reasons": [
+            {
+              "reason": "Defective",
+              "count": 15
+            },
+            {
+              "reason": "Other",
+              "count": 13
+            },
+            {
+              "reason": "Late Delivery",
+              "count": 10
+            },
+            {
+              "reason": "Damaged",
+              "count": 8
+            }
+          ]
+        },
+        {
+          "cat": "Office Supplies",
+          "notRet": 1014,
+          "ret": 130,
+          "rate": 11.36,
+          "reasons": [
+            {
+              "reason": "Damaged",
+              "count": 26
+            },
+            {
+              "reason": "Changed Mind",
+              "count": 25
+            },
+            {
+              "reason": "Late Delivery",
+              "count": 22
+            },
+            {
+              "reason": "Defective",
+              "count": 22
+            }
+          ]
+        },
+        {
+          "cat": "Electronics",
+          "notRet": 1880,
+          "ret": 231,
+          "rate": 10.94,
+          "reasons": [
+            {
+              "reason": "Other",
+              "count": 47
+            },
+            {
+              "reason": "Changed Mind",
+              "count": 41
+            },
+            {
+              "reason": "Late Delivery",
+              "count": 40
+            },
+            {
+              "reason": "Wrong Item",
+              "count": 39
+            }
+          ]
+        },
+        {
+          "cat": "Furniture",
+          "notRet": 771,
+          "ret": 74,
+          "rate": 8.76,
+          "reasons": [
+            {
+              "reason": "Late Delivery",
+              "count": 16
+            },
+            {
+              "reason": "Damaged",
+              "count": 14
+            },
+            {
+              "reason": "Other",
+              "count": 13
+            },
+            {
+              "reason": "Defective",
+              "count": 11
+            }
+          ]
+        }
+      ],
+      "products": [
+        {
+          "sku": "P001",
+          "name": "AeroBook 14 Laptop",
+          "category": "Electronics",
+          "unitPrice": 895.52,
+          "unitsSold": 395,
+          "sales": 328199.66,
+          "margin": 15.9,
+          "inventory": 69,
+          "returnRate": 12.4,
+          "returnStatus": "Tinggi"
+        },
+        {
+          "sku": "P002",
+          "name": "ProBook 16 Laptop",
+          "category": "Electronics",
+          "unitPrice": 1303.16,
+          "unitsSold": 252,
+          "sales": 307925.44,
+          "margin": 18.4,
+          "inventory": 69,
+          "returnRate": 12.8,
+          "returnStatus": "Tinggi"
+        },
+        {
+          "sku": "P003",
+          "name": "EdgeTab 11 Tablet",
+          "category": "Electronics",
+          "unitPrice": 495.65,
+          "unitsSold": 318,
+          "sales": 148960.24,
+          "margin": 14.1,
+          "inventory": 71,
+          "returnRate": 6.7,
+          "returnStatus": "Normal"
+        },
+        {
+          "sku": "P010",
+          "name": "Standing Desk",
+          "category": "Furniture",
+          "unitPrice": 704.34,
+          "unitsSold": 214,
+          "sales": 141784.05,
+          "margin": 19.6,
+          "inventory": 70,
+          "returnRate": 10.5,
+          "returnStatus": "Pantau"
+        },
+        {
+          "sku": "P011",
+          "name": "Meeting Table",
+          "category": "Furniture",
+          "unitPrice": 905.28,
+          "unitsSold": 144,
+          "sales": 122356.92,
+          "margin": 15.4,
+          "inventory": 74,
+          "returnRate": 8.6,
+          "returnStatus": "Normal"
+        },
+        {
+          "sku": "P004",
+          "name": "Vision 27 Monitor",
+          "category": "Electronics",
+          "unitPrice": 329.51,
+          "unitsSold": 388,
+          "sales": 118831.79,
+          "margin": 19.0,
+          "inventory": 70,
+          "returnRate": 16.1,
+          "returnStatus": "Tinggi"
+        },
+        {
+          "sku": "P009",
+          "name": "Office Chair Pro",
+          "category": "Furniture",
+          "unitPrice": 447.81,
+          "unitsSold": 269,
+          "sales": 112196.92,
+          "margin": 21.3,
+          "inventory": 71,
+          "returnRate": 10.5,
+          "returnStatus": "Pantau"
+        },
+        {
+          "sku": "P015",
+          "name": "Printer Plus",
+          "category": "Office Supplies",
+          "unitPrice": 279.67,
+          "unitsSold": 264,
+          "sales": 69135.99,
+          "margin": 12.6,
+          "inventory": 72,
+          "returnRate": 14.6,
+          "returnStatus": "Tinggi"
+        },
+        {
+          "sku": "P014",
+          "name": "Filing Cabinet",
+          "category": "Furniture",
+          "unitPrice": 248.48,
+          "unitsSold": 249,
+          "sales": 57766.19,
+          "margin": 24.2,
+          "inventory": 70,
+          "returnRate": 9.0,
+          "returnStatus": "Normal"
+        },
+        {
+          "sku": "P007",
+          "name": "NoiseCancel Headset",
+          "category": "Electronics",
+          "unitPrice": 149.49,
+          "unitsSold": 387,
+          "sales": 54104.87,
+          "margin": 26.3,
+          "inventory": 67,
+          "returnRate": 9.2,
+          "returnStatus": "Normal"
+        },
+        {
+          "sku": "P022",
+          "name": "Air Purifier",
+          "category": "Appliances",
+          "unitPrice": 320.08,
+          "unitsSold": 180,
+          "sales": 53868.42,
+          "margin": 21.0,
+          "inventory": 75,
+          "returnRate": 11.0,
+          "returnStatus": "Pantau"
+        },
+        {
+          "sku": "P016",
+          "name": "Laser Toner",
+          "category": "Office Supplies",
+          "unitPrice": 119.06,
+          "unitsSold": 448,
+          "sales": 49944.05,
+          "margin": 16.5,
+          "inventory": 67,
+          "returnRate": 12.7,
+          "returnStatus": "Tinggi"
+        },
+        {
+          "sku": "P021",
+          "name": "Coffee Machine",
+          "category": "Appliances",
+          "unitPrice": 229.82,
+          "unitsSold": 230,
+          "sales": 49888.67,
+          "margin": 18.2,
+          "inventory": 69,
+          "returnRate": 14.7,
+          "returnStatus": "Tinggi"
+        },
+        {
+          "sku": "P027",
+          "name": "Security Camera",
+          "category": "Electronics",
+          "unitPrice": 159.75,
+          "unitsSold": 317,
+          "sales": 47027.62,
+          "margin": 23.3,
+          "inventory": 70,
+          "returnRate": 9.9,
+          "returnStatus": "Normal"
+        },
+        {
+          "sku": "P028",
+          "name": "Backup Drive 2TB",
+          "category": "Electronics",
+          "unitPrice": 139.35,
+          "unitsSold": 355,
+          "sales": 45739.43,
+          "margin": 21.4,
+          "inventory": 69,
+          "returnRate": 7.9,
+          "returnStatus": "Normal"
+        },
+        {
+          "sku": "P008",
+          "name": "SmartDock USB-C",
+          "category": "Electronics",
+          "unitPrice": 118.74,
+          "unitsSold": 346,
+          "sales": 38341.39,
+          "margin": 23.6,
+          "inventory": 72,
+          "returnRate": 9.3,
+          "returnStatus": "Normal"
+        },
+        {
+          "sku": "P026",
+          "name": "Webcam HD",
+          "category": "Electronics",
+          "unitPrice": 89.26,
+          "unitsSold": 413,
+          "sales": 34533.6,
+          "margin": 24.9,
+          "inventory": 69,
+          "returnRate": 12.3,
+          "returnStatus": "Tinggi"
+        },
+        {
+          "sku": "P020",
+          "name": "Presentation Kit",
+          "category": "Office Supplies",
+          "unitPrice": 88.85,
+          "unitsSold": 334,
+          "sales": 27763.06,
+          "margin": 28.1,
+          "inventory": 71,
+          "returnRate": 6.9,
+          "returnStatus": "Normal"
+        },
+        {
+          "sku": "P012",
+          "name": "Ergo Footrest",
+          "category": "Furniture",
+          "unitPrice": 78.97,
+          "unitsSold": 338,
+          "sales": 25051.28,
+          "margin": 31.4,
+          "inventory": 71,
+          "returnRate": 6.8,
+          "returnStatus": "Normal"
+        },
+        {
+          "sku": "P005",
+          "name": "Office Keyboard",
+          "category": "Electronics",
+          "unitPrice": 59.1,
+          "unitsSold": 439,
+          "sales": 24228.6,
+          "margin": 29.6,
+          "inventory": 70,
+          "returnRate": 12.6,
+          "returnStatus": "Tinggi"
+        },
+        {
+          "sku": "P013",
+          "name": "Desk Lamp",
+          "category": "Furniture",
+          "unitPrice": 68.81,
+          "unitsSold": 353,
+          "sales": 22875.57,
+          "margin": 34.6,
+          "inventory": 69,
+          "returnRate": 8.2,
+          "returnStatus": "Normal"
+        },
+        {
+          "sku": "P017",
+          "name": "Copy Paper Box",
+          "category": "Office Supplies",
+          "unitPrice": 44.03,
+          "unitsSold": 540,
+          "sales": 22250.97,
+          "margin": 11.4,
+          "inventory": 70,
+          "returnRate": 10.9,
+          "returnStatus": "Pantau"
+        },
+        {
+          "sku": "P023",
+          "name": "Portable Heater",
+          "category": "Appliances",
+          "unitPrice": 99.55,
+          "unitsSold": 236,
+          "sales": 21856.85,
+          "margin": 23.6,
+          "inventory": 73,
+          "returnRate": 7.8,
+          "returnStatus": "Normal"
+        },
+        {
+          "sku": "P025",
+          "name": "USB Power Hub",
+          "category": "Electronics",
+          "unitPrice": 49.26,
+          "unitsSold": 435,
+          "sales": 20100.48,
+          "margin": 31.4,
+          "inventory": 70,
+          "returnRate": 13.3,
+          "returnStatus": "Tinggi"
+        },
+        {
+          "sku": "P024",
+          "name": "Desk Fan",
+          "category": "Appliances",
+          "unitPrice": 68.96,
+          "unitsSold": 288,
+          "sales": 18702.7,
+          "margin": 27.6,
+          "inventory": 71,
+          "returnRate": 13.9,
+          "returnStatus": "Tinggi"
+        },
+        {
+          "sku": "P006",
+          "name": "Precision Mouse",
+          "category": "Electronics",
+          "unitPrice": 38.94,
+          "unitsSold": 493,
+          "sales": 18256.39,
+          "margin": 33.9,
+          "inventory": 69,
+          "returnRate": 7.9,
+          "returnStatus": "Normal"
+        },
+        {
+          "sku": "P019",
+          "name": "Notebook Pack",
+          "category": "Office Supplies",
+          "unitPrice": 29.17,
+          "unitsSold": 548,
+          "sales": 15008.75,
+          "margin": 32.4,
+          "inventory": 70,
+          "returnRate": 12.7,
+          "returnStatus": "Tinggi"
+        },
+        {
+          "sku": "P018",
+          "name": "Premium Pens",
+          "category": "Office Supplies",
+          "unitPrice": 24.02,
+          "unitsSold": 490,
+          "sales": 11024.8,
+          "margin": 38.2,
+          "inventory": 72,
+          "returnRate": 10.6,
+          "returnStatus": "Pantau"
+        },
+        {
+          "sku": "P010",
+          "name": "Unknown Product",
+          "category": "Furniture",
+          "unitPrice": 692.01,
+          "unitsSold": 4,
+          "sales": 2667.82,
+          "margin": 23.2,
+          "inventory": 80,
+          "returnRate": 0.0,
+          "returnStatus": "Normal"
+        },
+        {
+          "sku": "P003",
+          "name": "Unknown Product",
+          "category": "Electronics",
+          "unitPrice": 491.76,
+          "unitsSold": 6,
+          "sales": 2622.45,
+          "margin": 9.6,
+          "inventory": 91,
+          "returnRate": 0.0,
+          "returnStatus": "Normal"
+        },
+        {
+          "sku": "P004",
+          "name": "Unknown Product",
+          "category": "Electronics",
+          "unitPrice": 319.95,
+          "unitsSold": 6,
+          "sales": 1800.79,
+          "margin": 20.6,
+          "inventory": 87,
+          "returnRate": 100.0,
+          "returnStatus": "Tinggi"
+        },
+        {
+          "sku": "P002",
+          "name": "Unknown Product",
+          "category": "Electronics",
+          "unitPrice": 1291.02,
+          "unitsSold": 1,
+          "sales": 1226.47,
+          "margin": 20.2,
+          "inventory": 88,
+          "returnRate": 0.0,
+          "returnStatus": "Normal"
+        },
+        {
+          "sku": "P028",
+          "name": "Unknown Product",
+          "category": "Electronics",
+          "unitPrice": 142.62,
+          "unitsSold": 8,
+          "sales": 1120.94,
+          "margin": 23.9,
+          "inventory": 76,
+          "returnRate": 0.0,
+          "returnStatus": "Normal"
+        },
+        {
+          "sku": "P001",
+          "name": "Unknown Product",
+          "category": "Electronics",
+          "unitPrice": 902.46,
+          "unitsSold": 1,
+          "sales": 812.21,
+          "margin": 13.7,
+          "inventory": 70,
+          "returnRate": 0.0,
+          "returnStatus": "Normal"
+        },
+        {
+          "sku": "P024",
+          "name": "Unknown Product",
+          "category": "Appliances",
+          "unitPrice": 69.78,
+          "unitsSold": 11,
+          "sales": 608.72,
+          "margin": 16.2,
+          "inventory": 84,
+          "returnRate": 50.0,
+          "returnStatus": "Tinggi"
+        },
+        {
+          "sku": "P016",
+          "name": "Unknown Product",
+          "category": "Office Supplies",
+          "unitPrice": 119.28,
+          "unitsSold": 5,
+          "sales": 593.8,
+          "margin": 22.9,
+          "inventory": 62,
+          "returnRate": 0.0,
+          "returnStatus": "Normal"
+        },
+        {
+          "sku": "P009",
+          "name": "Unknown Product",
+          "category": "Furniture",
+          "unitPrice": 469.01,
+          "unitsSold": 1,
+          "sales": 422.11,
+          "margin": 17.7,
+          "inventory": 66,
+          "returnRate": 0.0,
+          "returnStatus": "Normal"
+        },
+        {
+          "sku": "P026",
+          "name": "Unknown Product",
+          "category": "Electronics",
+          "unitPrice": 85.3,
+          "unitsSold": 4,
+          "sales": 341.22,
+          "margin": 29.4,
+          "inventory": 66,
+          "returnRate": 0.0,
+          "returnStatus": "Normal"
+        },
+        {
+          "sku": "P007",
+          "name": "Unknown Product",
+          "category": "Electronics",
+          "unitPrice": 149.46,
+          "unitsSold": 2,
+          "sales": 298.92,
+          "margin": 33.4,
+          "inventory": 70,
+          "returnRate": 100.0,
+          "returnStatus": "Tinggi"
+        },
+        {
+          "sku": "P014",
+          "name": "Unknown Product",
+          "category": "Furniture",
+          "unitPrice": 256.2,
+          "unitsSold": 1,
+          "sales": 243.39,
+          "margin": 24.5,
+          "inventory": 86,
+          "returnRate": 0.0,
+          "returnStatus": "Normal"
+        },
+        {
+          "sku": "P020",
+          "name": "Unknown Product",
+          "category": "Office Supplies",
+          "unitPrice": 88.15,
+          "unitsSold": 2,
+          "sales": 176.3,
+          "margin": 35.4,
+          "inventory": 64,
+          "returnRate": 0.0,
+          "returnStatus": "Normal"
+        },
+        {
+          "sku": "P025",
+          "name": "Unknown Product",
+          "category": "Electronics",
+          "unitPrice": 47.19,
+          "unitsSold": 3,
+          "sales": 140.61,
+          "margin": 34.9,
+          "inventory": 58,
+          "returnRate": 0.0,
+          "returnStatus": "Normal"
+        },
+        {
+          "sku": "P008",
+          "name": "Unknown Product",
+          "category": "Electronics",
+          "unitPrice": 127.99,
+          "unitsSold": 1,
+          "sales": 121.59,
+          "margin": 26.7,
+          "inventory": 102,
+          "returnRate": 0.0,
+          "returnStatus": "Normal"
+        },
+        {
+          "sku": "P005",
+          "name": "Unknown Product",
+          "category": "Electronics",
+          "unitPrice": 59.73,
+          "unitsSold": 2,
+          "sales": 116.51,
+          "margin": 32.5,
+          "inventory": 46,
+          "returnRate": 0.0,
+          "returnStatus": "Normal"
+        },
+        {
+          "sku": "P023",
+          "name": "Unknown Product",
+          "category": "Appliances",
+          "unitPrice": 103.87,
+          "unitsSold": 1,
+          "sales": 98.68,
+          "margin": 23.7,
+          "inventory": 65,
+          "returnRate": 0.0,
+          "returnStatus": "Normal"
+        },
+        {
+          "sku": "P017",
+          "name": "Unknown Product",
+          "category": "Office Supplies",
+          "unitPrice": 42.95,
+          "unitsSold": 2,
+          "sales": 73.01,
+          "margin": -2.6,
+          "inventory": 90,
+          "returnRate": 0.0,
+          "returnStatus": "Normal"
+        },
+        {
+          "sku": "P012",
+          "name": "Unknown Product",
+          "category": "Furniture",
+          "unitPrice": 76.3,
+          "unitsSold": 1,
+          "sales": 72.48,
+          "margin": 32.4,
+          "inventory": 53,
+          "returnRate": 0.0,
+          "returnStatus": "Normal"
+        },
+        {
+          "sku": "P018",
+          "name": "Unknown Product",
+          "category": "Office Supplies",
+          "unitPrice": 23.39,
+          "unitsSold": 3,
+          "sales": 70.16,
+          "margin": 40.5,
+          "inventory": 106,
+          "returnRate": 0.0,
+          "returnStatus": "Normal"
+        }
+      ]
+    },
+    "2022": {
+      "topCat": "Electronics ($225.0K)",
+      "topCatSub": "Avg Margin 24.6% • Sales $1.14M",
+      "returnRate": "9.25%",
+      "delivery": "2.3 Hari",
+      "heatmap": [
+        {
+          "id": "Furniture",
+          "data": [
+            {
+              "x": "Q1",
+              "y": 26.97
+            },
+            {
+              "x": "Q2",
+              "y": 27.09
+            },
+            {
+              "x": "Q3",
+              "y": 28.95
+            },
+            {
+              "x": "Q4",
+              "y": 21.27
+            }
+          ]
+        },
+        {
+          "id": "Electronics",
+          "data": [
+            {
+              "x": "Q1",
+              "y": 25.81
+            },
+            {
+              "x": "Q2",
+              "y": 26.01
+            },
+            {
+              "x": "Q3",
+              "y": 27.42
+            },
+            {
+              "x": "Q4",
+              "y": 20.92
+            }
+          ]
+        },
+        {
+          "id": "Office Supplies",
+          "data": [
+            {
+              "x": "Q1",
+              "y": 25.8
+            },
+            {
+              "x": "Q2",
+              "y": 25.97
+            },
+            {
+              "x": "Q3",
+              "y": 26.13
+            },
+            {
+              "x": "Q4",
+              "y": 18.92
+            }
+          ]
+        },
+        {
+          "id": "Appliances",
+          "data": [
+            {
+              "x": "Q1",
+              "y": 23.84
+            },
+            {
+              "x": "Q2",
+              "y": 24.66
+            },
+            {
+              "x": "Q3",
+              "y": 26.53
+            },
+            {
+              "x": "Q4",
+              "y": 18.23
+            }
+          ]
+        }
+      ],
+      "returns": [
+        {
+          "cat": "Appliances",
+          "notRet": 450,
+          "ret": 57,
+          "rate": 11.24,
+          "reasons": [
+            {
+              "reason": "Wrong Item",
+              "count": 16
+            },
+            {
+              "reason": "Changed Mind",
+              "count": 12
+            },
+            {
+              "reason": "Defective",
+              "count": 10
+            },
+            {
+              "reason": "Other",
+              "count": 7
+            }
+          ]
+        },
+        {
+          "cat": "Electronics",
+          "notRet": 1564,
+          "ret": 167,
+          "rate": 9.65,
+          "reasons": [
+            {
+              "reason": "Late Delivery",
+              "count": 40
+            },
+            {
+              "reason": "Damaged",
+              "count": 31
+            },
+            {
+              "reason": "Defective",
+              "count": 27
+            },
+            {
+              "reason": "Changed Mind",
+              "count": 26
+            }
+          ]
+        },
+        {
+          "cat": "Furniture",
+          "notRet": 718,
+          "ret": 74,
+          "rate": 9.34,
+          "reasons": [
+            {
+              "reason": "Damaged",
+              "count": 19
+            },
+            {
+              "reason": "Other",
+              "count": 15
+            },
+            {
+              "reason": "Late Delivery",
+              "count": 14
+            },
+            {
+              "reason": "Changed Mind",
+              "count": 10
+            }
+          ]
+        },
+        {
+          "cat": "Office Supplies",
+          "notRet": 977,
+          "ret": 80,
+          "rate": 7.57,
+          "reasons": [
+            {
+              "reason": "Wrong Item",
+              "count": 20
+            },
+            {
+              "reason": "Other",
+              "count": 19
+            },
+            {
+              "reason": "Late Delivery",
+              "count": 15
+            },
+            {
+              "reason": "Changed Mind",
+              "count": 13
+            }
+          ]
+        }
+      ],
+      "products": [
+        {
+          "sku": "P001",
+          "name": "AeroBook 14 Laptop",
+          "category": "Electronics",
+          "unitPrice": 900.86,
+          "unitsSold": 422,
+          "sales": 362106.8,
+          "margin": 17.3,
+          "inventory": 71,
+          "returnRate": 11.0,
+          "returnStatus": "Pantau"
+        },
+        {
+          "sku": "P002",
+          "name": "ProBook 16 Laptop",
+          "category": "Electronics",
+          "unitPrice": 1302.49,
+          "unitsSold": 284,
+          "sales": 344251.26,
+          "margin": 18.6,
+          "inventory": 72,
+          "returnRate": 4.1,
+          "returnStatus": "Normal"
+        },
+        {
+          "sku": "P011",
+          "name": "Meeting Table",
+          "category": "Furniture",
+          "unitPrice": 903.07,
+          "unitsSold": 189,
+          "sales": 165194.24,
+          "margin": 16.0,
+          "inventory": 70,
+          "returnRate": 8.2,
+          "returnStatus": "Normal"
+        },
+        {
+          "sku": "P010",
+          "name": "Standing Desk",
+          "category": "Furniture",
+          "unitPrice": 699.21,
+          "unitsSold": 225,
+          "sales": 148687.08,
+          "margin": 20.1,
+          "inventory": 71,
+          "returnRate": 13.3,
+          "returnStatus": "Tinggi"
+        },
+        {
+          "sku": "P003",
+          "name": "EdgeTab 11 Tablet",
+          "category": "Electronics",
+          "unitPrice": 498.74,
+          "unitsSold": 317,
+          "sales": 148280.82,
+          "margin": 14.4,
+          "inventory": 70,
+          "returnRate": 15.9,
+          "returnStatus": "Tinggi"
+        },
+        {
+          "sku": "P009",
+          "name": "Office Chair Pro",
+          "category": "Furniture",
+          "unitPrice": 447.97,
+          "unitsSold": 255,
+          "sales": 106985.81,
+          "margin": 21.6,
+          "inventory": 71,
+          "returnRate": 7.0,
+          "returnStatus": "Normal"
+        },
+        {
+          "sku": "P004",
+          "name": "Vision 27 Monitor",
+          "category": "Electronics",
+          "unitPrice": 329.41,
+          "unitsSold": 331,
+          "sales": 102709.73,
+          "margin": 19.4,
+          "inventory": 70,
+          "returnRate": 8.1,
+          "returnStatus": "Normal"
+        },
+        {
+          "sku": "P015",
+          "name": "Printer Plus",
+          "category": "Office Supplies",
+          "unitPrice": 278.07,
+          "unitsSold": 273,
+          "sales": 72190.33,
+          "margin": 14.0,
+          "inventory": 70,
+          "returnRate": 6.9,
+          "returnStatus": "Normal"
+        },
+        {
+          "sku": "P022",
+          "name": "Air Purifier",
+          "category": "Appliances",
+          "unitPrice": 319.11,
+          "unitsSold": 237,
+          "sales": 72033.14,
+          "margin": 20.3,
+          "inventory": 72,
+          "returnRate": 5.0,
+          "returnStatus": "Normal"
+        },
+        {
+          "sku": "P014",
+          "name": "Filing Cabinet",
+          "category": "Furniture",
+          "unitPrice": 248.9,
+          "unitsSold": 223,
+          "sales": 51670.72,
+          "margin": 24.8,
+          "inventory": 68,
+          "returnRate": 12.8,
+          "returnStatus": "Tinggi"
+        },
+        {
+          "sku": "P007",
+          "name": "NoiseCancel Headset",
+          "category": "Electronics",
+          "unitPrice": 148.84,
+          "unitsSold": 346,
+          "sales": 48515.7,
+          "margin": 26.1,
+          "inventory": 71,
+          "returnRate": 8.8,
+          "returnStatus": "Normal"
+        },
+        {
+          "sku": "P016",
+          "name": "Laser Toner",
+          "category": "Office Supplies",
+          "unitPrice": 118.52,
+          "unitsSold": 415,
+          "sales": 45531.22,
+          "margin": 17.0,
+          "inventory": 70,
+          "returnRate": 5.5,
+          "returnStatus": "Normal"
+        },
+        {
+          "sku": "P021",
+          "name": "Coffee Machine",
+          "category": "Appliances",
+          "unitPrice": 230.19,
+          "unitsSold": 200,
+          "sales": 43415.04,
+          "margin": 18.5,
+          "inventory": 68,
+          "returnRate": 12.0,
+          "returnStatus": "Tinggi"
+        },
+        {
+          "sku": "P026",
+          "name": "Webcam HD",
+          "category": "Electronics",
+          "unitPrice": 89.1,
+          "unitsSold": 396,
+          "sales": 33250.89,
+          "margin": 25.3,
+          "inventory": 71,
+          "returnRate": 8.5,
+          "returnStatus": "Normal"
+        },
+        {
+          "sku": "P008",
+          "name": "SmartDock USB-C",
+          "category": "Electronics",
+          "unitPrice": 119.44,
+          "unitsSold": 275,
+          "sales": 31134.52,
+          "margin": 24.6,
+          "inventory": 71,
+          "returnRate": 8.3,
+          "returnStatus": "Normal"
+        },
+        {
+          "sku": "P020",
+          "name": "Presentation Kit",
+          "category": "Office Supplies",
+          "unitPrice": 88.53,
+          "unitsSold": 316,
+          "sales": 26185.31,
+          "margin": 28.0,
+          "inventory": 68,
+          "returnRate": 9.0,
+          "returnStatus": "Normal"
+        },
+        {
+          "sku": "P012",
+          "name": "Ergo Footrest",
+          "category": "Furniture",
+          "unitPrice": 78.88,
+          "unitsSold": 346,
+          "sales": 25368.01,
+          "margin": 31.3,
+          "inventory": 69,
+          "returnRate": 4.1,
+          "returnStatus": "Normal"
+        },
+        {
+          "sku": "P024",
+          "name": "Desk Fan",
+          "category": "Appliances",
+          "unitPrice": 68.9,
+          "unitsSold": 355,
+          "sales": 23530.27,
+          "margin": 27.6,
+          "inventory": 68,
+          "returnRate": 11.6,
+          "returnStatus": "Pantau"
+        },
+        {
+          "sku": "P005",
+          "name": "Office Keyboard",
+          "category": "Electronics",
+          "unitPrice": 58.93,
+          "unitsSold": 419,
+          "sales": 23331.73,
+          "margin": 28.9,
+          "inventory": 70,
+          "returnRate": 9.3,
+          "returnStatus": "Normal"
+        },
+        {
+          "sku": "P023",
+          "name": "Portable Heater",
+          "category": "Appliances",
+          "unitPrice": 98.96,
+          "unitsSold": 250,
+          "sales": 23130.65,
+          "margin": 23.0,
+          "inventory": 72,
+          "returnRate": 15.6,
+          "returnStatus": "Tinggi"
+        },
+        {
+          "sku": "P017",
+          "name": "Copy Paper Box",
+          "category": "Office Supplies",
+          "unitPrice": 44.04,
+          "unitsSold": 488,
+          "sales": 19963.48,
+          "margin": 11.9,
+          "inventory": 70,
+          "returnRate": 10.6,
+          "returnStatus": "Pantau"
+        },
+        {
+          "sku": "P006",
+          "name": "Precision Mouse",
+          "category": "Electronics",
+          "unitPrice": 39.05,
+          "unitsSold": 541,
+          "sales": 19822.95,
+          "margin": 33.2,
+          "inventory": 70,
+          "returnRate": 8.8,
+          "returnStatus": "Normal"
+        },
+        {
+          "sku": "P025",
+          "name": "USB Power Hub",
+          "category": "Electronics",
+          "unitPrice": 48.86,
+          "unitsSold": 424,
+          "sales": 19325.63,
+          "margin": 31.1,
+          "inventory": 70,
+          "returnRate": 11.9,
+          "returnStatus": "Pantau"
+        },
+        {
+          "sku": "P013",
+          "name": "Desk Lamp",
+          "category": "Furniture",
+          "unitPrice": 68.99,
+          "unitsSold": 291,
+          "sales": 18863.53,
+          "margin": 34.6,
+          "inventory": 72,
+          "returnRate": 13.0,
+          "returnStatus": "Tinggi"
+        },
+        {
+          "sku": "P019",
+          "name": "Notebook Pack",
+          "category": "Office Supplies",
+          "unitPrice": 29.07,
+          "unitsSold": 439,
+          "sales": 11980.96,
+          "margin": 32.7,
+          "inventory": 72,
+          "returnRate": 9.2,
+          "returnStatus": "Normal"
+        },
+        {
+          "sku": "P018",
+          "name": "Premium Pens",
+          "category": "Office Supplies",
+          "unitPrice": 24.03,
+          "unitsSold": 466,
+          "sales": 10435.89,
+          "margin": 37.6,
+          "inventory": 67,
+          "returnRate": 3.6,
+          "returnStatus": "Normal"
+        },
+        {
+          "sku": "P004",
+          "name": "Unknown Product",
+          "category": "Electronics",
+          "unitPrice": 326.86,
+          "unitsSold": 5,
+          "sales": 1469.73,
+          "margin": 17.3,
+          "inventory": 71,
+          "returnRate": 0.0,
+          "returnStatus": "Normal"
+        },
+        {
+          "sku": "P003",
+          "name": "Unknown Product",
+          "category": "Electronics",
+          "unitPrice": 492.31,
+          "unitsSold": 3,
+          "sales": 1331.32,
+          "margin": 11.9,
+          "inventory": 62,
+          "returnRate": 0.0,
+          "returnStatus": "Normal"
+        },
+        {
+          "sku": "P010",
+          "name": "Unknown Product",
+          "category": "Furniture",
+          "unitPrice": 732.72,
+          "unitsSold": 2,
+          "sales": 1172.35,
+          "margin": 6.0,
+          "inventory": 59,
+          "returnRate": 0.0,
+          "returnStatus": "Normal"
+        },
+        {
+          "sku": "P007",
+          "name": "Unknown Product",
+          "category": "Electronics",
+          "unitPrice": 145.99,
+          "unitsSold": 8,
+          "sales": 1106.29,
+          "margin": 28.1,
+          "inventory": 67,
+          "returnRate": 0.0,
+          "returnStatus": "Normal"
+        },
+        {
+          "sku": "P001",
+          "name": "Unknown Product",
+          "category": "Electronics",
+          "unitPrice": 912.32,
+          "unitsSold": 1,
+          "sales": 912.32,
+          "margin": 21.7,
+          "inventory": 72,
+          "returnRate": 0.0,
+          "returnStatus": "Normal"
+        },
+        {
+          "sku": "P023",
+          "name": "Unknown Product",
+          "category": "Appliances",
+          "unitPrice": 97.6,
+          "unitsSold": 7,
+          "sales": 657.04,
+          "margin": 26.5,
+          "inventory": 68,
+          "returnRate": 0.0,
+          "returnStatus": "Normal"
+        },
+        {
+          "sku": "P017",
+          "name": "Unknown Product",
+          "category": "Office Supplies",
+          "unitPrice": 44.52,
+          "unitsSold": 12,
+          "sales": 523.78,
+          "margin": 15.4,
+          "inventory": 93,
+          "returnRate": 0.0,
+          "returnStatus": "Normal"
+        },
+        {
+          "sku": "P013",
+          "name": "Unknown Product",
+          "category": "Furniture",
+          "unitPrice": 69.2,
+          "unitsSold": 7,
+          "sales": 484.4,
+          "margin": 39.6,
+          "inventory": 61,
+          "returnRate": 0.0,
+          "returnStatus": "Normal"
+        },
+        {
+          "sku": "P009",
+          "name": "Unknown Product",
+          "category": "Furniture",
+          "unitPrice": 452.31,
+          "unitsSold": 1,
+          "sales": 452.31,
+          "margin": 27.8,
+          "inventory": 90,
+          "returnRate": 0.0,
+          "returnStatus": "Normal"
+        },
+        {
+          "sku": "P006",
+          "name": "Unknown Product",
+          "category": "Electronics",
+          "unitPrice": 37.94,
+          "unitsSold": 12,
+          "sales": 434.47,
+          "margin": 32.6,
+          "inventory": 62,
+          "returnRate": 33.3,
+          "returnStatus": "Tinggi"
+        },
+        {
+          "sku": "P026",
+          "name": "Unknown Product",
+          "category": "Electronics",
+          "unitPrice": 93.49,
+          "unitsSold": 4,
+          "sales": 373.96,
+          "margin": 30.3,
+          "inventory": 88,
+          "returnRate": 50.0,
+          "returnStatus": "Tinggi"
+        },
+        {
+          "sku": "P020",
+          "name": "Unknown Product",
+          "category": "Office Supplies",
+          "unitPrice": 92.6,
+          "unitsSold": 4,
+          "sales": 345.36,
+          "margin": 28.8,
+          "inventory": 68,
+          "returnRate": 50.0,
+          "returnStatus": "Tinggi"
+        },
+        {
+          "sku": "P022",
+          "name": "Unknown Product",
+          "category": "Appliances",
+          "unitPrice": 330.66,
+          "unitsSold": 1,
+          "sales": 314.13,
+          "margin": 21.7,
+          "inventory": 63,
+          "returnRate": 0.0,
+          "returnStatus": "Normal"
+        },
+        {
+          "sku": "P015",
+          "name": "Unknown Product",
+          "category": "Office Supplies",
+          "unitPrice": 277.74,
+          "unitsSold": 1,
+          "sales": 263.85,
+          "margin": 19.4,
+          "inventory": 71,
+          "returnRate": 0.0,
+          "returnStatus": "Normal"
+        },
+        {
+          "sku": "P012",
+          "name": "Unknown Product",
+          "category": "Furniture",
+          "unitPrice": 77.84,
+          "unitsSold": 3,
+          "sales": 209.61,
+          "margin": 25.8,
+          "inventory": 76,
+          "returnRate": 0.0,
+          "returnStatus": "Normal"
+        },
+        {
+          "sku": "P021",
+          "name": "Unknown Product",
+          "category": "Appliances",
+          "unitPrice": 232.19,
+          "unitsSold": 1,
+          "sales": 208.97,
+          "margin": 12.3,
+          "inventory": 98,
+          "returnRate": 0.0,
+          "returnStatus": "Normal"
+        },
+        {
+          "sku": "P025",
+          "name": "Unknown Product",
+          "category": "Electronics",
+          "unitPrice": 46.95,
+          "unitsSold": 3,
+          "sales": 136.53,
+          "margin": 33.2,
+          "inventory": 88,
+          "returnRate": 0.0,
+          "returnStatus": "Normal"
+        },
+        {
+          "sku": "P024",
+          "name": "Unknown Product",
+          "category": "Appliances",
+          "unitPrice": 66.8,
+          "unitsSold": 2,
+          "sales": 133.59,
+          "margin": 32.6,
+          "inventory": 31,
+          "returnRate": 0.0,
+          "returnStatus": "Normal"
+        },
+        {
+          "sku": "P016",
+          "name": "Unknown Product",
+          "category": "Office Supplies",
+          "unitPrice": 115.82,
+          "unitsSold": 1,
+          "sales": 104.24,
+          "margin": 11.1,
+          "inventory": 102,
+          "returnRate": 0.0,
+          "returnStatus": "Normal"
+        },
+        {
+          "sku": "P005",
+          "name": "Unknown Product",
+          "category": "Electronics",
+          "unitPrice": 59.83,
+          "unitsSold": 1,
+          "sales": 59.83,
+          "margin": 35.7,
+          "inventory": 97,
+          "returnRate": 0.0,
+          "returnStatus": "Normal"
+        },
+        {
+          "sku": "P019",
+          "name": "Unknown Product",
+          "category": "Office Supplies",
+          "unitPrice": 29.05,
+          "unitsSold": 2,
+          "sales": 53.75,
+          "margin": 32.1,
+          "inventory": 47,
+          "returnRate": 0.0,
+          "returnStatus": "Normal"
+        }
+      ]
+    }
+  },
+  "customers": {
+    "all": {
+      "customers": "4,882",
+      "rating": "3.99 / 5.0",
+      "hdbscanOutliers": 902,
+      "gender": [
+        {
+          "name": "Female",
+          "count": 2378,
+          "value": 48.7,
+          "color": "#4B3587"
+        },
+        {
+          "name": "Male",
+          "count": 2271,
+          "value": 46.5,
+          "color": "#9983DA"
+        },
+        {
+          "name": "Non-binary",
+          "count": 153,
+          "value": 3.1,
+          "color": "#6650A3"
+        },
+        {
+          "name": "Not Specified",
+          "count": 36,
+          "value": 0.7,
+          "color": "#CEBDFF"
+        },
+        {
+          "name": "FEMALE",
+          "count": 23,
+          "value": 0.5,
+          "color": "#6650A3"
+        },
+        {
+          "name": "male",
+          "count": 21,
+          "value": 0.4,
+          "color": "#6650A3"
+        }
+      ],
+      "ages": [
+        {
+          "range": "18–25",
+          "count": 527,
+          "pct": 10.8
+        },
+        {
+          "range": "26–35",
+          "count": 1296,
+          "pct": 26.5
+        },
+        {
+          "range": "36–45",
+          "count": 1741,
+          "pct": 35.7
+        },
+        {
+          "range": "46–55",
+          "count": 999,
+          "pct": 20.5
+        },
+        {
+          "range": "56+",
+          "count": 319,
+          "pct": 6.5
+        }
+      ],
+      "crosstab": [
+        {
+          "cluster": "Klaster 0",
+          "label": "Klaster 0 (Champions)",
+          "Consumer": 542,
+          "Corporate": 142,
+          "New Customer": 84,
+          "Premium": 44,
+          "Returning Customer": 175,
+          "Small Business": 199
+        },
+        {
+          "cluster": "Klaster 1",
+          "label": "Klaster 1 (Loyal Active)",
+          "Consumer": 287,
+          "Corporate": 89,
+          "New Customer": 31,
+          "Premium": 38,
+          "Returning Customer": 87,
+          "Small Business": 135
+        },
+        {
+          "cluster": "Klaster 2",
+          "label": "Klaster 2 (At Risk)",
+          "Consumer": 697,
+          "Corporate": 175,
+          "New Customer": 149,
+          "Premium": 77,
+          "Returning Customer": 214,
+          "Small Business": 283
+        },
+        {
+          "cluster": "Klaster 3",
+          "label": "Klaster 3 (Hibernating)",
+          "Consumer": 648,
+          "Corporate": 157,
+          "New Customer": 135,
+          "Premium": 55,
+          "Returning Customer": 204,
+          "Small Business": 235
+        }
+      ]
+    },
+    "2025": {
+      "customers": "2,885",
+      "rating": "3.99 / 5.0",
+      "hdbscanOutliers": null,
+      "gender": [
+        {
+          "name": "Female",
+          "count": 1404,
+          "value": 48.7,
+          "color": "#4B3587"
+        },
+        {
+          "name": "Male",
+          "count": 1347,
+          "value": 46.7,
+          "color": "#9983DA"
+        },
+        {
+          "name": "Non-binary",
+          "count": 89,
+          "value": 3.1,
+          "color": "#6650A3"
+        },
+        {
+          "name": "Not Specified",
+          "count": 24,
+          "value": 0.8,
+          "color": "#CEBDFF"
+        },
+        {
+          "name": "male",
+          "count": 10,
+          "value": 0.3,
+          "color": "#6650A3"
+        },
+        {
+          "name": "FEMALE",
+          "count": 9,
+          "value": 0.3,
+          "color": "#6650A3"
+        },
+        {
+          "name": "Non Binary",
+          "count": 2,
+          "value": 0.1,
+          "color": "#6650A3"
+        }
+      ],
+      "ages": [
+        {
+          "range": "18–25",
+          "count": 326,
+          "pct": 11.3
+        },
+        {
+          "range": "26–35",
+          "count": 749,
+          "pct": 26.0
+        },
+        {
+          "range": "36–45",
+          "count": 1023,
+          "pct": 35.5
+        },
+        {
+          "range": "46–55",
+          "count": 594,
+          "pct": 20.6
+        },
+        {
+          "range": "56+",
+          "count": 193,
+          "pct": 6.7
+        }
+      ],
+      "crosstab": [
+        {
+          "cluster": "Klaster 0",
+          "label": "Klaster 0 (Champions)",
+          "Consumer": 529,
+          "Corporate": 138,
+          "New Customer": 82,
+          "Premium": 42,
+          "Returning Customer": 167,
+          "Small Business": 193
+        },
+        {
+          "cluster": "Klaster 1",
+          "label": "Klaster 1 (Loyal Active)",
+          "Consumer": 287,
+          "Corporate": 89,
+          "New Customer": 31,
+          "Premium": 38,
+          "Returning Customer": 87,
+          "Small Business": 135
+        },
+        {
+          "cluster": "Klaster 2",
+          "label": "Klaster 2 (At Risk)",
+          "Consumer": 338,
+          "Corporate": 72,
+          "New Customer": 52,
+          "Premium": 42,
+          "Returning Customer": 103,
+          "Small Business": 135
+        },
+        {
+          "cluster": "Klaster 3",
+          "label": "Klaster 3 (Hibernating)",
+          "Consumer": 168,
+          "Corporate": 36,
+          "New Customer": 3,
+          "Premium": 15,
+          "Returning Customer": 46,
+          "Small Business": 57
+        }
+      ]
+    },
+    "2024": {
+      "customers": "2,651",
+      "rating": "3.99 / 5.0",
+      "hdbscanOutliers": null,
+      "gender": [
+        {
+          "name": "Female",
+          "count": 1283,
+          "value": 48.4,
+          "color": "#4B3587"
+        },
+        {
+          "name": "Male",
+          "count": 1237,
+          "value": 46.7,
+          "color": "#9983DA"
+        },
+        {
+          "name": "Non-binary",
+          "count": 82,
+          "value": 3.1,
+          "color": "#6650A3"
+        },
+        {
+          "name": "Not Specified",
+          "count": 25,
+          "value": 0.9,
+          "color": "#CEBDFF"
+        },
+        {
+          "name": "FEMALE",
+          "count": 12,
+          "value": 0.5,
+          "color": "#6650A3"
+        },
+        {
+          "name": "male",
+          "count": 10,
+          "value": 0.4,
+          "color": "#6650A3"
+        },
+        {
+          "name": "Non Binary",
+          "count": 2,
+          "value": 0.1,
+          "color": "#6650A3"
+        }
+      ],
+      "ages": [
+        {
+          "range": "18–25",
+          "count": 270,
+          "pct": 10.2
+        },
+        {
+          "range": "26–35",
+          "count": 729,
+          "pct": 27.5
+        },
+        {
+          "range": "36–45",
+          "count": 971,
+          "pct": 36.6
+        },
+        {
+          "range": "46–55",
+          "count": 525,
+          "pct": 19.8
+        },
+        {
+          "range": "56+",
+          "count": 156,
+          "pct": 5.9
+        }
+      ],
+      "crosstab": [
+        {
+          "cluster": "Klaster 0",
+          "label": "Klaster 0 (Champions)",
+          "Consumer": 442,
+          "Corporate": 114,
+          "New Customer": 71,
+          "Premium": 39,
+          "Returning Customer": 139,
+          "Small Business": 149
+        },
+        {
+          "cluster": "Klaster 1",
+          "label": "Klaster 1 (Loyal Active)",
+          "Consumer": 97,
+          "Corporate": 31,
+          "New Customer": 14,
+          "Premium": 11,
+          "Returning Customer": 32,
+          "Small Business": 49
+        },
+        {
+          "cluster": "Klaster 2",
+          "label": "Klaster 2 (At Risk)",
+          "Consumer": 458,
+          "Corporate": 101,
+          "New Customer": 76,
+          "Premium": 53,
+          "Returning Customer": 130,
+          "Small Business": 183
+        },
+        {
+          "cluster": "Klaster 3",
+          "label": "Klaster 3 (Hibernating)",
+          "Consumer": 214,
+          "Corporate": 65,
+          "New Customer": 14,
+          "Premium": 20,
+          "Returning Customer": 72,
+          "Small Business": 77
+        }
+      ]
+    },
+    "2023": {
+      "customers": "2,782",
+      "rating": "3.98 / 5.0",
+      "hdbscanOutliers": null,
+      "gender": [
+        {
+          "name": "Female",
+          "count": 1353,
+          "value": 48.6,
+          "color": "#4B3587"
+        },
+        {
+          "name": "Male",
+          "count": 1284,
+          "value": 46.2,
+          "color": "#9983DA"
+        },
+        {
+          "name": "Non-binary",
+          "count": 85,
+          "value": 3.1,
+          "color": "#6650A3"
+        },
+        {
+          "name": "Not Specified",
+          "count": 31,
+          "value": 1.1,
+          "color": "#CEBDFF"
+        },
+        {
+          "name": "male",
+          "count": 15,
+          "value": 0.5,
+          "color": "#6650A3"
+        },
+        {
+          "name": "FEMALE",
+          "count": 13,
+          "value": 0.5,
+          "color": "#6650A3"
+        },
+        {
+          "name": "Non Binary",
+          "count": 1,
+          "value": 0.0,
+          "color": "#6650A3"
+        }
+      ],
+      "ages": [
+        {
+          "range": "18–25",
+          "count": 290,
+          "pct": 10.4
+        },
+        {
+          "range": "26–35",
+          "count": 731,
+          "pct": 26.3
+        },
+        {
+          "range": "36–45",
+          "count": 1006,
+          "pct": 36.2
+        },
+        {
+          "range": "46–55",
+          "count": 561,
+          "pct": 20.2
+        },
+        {
+          "range": "56+",
+          "count": 194,
+          "pct": 7.0
+        }
+      ],
+      "crosstab": [
+        {
+          "cluster": "Klaster 0",
+          "label": "Klaster 0 (Champions)",
+          "Consumer": 451,
+          "Corporate": 126,
+          "New Customer": 58,
+          "Premium": 39,
+          "Returning Customer": 150,
+          "Small Business": 175
+        },
+        {
+          "cluster": "Klaster 1",
+          "label": "Klaster 1 (Loyal Active)",
+          "Consumer": 97,
+          "Corporate": 40,
+          "New Customer": 7,
+          "Premium": 15,
+          "Returning Customer": 42,
+          "Small Business": 47
+        },
+        {
+          "cluster": "Klaster 2",
+          "label": "Klaster 2 (At Risk)",
+          "Consumer": 455,
+          "Corporate": 112,
+          "New Customer": 74,
+          "Premium": 44,
+          "Returning Customer": 144,
+          "Small Business": 174
+        },
+        {
+          "cluster": "Klaster 3",
+          "label": "Klaster 3 (Hibernating)",
+          "Consumer": 256,
+          "Corporate": 56,
+          "New Customer": 14,
+          "Premium": 22,
+          "Returning Customer": 83,
+          "Small Business": 101
+        }
+      ]
+    },
+    "2022": {
+      "customers": "2,596",
+      "rating": "3.99 / 5.0",
+      "hdbscanOutliers": null,
+      "gender": [
+        {
+          "name": "Female",
+          "count": 1263,
+          "value": 48.7,
+          "color": "#4B3587"
+        },
+        {
+          "name": "Male",
+          "count": 1214,
+          "value": 46.8,
+          "color": "#9983DA"
+        },
+        {
+          "name": "Non-binary",
+          "count": 76,
+          "value": 2.9,
+          "color": "#6650A3"
+        },
+        {
+          "name": "Not Specified",
+          "count": 22,
+          "value": 0.8,
+          "color": "#CEBDFF"
+        },
+        {
+          "name": "male",
+          "count": 10,
+          "value": 0.4,
+          "color": "#6650A3"
+        },
+        {
+          "name": "FEMALE",
+          "count": 10,
+          "value": 0.4,
+          "color": "#6650A3"
+        },
+        {
+          "name": "Non Binary",
+          "count": 1,
+          "value": 0.0,
+          "color": "#6650A3"
+        }
+      ],
+      "ages": [
+        {
+          "range": "18–25",
+          "count": 292,
+          "pct": 11.2
+        },
+        {
+          "range": "26–35",
+          "count": 668,
+          "pct": 25.7
+        },
+        {
+          "range": "36–45",
+          "count": 950,
+          "pct": 36.6
+        },
+        {
+          "range": "46–55",
+          "count": 535,
+          "pct": 20.6
+        },
+        {
+          "range": "56+",
+          "count": 151,
+          "pct": 5.8
+        }
+      ],
+      "crosstab": [
+        {
+          "cluster": "Klaster 0",
+          "label": "Klaster 0 (Champions)",
+          "Consumer": 428,
+          "Corporate": 110,
+          "New Customer": 84,
+          "Premium": 34,
+          "Returning Customer": 141,
+          "Small Business": 160
+        },
+        {
+          "cluster": "Klaster 1",
+          "label": "Klaster 1 (Loyal Active)",
+          "Consumer": 83,
+          "Corporate": 20,
+          "New Customer": 31,
+          "Premium": 14,
+          "Returning Customer": 20,
+          "Small Business": 41
+        },
+        {
+          "cluster": "Klaster 2",
+          "label": "Klaster 2 (At Risk)",
+          "Consumer": 390,
+          "Corporate": 100,
+          "New Customer": 149,
+          "Premium": 43,
+          "Returning Customer": 124,
+          "Small Business": 162
+        },
+        {
+          "cluster": "Klaster 3",
+          "label": "Klaster 3 (Hibernating)",
+          "Consumer": 169,
+          "Corporate": 36,
+          "New Customer": 135,
+          "Premium": 13,
+          "Returning Customer": 50,
+          "Small Business": 59
+        }
+      ]
+    }
+  },
+  "kmeansScatter": [
+    {
+      "id": "Klaster 0 (Champions)",
+      "clusterNum": 0,
+      "count": 1186,
+      "avgRecency": 97.1,
+      "avgFrequency": 7.56,
+      "avgMonetary": 3879.09,
+      "color": "#4B3587",
+      "data": [
+        {
+          "id": "C00007",
+          "x": 171,
+          "y": 3435.8,
+          "f": 9,
+          "segment": "Consumer"
+        },
+        {
+          "id": "C01573",
+          "x": 87,
+          "y": 1354.3,
+          "f": 5,
+          "segment": "Small Business"
+        },
+        {
+          "id": "C04628",
+          "x": 28,
+          "y": 896.14,
+          "f": 6,
+          "segment": "Corporate"
+        },
+        {
+          "id": "C05589",
+          "x": 396,
+          "y": 3191.07,
+          "f": 9,
+          "segment": "Consumer"
+        },
+        {
+          "id": "C00413",
+          "x": 241,
+          "y": 2863.16,
+          "f": 7,
+          "segment": "Returning Customer"
+        },
+        {
+          "id": "C04812",
+          "x": 78,
+          "y": 3006.47,
+          "f": 6,
+          "segment": "Consumer"
+        },
+        {
+          "id": "C02312",
+          "x": 12,
+          "y": 1614.8,
+          "f": 6,
+          "segment": "Corporate"
+        },
+        {
+          "id": "C05007",
+          "x": 213,
+          "y": 5855.95,
+          "f": 6,
+          "segment": "Consumer"
+        },
+        {
+          "id": "C04585",
+          "x": 119,
+          "y": 5669.79,
+          "f": 9,
+          "segment": "Small Business"
+        },
+        {
+          "id": "C01603",
+          "x": 91,
+          "y": 880.05,
+          "f": 5,
+          "segment": "Consumer"
+        },
+        {
+          "id": "C01803",
+          "x": 74,
+          "y": 10398.15,
+          "f": 9,
+          "segment": "Consumer"
+        },
+        {
+          "id": "C01096",
+          "x": 101,
+          "y": 11172.12,
+          "f": 5,
+          "segment": "Consumer"
+        },
+        {
+          "id": "C05069",
+          "x": 345,
+          "y": 3581.01,
+          "f": 7,
+          "segment": "Consumer"
+        },
+        {
+          "id": "C05418",
+          "x": 32,
+          "y": 4399.13,
+          "f": 6,
+          "segment": "Returning Customer"
+        },
+        {
+          "id": "C03495",
+          "x": 89,
+          "y": 2716.08,
+          "f": 8,
+          "segment": "Small Business"
+        },
+        {
+          "id": "C01212",
+          "x": 51,
+          "y": 2182.8,
+          "f": 7,
+          "segment": "Corporate"
+        },
+        {
+          "id": "C00841",
+          "x": 3,
+          "y": 1568.79,
+          "f": 7,
+          "segment": "Premium"
+        },
+        {
+          "id": "C01366",
+          "x": 42,
+          "y": 1960.89,
+          "f": 11,
+          "segment": "Consumer"
+        },
+        {
+          "id": "C05233",
+          "x": 8,
+          "y": 4799.14,
+          "f": 9,
+          "segment": "Returning Customer"
+        },
+        {
+          "id": "C04173",
+          "x": 20,
+          "y": 2776.41,
+          "f": 9,
+          "segment": "Consumer"
+        },
+        {
+          "id": "C03274",
+          "x": 66,
+          "y": 4446.81,
+          "f": 3,
+          "segment": "Small Business"
+        },
+        {
+          "id": "C04841",
+          "x": 156,
+          "y": 3892.29,
+          "f": 7,
+          "segment": "Small Business"
+        },
+        {
+          "id": "C01304",
+          "x": 58,
+          "y": 2531.53,
+          "f": 4,
+          "segment": "Consumer"
+        },
+        {
+          "id": "C03558",
+          "x": 27,
+          "y": 2676.06,
+          "f": 10,
+          "segment": "Consumer"
+        },
+        {
+          "id": "C01007",
+          "x": 18,
+          "y": 2307.46,
+          "f": 4,
+          "segment": "Returning Customer"
+        },
+        {
+          "id": "C03454",
+          "x": 14,
+          "y": 3418.88,
+          "f": 4,
+          "segment": "Consumer"
+        },
+        {
+          "id": "C01469",
+          "x": 30,
+          "y": 2356.85,
+          "f": 6,
+          "segment": "New Customer"
+        },
+        {
+          "id": "C01833",
+          "x": 14,
+          "y": 1631.44,
+          "f": 5,
+          "segment": "Consumer"
+        },
+        {
+          "id": "C04286",
+          "x": 48,
+          "y": 2968.8,
+          "f": 11,
+          "segment": "Corporate"
+        },
+        {
+          "id": "C00818",
+          "x": 71,
+          "y": 2017.73,
+          "f": 6,
+          "segment": "Returning Customer"
+        },
+        {
+          "id": "C01701",
+          "x": 13,
+          "y": 4610.08,
+          "f": 8,
+          "segment": "Consumer"
+        },
+        {
+          "id": "C02247",
+          "x": 56,
+          "y": 1455.49,
+          "f": 6,
+          "segment": "Consumer"
+        },
+        {
+          "id": "C00292",
+          "x": 22,
+          "y": 1778.06,
+          "f": 8,
+          "segment": "Consumer"
+        },
+        {
+          "id": "C03302",
+          "x": 28,
+          "y": 1067.81,
+          "f": 7,
+          "segment": "Consumer"
+        },
+        {
+          "id": "C01653",
+          "x": 32,
+          "y": 3530.68,
+          "f": 7,
+          "segment": "Small Business"
+        },
+        {
+          "id": "C04589",
+          "x": 70,
+          "y": 1524.64,
+          "f": 6,
+          "segment": "Returning Customer"
+        },
+        {
+          "id": "C00136",
+          "x": 10,
+          "y": 14983.87,
+          "f": 15,
+          "segment": "Returning Customer"
+        },
+        {
+          "id": "C04082",
+          "x": 60,
+          "y": 1443.94,
+          "f": 5,
+          "segment": "Small Business"
+        },
+        {
+          "id": "C02414",
+          "x": 208,
+          "y": 4355.86,
+          "f": 6,
+          "segment": "Consumer"
+        },
+        {
+          "id": "C01444",
+          "x": 294,
+          "y": 6102.83,
+          "f": 10,
+          "segment": "Consumer"
+        },
+        {
+          "id": "C02144",
+          "x": 159,
+          "y": 8477.06,
+          "f": 4,
+          "segment": "New Customer"
+        },
+        {
+          "id": "C04563",
+          "x": 162,
+          "y": 1323.06,
+          "f": 11,
+          "segment": "Consumer"
+        },
+        {
+          "id": "C04118",
+          "x": 160,
+          "y": 3015.92,
+          "f": 6,
+          "segment": "Consumer"
+        },
+        {
+          "id": "C04728",
+          "x": 59,
+          "y": 1554.03,
+          "f": 6,
+          "segment": "Small Business"
+        },
+        {
+          "id": "C05330",
+          "x": 65,
+          "y": 3803.53,
+          "f": 8,
+          "segment": "Returning Customer"
+        },
+        {
+          "id": "C05389",
+          "x": 117,
+          "y": 724.64,
+          "f": 6,
+          "segment": "Returning Customer"
+        },
+        {
+          "id": "C00261",
+          "x": 139,
+          "y": 2687.88,
+          "f": 5,
+          "segment": "Consumer"
+        },
+        {
+          "id": "C02760",
+          "x": 16,
+          "y": 2444.22,
+          "f": 6,
+          "segment": "Consumer"
+        },
+        {
+          "id": "C04756",
+          "x": 33,
+          "y": 1720.37,
+          "f": 6,
+          "segment": "New Customer"
+        },
+        {
+          "id": "C00347",
+          "x": 110,
+          "y": 2511.45,
+          "f": 7,
+          "segment": "Small Business"
+        },
+        {
+          "id": "C02942",
+          "x": 30,
+          "y": 2460.27,
+          "f": 14,
+          "segment": "Corporate"
+        },
+        {
+          "id": "C00623",
+          "x": 8,
+          "y": 2498.22,
+          "f": 11,
+          "segment": "Corporate"
+        },
+        {
+          "id": "C04269",
+          "x": 76,
+          "y": 2579.41,
+          "f": 7,
+          "segment": "Consumer"
+        },
+        {
+          "id": "C01294",
+          "x": 60,
+          "y": 4191.42,
+          "f": 15,
+          "segment": "Premium"
+        },
+        {
+          "id": "C00762",
+          "x": 53,
+          "y": 4030.06,
+          "f": 8,
+          "segment": "Consumer"
+        },
+        {
+          "id": "C01049",
+          "x": 8,
+          "y": 3318.19,
+          "f": 7,
+          "segment": "Consumer"
+        },
+        {
+          "id": "C00566",
+          "x": 77,
+          "y": 1950.46,
+          "f": 4,
+          "segment": "Corporate"
+        },
+        {
+          "id": "C05097",
+          "x": 56,
+          "y": 6499.31,
+          "f": 9,
+          "segment": "Small Business"
+        },
+        {
+          "id": "C02474",
+          "x": 274,
+          "y": 2959.23,
+          "f": 7,
+          "segment": "Consumer"
+        },
+        {
+          "id": "C00284",
+          "x": 54,
+          "y": 5907.64,
+          "f": 11,
+          "segment": "Returning Customer"
+        },
+        {
+          "id": "C03938",
+          "x": 9,
+          "y": 3756.37,
+          "f": 5,
+          "segment": "Consumer"
+        },
+        {
+          "id": "C03662",
+          "x": 62,
+          "y": 3585.96,
+          "f": 4,
+          "segment": "Small Business"
+        },
+        {
+          "id": "C00287",
+          "x": 156,
+          "y": 1976.23,
+          "f": 5,
+          "segment": "Returning Customer"
+        },
+        {
+          "id": "C03812",
+          "x": 22,
+          "y": 2625.91,
+          "f": 6,
+          "segment": "Small Business"
+        },
+        {
+          "id": "C02642",
+          "x": 29,
+          "y": 15234.28,
+          "f": 15,
+          "segment": "Consumer"
+        }
+      ]
+    },
+    {
+      "id": "Klaster 1 (Loyal Active)",
+      "clusterNum": 1,
+      "count": 667,
+      "avgRecency": 50.6,
+      "avgFrequency": 2.63,
+      "avgMonetary": 749.04,
+      "color": "#15803D",
+      "data": [
+        {
+          "id": "C00006",
+          "x": 34,
+          "y": 324.76,
+          "f": 3,
+          "segment": "Corporate"
+        },
+        {
+          "id": "C00010",
+          "x": 42,
+          "y": 1066.22,
+          "f": 4,
+          "segment": "Consumer"
+        },
+        {
+          "id": "C04123",
+          "x": 18,
+          "y": 196.46,
+          "f": 2,
+          "segment": "Consumer"
+        },
+        {
+          "id": "C02451",
+          "x": 26,
+          "y": 498.29,
+          "f": 4,
+          "segment": "Corporate"
+        },
+        {
+          "id": "C04322",
+          "x": 3,
+          "y": 1413.06,
+          "f": 3,
+          "segment": "New Customer"
+        },
+        {
+          "id": "C03209",
+          "x": 111,
+          "y": 155.27,
+          "f": 2,
+          "segment": "Small Business"
+        },
+        {
+          "id": "C02913",
+          "x": 2,
+          "y": 834.31,
+          "f": 5,
+          "segment": "Returning Customer"
+        },
+        {
+          "id": "C01537",
+          "x": 6,
+          "y": 962.49,
+          "f": 3,
+          "segment": "Consumer"
+        },
+        {
+          "id": "C01201",
+          "x": 15,
+          "y": 530.89,
+          "f": 2,
+          "segment": "Consumer"
+        },
+        {
+          "id": "C00097",
+          "x": 84,
+          "y": 452.35,
+          "f": 4,
+          "segment": "Small Business"
+        },
+        {
+          "id": "C02411",
+          "x": 36,
+          "y": 887.38,
+          "f": 5,
+          "segment": "Consumer"
+        },
+        {
+          "id": "C01023",
+          "x": 66,
+          "y": 209.04,
+          "f": 2,
+          "segment": "Small Business"
+        },
+        {
+          "id": "C00620",
+          "x": 91,
+          "y": 324.69,
+          "f": 3,
+          "segment": "Consumer"
+        },
+        {
+          "id": "C00471",
+          "x": 63,
+          "y": 1885.08,
+          "f": 2,
+          "segment": "Corporate"
+        },
+        {
+          "id": "C04252",
+          "x": 133,
+          "y": 205.04,
+          "f": 2,
+          "segment": "Returning Customer"
+        },
+        {
+          "id": "C01824",
+          "x": 5,
+          "y": 583.9,
+          "f": 4,
+          "segment": "Returning Customer"
+        },
+        {
+          "id": "C04047",
+          "x": 98,
+          "y": 932.16,
+          "f": 3,
+          "segment": "Consumer"
+        },
+        {
+          "id": "C02300",
+          "x": 8,
+          "y": 90.35,
+          "f": 1,
+          "segment": "Consumer"
+        },
+        {
+          "id": "C02851",
+          "x": 22,
+          "y": 35.03,
+          "f": 1,
+          "segment": "Small Business"
+        },
+        {
+          "id": "C00833",
+          "x": 57,
+          "y": 95.86,
+          "f": 1,
+          "segment": "Corporate"
+        },
+        {
+          "id": "C05115",
+          "x": 24,
+          "y": 4834.83,
+          "f": 1,
+          "segment": "Consumer"
+        },
+        {
+          "id": "C03375",
+          "x": 36,
+          "y": 364.45,
+          "f": 2,
+          "segment": "Consumer"
+        },
+        {
+          "id": "C01213",
+          "x": 118,
+          "y": 669.47,
+          "f": 2,
+          "segment": "Consumer"
+        },
+        {
+          "id": "C00405",
+          "x": 25,
+          "y": 81.23,
+          "f": 2,
+          "segment": "Small Business"
+        },
+        {
+          "id": "C02661",
+          "x": 17,
+          "y": 1373.99,
+          "f": 4,
+          "segment": "Returning Customer"
+        },
+        {
+          "id": "C03353",
+          "x": 2,
+          "y": 639.94,
+          "f": 3,
+          "segment": "Small Business"
+        },
+        {
+          "id": "C02408",
+          "x": 38,
+          "y": 245.24,
+          "f": 1,
+          "segment": "Corporate"
+        },
+        {
+          "id": "C04445",
+          "x": 21,
+          "y": 1486.95,
+          "f": 4,
+          "segment": "Small Business"
+        },
+        {
+          "id": "C02219",
+          "x": 84,
+          "y": 1554.22,
+          "f": 3,
+          "segment": "Corporate"
+        },
+        {
+          "id": "C02701",
+          "x": 6,
+          "y": 181.87,
+          "f": 1,
+          "segment": "Consumer"
+        },
+        {
+          "id": "C04882",
+          "x": 39,
+          "y": 654.07,
+          "f": 2,
+          "segment": "Consumer"
+        },
+        {
+          "id": "C02395",
+          "x": 16,
+          "y": 461.42,
+          "f": 3,
+          "segment": "Corporate"
+        },
+        {
+          "id": "C01109",
+          "x": 114,
+          "y": 1403.89,
+          "f": 1,
+          "segment": "Returning Customer"
+        },
+        {
+          "id": "C02925",
+          "x": 35,
+          "y": 320.97,
+          "f": 2,
+          "segment": "Consumer"
+        },
+        {
+          "id": "C01688",
+          "x": 71,
+          "y": 791.74,
+          "f": 5,
+          "segment": "Consumer"
+        },
+        {
+          "id": "C02083",
+          "x": 128,
+          "y": 309.09,
+          "f": 2,
+          "segment": "Returning Customer"
+        },
+        {
+          "id": "C04884",
+          "x": 31,
+          "y": 520.53,
+          "f": 2,
+          "segment": "Small Business"
+        },
+        {
+          "id": "C03691",
+          "x": 57,
+          "y": 2406.87,
+          "f": 3,
+          "segment": "Consumer"
+        },
+        {
+          "id": "C01709",
+          "x": 124,
+          "y": 512.83,
+          "f": 1,
+          "segment": "Corporate"
+        },
+        {
+          "id": "C04026",
+          "x": 21,
+          "y": 40.98,
+          "f": 1,
+          "segment": "Small Business"
+        },
+        {
+          "id": "C01200",
+          "x": 51,
+          "y": 502.74,
+          "f": 3,
+          "segment": "Consumer"
+        },
+        {
+          "id": "C02200",
+          "x": 80,
+          "y": 1411.92,
+          "f": 2,
+          "segment": "Consumer"
+        },
+        {
+          "id": "C02243",
+          "x": 2,
+          "y": 2293.9,
+          "f": 4,
+          "segment": "New Customer"
+        },
+        {
+          "id": "C00545",
+          "x": 11,
+          "y": 1816.34,
+          "f": 4,
+          "segment": "Small Business"
+        },
+        {
+          "id": "C04428",
+          "x": 60,
+          "y": 556.9,
+          "f": 3,
+          "segment": "Corporate"
+        },
+        {
+          "id": "C05370",
+          "x": 111,
+          "y": 508.82,
+          "f": 3,
+          "segment": "Small Business"
+        },
+        {
+          "id": "C01232",
+          "x": 22,
+          "y": 452.8,
+          "f": 4,
+          "segment": "Corporate"
+        },
+        {
+          "id": "C04742",
+          "x": 103,
+          "y": 1364.15,
+          "f": 2,
+          "segment": "Small Business"
+        },
+        {
+          "id": "C04282",
+          "x": 9,
+          "y": 605.11,
+          "f": 2,
+          "segment": "Consumer"
+        },
+        {
+          "id": "C05180",
+          "x": 133,
+          "y": 409.8,
+          "f": 3,
+          "segment": "Corporate"
+        },
+        {
+          "id": "C03745",
+          "x": 112,
+          "y": 787.91,
+          "f": 3,
+          "segment": "Corporate"
+        },
+        {
+          "id": "C03165",
+          "x": 9,
+          "y": 381.75,
+          "f": 2,
+          "segment": "New Customer"
+        },
+        {
+          "id": "C02135",
+          "x": 77,
+          "y": 1236.26,
+          "f": 3,
+          "segment": "Small Business"
+        },
+        {
+          "id": "C04972",
+          "x": 125,
+          "y": 695.83,
+          "f": 2,
+          "segment": "Consumer"
+        },
+        {
+          "id": "C01686",
+          "x": 67,
+          "y": 957.47,
+          "f": 1,
+          "segment": "Small Business"
+        },
+        {
+          "id": "C02652",
+          "x": 13,
+          "y": 701.09,
+          "f": 2,
+          "segment": "Consumer"
+        },
+        {
+          "id": "C01380",
+          "x": 47,
+          "y": 598.95,
+          "f": 2,
+          "segment": "Consumer"
+        },
+        {
+          "id": "C02057",
+          "x": 16,
+          "y": 856.68,
+          "f": 4,
+          "segment": "Corporate"
+        },
+        {
+          "id": "C02461",
+          "x": 3,
+          "y": 924.8,
+          "f": 5,
+          "segment": "Consumer"
+        },
+        {
+          "id": "C04633",
+          "x": 59,
+          "y": 84.0,
+          "f": 1,
+          "segment": "Small Business"
+        },
+        {
+          "id": "C04188",
+          "x": 57,
+          "y": 479.58,
+          "f": 3,
+          "segment": "Returning Customer"
+        },
+        {
+          "id": "C04566",
+          "x": 29,
+          "y": 463.83,
+          "f": 3,
+          "segment": "Small Business"
+        },
+        {
+          "id": "C02907",
+          "x": 117,
+          "y": 597.92,
+          "f": 1,
+          "segment": "Consumer"
+        },
+        {
+          "id": "C03989",
+          "x": 121,
+          "y": 606.75,
+          "f": 2,
+          "segment": "Returning Customer"
+        },
+        {
+          "id": "C05245",
+          "x": 19,
+          "y": 646.61,
+          "f": 3,
+          "segment": "Corporate"
+        }
+      ]
+    },
+    {
+      "id": "Klaster 2 (At Risk)",
+      "clusterNum": 2,
+      "count": 1595,
+      "avgRecency": 438.8,
+      "avgFrequency": 3.35,
+      "avgMonetary": 1727.35,
+      "color": "#EA580C",
+      "data": [
+        {
+          "id": "C00004",
+          "x": 271,
+          "y": 641.49,
+          "f": 4,
+          "segment": "Small Business"
+        },
+        {
+          "id": "C00008",
+          "x": 147,
+          "y": 3719.53,
+          "f": 3,
+          "segment": "Consumer"
+        },
+        {
+          "id": "C00011",
+          "x": 1055,
+          "y": 1370.31,
+          "f": 1,
+          "segment": "Returning Customer"
+        },
+        {
+          "id": "C00012",
+          "x": 402,
+          "y": 3924.74,
+          "f": 3,
+          "segment": "Consumer"
+        },
+        {
+          "id": "C03923",
+          "x": 146,
+          "y": 1371.8,
+          "f": 3,
+          "segment": "Returning Customer"
+        },
+        {
+          "id": "C04999",
+          "x": 305,
+          "y": 807.64,
+          "f": 2,
+          "segment": "Returning Customer"
+        },
+        {
+          "id": "C05438",
+          "x": 147,
+          "y": 740.74,
+          "f": 2,
+          "segment": "Returning Customer"
+        },
+        {
+          "id": "C03218",
+          "x": 830,
+          "y": 1223.57,
+          "f": 2,
+          "segment": "Consumer"
+        },
+        {
+          "id": "C05369",
+          "x": 885,
+          "y": 658.81,
+          "f": 2,
+          "segment": "New Customer"
+        },
+        {
+          "id": "C03253",
+          "x": 330,
+          "y": 3170.59,
+          "f": 3,
+          "segment": "Consumer"
+        },
+        {
+          "id": "C02699",
+          "x": 698,
+          "y": 1012.74,
+          "f": 2,
+          "segment": "Consumer"
+        },
+        {
+          "id": "C04379",
+          "x": 601,
+          "y": 4234.54,
+          "f": 4,
+          "segment": "Consumer"
+        },
+        {
+          "id": "C01522",
+          "x": 432,
+          "y": 450.65,
+          "f": 3,
+          "segment": "New Customer"
+        },
+        {
+          "id": "C05581",
+          "x": 168,
+          "y": 850.93,
+          "f": 3,
+          "segment": "Consumer"
+        },
+        {
+          "id": "C02702",
+          "x": 236,
+          "y": 893.79,
+          "f": 6,
+          "segment": "Consumer"
+        },
+        {
+          "id": "C02027",
+          "x": 184,
+          "y": 1157.97,
+          "f": 2,
+          "segment": "Consumer"
+        },
+        {
+          "id": "C05157",
+          "x": 1081,
+          "y": 1179.33,
+          "f": 4,
+          "segment": "Consumer"
+        },
+        {
+          "id": "C03741",
+          "x": 623,
+          "y": 2034.11,
+          "f": 8,
+          "segment": "Small Business"
+        },
+        {
+          "id": "C03077",
+          "x": 1071,
+          "y": 1772.83,
+          "f": 3,
+          "segment": "Consumer"
+        },
+        {
+          "id": "C03586",
+          "x": 127,
+          "y": 995.25,
+          "f": 4,
+          "segment": "Premium"
+        },
+        {
+          "id": "C05183",
+          "x": 980,
+          "y": 4889.35,
+          "f": 2,
+          "segment": "Consumer"
+        },
+        {
+          "id": "C01943",
+          "x": 1306,
+          "y": 1867.56,
+          "f": 2,
+          "segment": "New Customer"
+        },
+        {
+          "id": "C01310",
+          "x": 159,
+          "y": 1054.2,
+          "f": 2,
+          "segment": "Consumer"
+        },
+        {
+          "id": "C00417",
+          "x": 547,
+          "y": 758.07,
+          "f": 3,
+          "segment": "Consumer"
+        },
+        {
+          "id": "C02932",
+          "x": 821,
+          "y": 427.27,
+          "f": 4,
+          "segment": "New Customer"
+        },
+        {
+          "id": "C02841",
+          "x": 399,
+          "y": 395.14,
+          "f": 3,
+          "segment": "Consumer"
+        },
+        {
+          "id": "C01438",
+          "x": 394,
+          "y": 1829.01,
+          "f": 5,
+          "segment": "Consumer"
+        },
+        {
+          "id": "C00386",
+          "x": 736,
+          "y": 422.22,
+          "f": 4,
+          "segment": "New Customer"
+        },
+        {
+          "id": "C04354",
+          "x": 327,
+          "y": 1460.34,
+          "f": 4,
+          "segment": "Small Business"
+        },
+        {
+          "id": "C04889",
+          "x": 103,
+          "y": 3843.89,
+          "f": 2,
+          "segment": "Consumer"
+        },
+        {
+          "id": "C03605",
+          "x": 1013,
+          "y": 1942.78,
+          "f": 3,
+          "segment": "Consumer"
+        },
+        {
+          "id": "C03426",
+          "x": 293,
+          "y": 2226.43,
+          "f": 4,
+          "segment": "Returning Customer"
+        },
+        {
+          "id": "C00023",
+          "x": 751,
+          "y": 2509.08,
+          "f": 5,
+          "segment": "Returning Customer"
+        },
+        {
+          "id": "C03310",
+          "x": 286,
+          "y": 286.39,
+          "f": 3,
+          "segment": "Small Business"
+        },
+        {
+          "id": "C01448",
+          "x": 561,
+          "y": 1551.19,
+          "f": 4,
+          "segment": "Premium"
+        },
+        {
+          "id": "C01487",
+          "x": 238,
+          "y": 1941.38,
+          "f": 4,
+          "segment": "Corporate"
+        },
+        {
+          "id": "C02339",
+          "x": 126,
+          "y": 1167.63,
+          "f": 2,
+          "segment": "New Customer"
+        },
+        {
+          "id": "C04552",
+          "x": 356,
+          "y": 1539.92,
+          "f": 5,
+          "segment": "Small Business"
+        },
+        {
+          "id": "C04358",
+          "x": 360,
+          "y": 903.07,
+          "f": 3,
+          "segment": "Consumer"
+        },
+        {
+          "id": "C00466",
+          "x": 212,
+          "y": 2584.63,
+          "f": 5,
+          "segment": "Consumer"
+        },
+        {
+          "id": "C00998",
+          "x": 388,
+          "y": 2418.87,
+          "f": 2,
+          "segment": "Consumer"
+        },
+        {
+          "id": "C02850",
+          "x": 748,
+          "y": 1073.44,
+          "f": 3,
+          "segment": "Consumer"
+        },
+        {
+          "id": "C04551",
+          "x": 400,
+          "y": 878.28,
+          "f": 3,
+          "segment": "Premium"
+        },
+        {
+          "id": "C02558",
+          "x": 437,
+          "y": 1500.99,
+          "f": 2,
+          "segment": "Small Business"
+        },
+        {
+          "id": "C05171",
+          "x": 615,
+          "y": 1072.56,
+          "f": 4,
+          "segment": "Consumer"
+        },
+        {
+          "id": "C03920",
+          "x": 813,
+          "y": 2286.96,
+          "f": 2,
+          "segment": "Consumer"
+        },
+        {
+          "id": "C02773",
+          "x": 745,
+          "y": 1466.96,
+          "f": 1,
+          "segment": "Returning Customer"
+        },
+        {
+          "id": "C00072",
+          "x": 553,
+          "y": 561.96,
+          "f": 4,
+          "segment": "Returning Customer"
+        },
+        {
+          "id": "C02113",
+          "x": 436,
+          "y": 1167.8,
+          "f": 3,
+          "segment": "Consumer"
+        },
+        {
+          "id": "C04468",
+          "x": 249,
+          "y": 1972.49,
+          "f": 3,
+          "segment": "Returning Customer"
+        },
+        {
+          "id": "C00491",
+          "x": 387,
+          "y": 611.6,
+          "f": 4,
+          "segment": "Corporate"
+        },
+        {
+          "id": "C02238",
+          "x": 601,
+          "y": 680.84,
+          "f": 3,
+          "segment": "Consumer"
+        },
+        {
+          "id": "C05515",
+          "x": 634,
+          "y": 650.34,
+          "f": 2,
+          "segment": "Small Business"
+        },
+        {
+          "id": "C05008",
+          "x": 281,
+          "y": 780.1,
+          "f": 6,
+          "segment": "New Customer"
+        },
+        {
+          "id": "C04878",
+          "x": 748,
+          "y": 375.6,
+          "f": 3,
+          "segment": "Small Business"
+        },
+        {
+          "id": "C00773",
+          "x": 794,
+          "y": 1827.66,
+          "f": 1,
+          "segment": "Corporate"
+        },
+        {
+          "id": "C05015",
+          "x": 528,
+          "y": 1351.66,
+          "f": 1,
+          "segment": "Small Business"
+        },
+        {
+          "id": "C02495",
+          "x": 155,
+          "y": 1348.88,
+          "f": 4,
+          "segment": "Corporate"
+        },
+        {
+          "id": "C02617",
+          "x": 415,
+          "y": 3080.29,
+          "f": 2,
+          "segment": "Small Business"
+        },
+        {
+          "id": "C03385",
+          "x": 366,
+          "y": 2565.44,
+          "f": 5,
+          "segment": "Corporate"
+        },
+        {
+          "id": "C00837",
+          "x": 276,
+          "y": 532.53,
+          "f": 2,
+          "segment": "Premium"
+        },
+        {
+          "id": "C03918",
+          "x": 1311,
+          "y": 3511.31,
+          "f": 1,
+          "segment": "Consumer"
+        },
+        {
+          "id": "C03982",
+          "x": 397,
+          "y": 530.7,
+          "f": 2,
+          "segment": "Returning Customer"
+        },
+        {
+          "id": "C05121",
+          "x": 352,
+          "y": 581.83,
+          "f": 2,
+          "segment": "Small Business"
+        },
+        {
+          "id": "C04451",
+          "x": 416,
+          "y": 3650.41,
+          "f": 4,
+          "segment": "Small Business"
+        }
+      ]
+    },
+    {
+      "id": "Klaster 3 (Hibernating)",
+      "clusterNum": 3,
+      "count": 1434,
+      "avgRecency": 710.8,
+      "avgFrequency": 1.34,
+      "avgMonetary": 264.12,
+      "color": "#9983DA",
+      "data": [
+        {
+          "id": "C00001",
+          "x": 995,
+          "y": 71.65,
+          "f": 2,
+          "segment": "Consumer"
+        },
+        {
+          "id": "C00005",
+          "x": 506,
+          "y": 520.16,
+          "f": 1,
+          "segment": "Returning Customer"
+        },
+        {
+          "id": "C00009",
+          "x": 846,
+          "y": 215.61,
+          "f": 1,
+          "segment": "Consumer"
+        },
+        {
+          "id": "C04578",
+          "x": 466,
+          "y": 265.23,
+          "f": 3,
+          "segment": "Returning Customer"
+        },
+        {
+          "id": "C01041",
+          "x": 856,
+          "y": 159.86,
+          "f": 1,
+          "segment": "Corporate"
+        },
+        {
+          "id": "C01710",
+          "x": 854,
+          "y": 25.19,
+          "f": 1,
+          "segment": "Returning Customer"
+        },
+        {
+          "id": "C00215",
+          "x": 250,
+          "y": 212.09,
+          "f": 2,
+          "segment": "Small Business"
+        },
+        {
+          "id": "C05574",
+          "x": 992,
+          "y": 271.87,
+          "f": 1,
+          "segment": "Small Business"
+        },
+        {
+          "id": "C04828",
+          "x": 330,
+          "y": 239.37,
+          "f": 3,
+          "segment": "Consumer"
+        },
+        {
+          "id": "C00958",
+          "x": 1433,
+          "y": 91.27,
+          "f": 1,
+          "segment": "Returning Customer"
+        },
+        {
+          "id": "C00704",
+          "x": 1389,
+          "y": 59.85,
+          "f": 1,
+          "segment": "Consumer"
+        },
+        {
+          "id": "C02737",
+          "x": 1156,
+          "y": 556.51,
+          "f": 1,
+          "segment": "Returning Customer"
+        },
+        {
+          "id": "C02020",
+          "x": 390,
+          "y": 36.68,
+          "f": 1,
+          "segment": "Returning Customer"
+        },
+        {
+          "id": "C00882",
+          "x": 1241,
+          "y": 471.23,
+          "f": 2,
+          "segment": "New Customer"
+        },
+        {
+          "id": "C05483",
+          "x": 574,
+          "y": 37.72,
+          "f": 1,
+          "segment": "Small Business"
+        },
+        {
+          "id": "C03330",
+          "x": 257,
+          "y": 83.59,
+          "f": 1,
+          "segment": "Small Business"
+        },
+        {
+          "id": "C03924",
+          "x": 853,
+          "y": 170.24,
+          "f": 1,
+          "segment": "Returning Customer"
+        },
+        {
+          "id": "C05000",
+          "x": 601,
+          "y": 430.59,
+          "f": 2,
+          "segment": "Returning Customer"
+        },
+        {
+          "id": "C04373",
+          "x": 1349,
+          "y": 813.93,
+          "f": 1,
+          "segment": "Premium"
+        },
+        {
+          "id": "C00065",
+          "x": 298,
+          "y": 809.57,
+          "f": 1,
+          "segment": "Returning Customer"
+        },
+        {
+          "id": "C02548",
+          "x": 644,
+          "y": 416.13,
+          "f": 2,
+          "segment": "Corporate"
+        },
+        {
+          "id": "C02161",
+          "x": 1300,
+          "y": 621.81,
+          "f": 1,
+          "segment": "Consumer"
+        },
+        {
+          "id": "C03960",
+          "x": 175,
+          "y": 60.26,
+          "f": 1,
+          "segment": "Consumer"
+        },
+        {
+          "id": "C02640",
+          "x": 80,
+          "y": 90.26,
+          "f": 1,
+          "segment": "Consumer"
+        },
+        {
+          "id": "C04692",
+          "x": 518,
+          "y": 456.57,
+          "f": 1,
+          "segment": "Consumer"
+        },
+        {
+          "id": "C00846",
+          "x": 104,
+          "y": 64.2,
+          "f": 1,
+          "segment": "Consumer"
+        },
+        {
+          "id": "C01761",
+          "x": 1113,
+          "y": 205.89,
+          "f": 2,
+          "segment": "New Customer"
+        },
+        {
+          "id": "C04121",
+          "x": 304,
+          "y": 187.6,
+          "f": 3,
+          "segment": "Consumer"
+        },
+        {
+          "id": "C00132",
+          "x": 788,
+          "y": 109.43,
+          "f": 1,
+          "segment": "Corporate"
+        },
+        {
+          "id": "C01399",
+          "x": 739,
+          "y": 541.3,
+          "f": 2,
+          "segment": "Small Business"
+        },
+        {
+          "id": "C01703",
+          "x": 530,
+          "y": 330.95,
+          "f": 2,
+          "segment": "Corporate"
+        },
+        {
+          "id": "C00268",
+          "x": 1431,
+          "y": 700.48,
+          "f": 1,
+          "segment": "Returning Customer"
+        },
+        {
+          "id": "C02712",
+          "x": 378,
+          "y": 361.67,
+          "f": 2,
+          "segment": "Small Business"
+        },
+        {
+          "id": "C01797",
+          "x": 1002,
+          "y": 446.21,
+          "f": 1,
+          "segment": "Returning Customer"
+        },
+        {
+          "id": "C02138",
+          "x": 1161,
+          "y": 76.89,
+          "f": 1,
+          "segment": "New Customer"
+        },
+        {
+          "id": "C02316",
+          "x": 251,
+          "y": 192.29,
+          "f": 3,
+          "segment": "Small Business"
+        },
+        {
+          "id": "C01405",
+          "x": 619,
+          "y": 504.35,
+          "f": 2,
+          "segment": "Returning Customer"
+        },
+        {
+          "id": "C02433",
+          "x": 660,
+          "y": 438.1,
+          "f": 1,
+          "segment": "Consumer"
+        },
+        {
+          "id": "C04765",
+          "x": 245,
+          "y": 276.35,
+          "f": 2,
+          "segment": "Consumer"
+        },
+        {
+          "id": "C03737",
+          "x": 569,
+          "y": 80.95,
+          "f": 2,
+          "segment": "Consumer"
+        },
+        {
+          "id": "C04265",
+          "x": 105,
+          "y": 96.69,
+          "f": 1,
+          "segment": "Consumer"
+        },
+        {
+          "id": "C02934",
+          "x": 469,
+          "y": 265.64,
+          "f": 2,
+          "segment": "Small Business"
+        },
+        {
+          "id": "C01242",
+          "x": 296,
+          "y": 216.03,
+          "f": 2,
+          "segment": "Consumer"
+        },
+        {
+          "id": "C03965",
+          "x": 141,
+          "y": 95.34,
+          "f": 2,
+          "segment": "Small Business"
+        },
+        {
+          "id": "C03194",
+          "x": 375,
+          "y": 159.15,
+          "f": 1,
+          "segment": "Returning Customer"
+        },
+        {
+          "id": "C00797",
+          "x": 876,
+          "y": 535.53,
+          "f": 1,
+          "segment": "Premium"
+        },
+        {
+          "id": "C02022",
+          "x": 828,
+          "y": 197.23,
+          "f": 2,
+          "segment": "Returning Customer"
+        },
+        {
+          "id": "C04325",
+          "x": 485,
+          "y": 989.21,
+          "f": 1,
+          "segment": "Consumer"
+        },
+        {
+          "id": "C03249",
+          "x": 1312,
+          "y": 1134.92,
+          "f": 1,
+          "segment": "New Customer"
+        },
+        {
+          "id": "C03410",
+          "x": 1003,
+          "y": 176.32,
+          "f": 2,
+          "segment": "Consumer"
+        },
+        {
+          "id": "C02992",
+          "x": 1151,
+          "y": 66.46,
+          "f": 1,
+          "segment": "Consumer"
+        },
+        {
+          "id": "C00476",
+          "x": 1305,
+          "y": 116.5,
+          "f": 1,
+          "segment": "Corporate"
+        },
+        {
+          "id": "C01777",
+          "x": 852,
+          "y": 217.34,
+          "f": 2,
+          "segment": "Consumer"
+        },
+        {
+          "id": "C01696",
+          "x": 1364,
+          "y": 30.59,
+          "f": 1,
+          "segment": "Consumer"
+        },
+        {
+          "id": "C02581",
+          "x": 1165,
+          "y": 453.84,
+          "f": 1,
+          "segment": "Small Business"
+        },
+        {
+          "id": "C03719",
+          "x": 596,
+          "y": 155.51,
+          "f": 2,
+          "segment": "Consumer"
+        },
+        {
+          "id": "C02221",
+          "x": 73,
+          "y": 73.1,
+          "f": 1,
+          "segment": "Small Business"
+        },
+        {
+          "id": "C02392",
+          "x": 417,
+          "y": 476.45,
+          "f": 1,
+          "segment": "Consumer"
+        },
+        {
+          "id": "C05352",
+          "x": 315,
+          "y": 777.37,
+          "f": 1,
+          "segment": "Returning Customer"
+        },
+        {
+          "id": "C00763",
+          "x": 909,
+          "y": 242.31,
+          "f": 1,
+          "segment": "Consumer"
+        },
+        {
+          "id": "C04100",
+          "x": 788,
+          "y": 283.52,
+          "f": 2,
+          "segment": "Consumer"
+        },
+        {
+          "id": "C04747",
+          "x": 895,
+          "y": 42.89,
+          "f": 1,
+          "segment": "Consumer"
+        },
+        {
+          "id": "C03491",
+          "x": 585,
+          "y": 236.49,
+          "f": 3,
+          "segment": "Consumer"
+        },
+        {
+          "id": "C01749",
+          "x": 737,
+          "y": 715.33,
+          "f": 1,
+          "segment": "Returning Customer"
+        },
+        {
+          "id": "C03718",
+          "x": 388,
+          "y": 270.65,
+          "f": 3,
+          "segment": "Consumer"
+        }
+      ]
+    }
+  ]
+}
