@@ -1,0 +1,513 @@
+<!DOCTYPE html><html lang="id"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NURI Retail Analytics — Customer Demographics &amp; Behavior</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'sidebar-bg': '#4B3587',
+        'on-sidebar-bg': '#FFFFFF',
+        'filter-header': '#6650A3',
+        'on-filter-header': '#FFFFFF',
+        'canvas-bg': '#E8E6F7',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'chart-1': '#4B3587',
+        'chart-2': '#6650A3',
+        'chart-3': '#9983DA',
+        'chart-4': '#CEBDFF',
+        'chart-5': '#15803D',
+        'chart-6': '#EA580C',
+        'light-primary': '#341C6F',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#4B3587',
+        'light-on-primary-container': '#E8DDFF',
+        'light-secondary': '#62597C',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#E0D4FD',
+        'light-on-secondary-container': '#342B4B',
+        'light-tertiary': '#422900',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#603D00',
+        'light-on-tertiary-container': '#FFDDB4',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#E8E6F7',
+        'light-on-background': '#1C1B20',
+        'light-surface': '#FFFFFF',
+        'light-surface-dim': '#DED8E0',
+        'light-surface-bright': '#FDF7FF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F8F2FA',
+        'light-surface-container': '#F2ECF4',
+        'light-surface-container-high': '#ECE6EE',
+        'light-surface-container-highest': '#E6E1E8',
+        'light-on-surface': '#1C1B20',
+        'light-surface-variant': '#E7E0EE',
+        'light-on-surface-variant': '#494551',
+        'light-outline': '#7A7582',
+        'light-outline-variant': '#CAC4D2',
+        'dark-primary': '#CEBDFF',
+        'dark-on-primary': '#371F72',
+        'dark-primary-container': '#4B3587',
+        'dark-on-primary-container': '#E8DDFF',
+        'dark-secondary': '#CCC1E8',
+        'dark-on-secondary': '#342B4B',
+        'dark-secondary-container': '#4A4263',
+        'dark-on-secondary-container': '#E8DDFF',
+        'dark-tertiary': '#F2BD77',
+        'dark-on-tertiary': '#452B00',
+        'dark-tertiary-container': '#603D00',
+        'dark-on-tertiary-container': '#FFDDB4',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#141318',
+        'dark-on-background': '#E6E1E8',
+        'dark-surface': '#1C1B20',
+        'dark-surface-dim': '#141318',
+        'dark-surface-bright': '#3B383E',
+        'dark-surface-container-lowest': '#0F0D13',
+        'dark-surface-container-low': '#1C1B20',
+        'dark-surface-container': '#211F24',
+        'dark-surface-container-high': '#2B292F',
+        'dark-surface-container-highest': '#36343A',
+        'dark-on-surface': '#E6E1E8',
+        'dark-surface-variant': '#494551',
+        'dark-on-surface-variant': '#CAC4D2',
+        'dark-outline': '#948E9C',
+        'dark-outline-variant': '#494551',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '24px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Red Hat Display"', 'sans-serif'],
+        'headline': ['"Red Hat Display"', 'sans-serif'],
+        'title': ['"Commissioner"', 'sans-serif'],
+        'body': ['"Commissioner"', 'sans-serif'],
+        'label': ['"Commissioner"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-sm': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.25px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '220ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Commissioner:wght@400;500;600;700&amp;family=Red+Hat+Display:wght@600;700&amp;family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-canvas-bg text-light-on-surface font-body antialiased">
+  <div class="min-h-[1024px] flex flex-col lg:flex-row" data-stitch-vh="min-h-[1024px]===min-h-screen">
+    <!-- Persistent Left Sidebar -->
+    <aside class="w-full lg:w-56 shrink-0 bg-sidebar-bg text-on-sidebar-bg lg:min-h-[1024px] flex flex-col justify-between lg:rounded-r-xl shadow-md" data-stitch-vh="lg:min-h-[1024px]===lg:min-h-screen">
+      <div>
+        <!-- Brand Logo & Title -->
+        <div class="px-5 pt-6 pb-6 flex items-center gap-3">
+          <div class="w-10 h-10 rounded-md bg-light-surface flex items-center justify-center shrink-0 shadow-sm">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <rect x="3" y="12" width="4" height="9" rx="1" fill="#4B3587"></rect>
+              <rect x="10" y="7" width="4" height="14" rx="1" fill="#6650A3"></rect>
+              <rect x="17" y="3" width="4" height="18" rx="1" fill="#15803D"></rect>
+            </svg>
+          </div>
+          <div class="min-w-0">
+            <p class="font-headline text-headline-sm text-on-sidebar-bg leading-tight" data-design-text-token="headline-sm">NURI</p>
+            <p class="font-label text-label-sm text-light-on-primary-container" data-design-text-token="label-sm">Retail Analytics</p>
+          </div>
+        </div>
+
+        <!-- Primary Navigation Tabs -->
+        <nav aria-label="Menu Utama" class="flex lg:flex-col gap-1 pl-3 pb-4 lg:pb-0">
+          <a href="../overview/PerformanceOverview.html" class="flex items-center gap-3 px-4 py-3 rounded-l-lg text-on-sidebar-bg hover:bg-light-primary transition-colors duration-state-change font-label text-label-lg">
+            <span class="material-symbols-outlined">analytics</span>
+            <span data-design-text-token="label-lg">Overview</span>
+          </a>
+          <a href="../products/ProductInventoryAnalysis.html" class="flex items-center gap-3 px-4 py-3 rounded-l-lg text-on-sidebar-bg hover:bg-light-primary transition-colors duration-state-change font-label text-label-lg">
+            <span class="material-symbols-outlined">inventory_2</span>
+            <span data-design-text-token="label-lg">Products</span>
+          </a>
+          <a href="CustomerDemographicsBehavior.html" aria-current="page" class="flex items-center gap-3 px-4 py-3 rounded-l-lg bg-light-surface text-light-primary font-label text-label-lg shadow-sm">
+            <span class="material-symbols-outlined" style="font-variation-settings: &#39;FILL&#39; 1;">group</span>
+            <span data-design-text-token="label-lg">Customers</span>
+          </a>
+        </nav>
+      </div>
+
+      <!-- Sidebar Footer -->
+      <div class="hidden lg:block px-5 py-5 border-t border-light-primary">
+        <p class="font-label text-label-sm text-light-on-primary-container" data-design-text-token="label-sm">OLAP Data Warehouse</p>
+        <p class="font-body text-body-sm text-on-sidebar-bg mt-0.5 tabular-nums" data-design-text-token="body-sm">Periode 2022–2025</p>
+      </div>
+    </aside>
+
+    <!-- Main Dashboard Content -->
+    <main class="flex-1 p-6 flex flex-col gap-5 min-w-0">
+      <!-- Top Header & Global Filter -->
+      <header class="flex flex-col md:flex-row md:items-center justify-between gap-4">
+        <div>
+          <h1 class="font-headline text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">Customer Demographics &amp; Behavior</h1>
+          <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Segmentasi berbasis RFM K-Means (K=4) dan profil pelanggan</p>
+        </div>
+
+        <!-- Global Filter: Rentang Waktu (2022-2025) -->
+        <!-- COMPONENT: select-native -->
+        <label class="block w-full md:w-60 rounded-md overflow-hidden border border-light-outline-variant shadow-sm bg-light-surface shrink-0" data-component-id="select-native" data-component-type="select" data-component-variant="native">
+          <span class="block bg-filter-header text-on-filter-header px-3 py-1.5 font-label text-label-md" data-design-text-token="label-md">Rentang Waktu (Tahun)</span>
+          <div class="p-2 bg-light-surface">
+            <select id="global-year-filter" class="w-full rounded-sm border border-light-outline-variant bg-light-surface text-light-on-surface font-body text-body-md py-1.5 px-2 focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+              <option value="all" selected data-design-text-token="body-md">Semua Tahun (2022–2025)</option>
+              <option value="2025" data-design-text-token="body-md">Tahun 2025</option>
+              <option value="2024" data-design-text-token="body-md">Tahun 2024</option>
+              <option value="2023" data-design-text-token="body-md">Tahun 2023</option>
+              <option value="2022" data-design-text-token="body-md">Tahun 2022</option>
+            </select>
+          </div>
+        </label>
+      </header>
+
+      <!-- Komponen 1: Metrics Cards (2 Columns) -->
+      <section aria-label="Metrik Pelanggan" class="grid grid-cols-1 md:grid-cols-2 gap-4 items-stretch">
+        <article class="bg-light-surface rounded-md border border-light-outline-variant shadow-sm overflow-hidden flex items-stretch h-full" data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated">
+          <div class="w-3 bg-sidebar-bg shrink-0"></div>
+          <div class="flex-1 p-4 flex flex-col items-center justify-center text-center gap-1">
+            <p id="kpi-customers" class="font-display text-display-lg-mobile text-light-on-surface tabular-nums" data-design-text-token="display-lg-mobile">4,820</p>
+            <p class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Total Unique Customers</p>
+          </div>
+        </article>
+
+        <article class="bg-light-surface rounded-md border border-light-outline-variant shadow-sm overflow-hidden flex items-stretch h-full" data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated">
+          <div class="w-3 bg-sidebar-bg shrink-0"></div>
+          <div class="flex-1 p-4 flex flex-col items-center justify-center text-center gap-1">
+            <p id="kpi-rating" class="font-display text-display-lg-mobile text-light-on-surface tabular-nums" data-design-text-token="display-lg-mobile">4.38 / 5.0</p>
+            <p class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Average Customer Rating (Skala 1–5)</p>
+          </div>
+        </article>
+      </section>
+
+      <!-- Komponen 2: Distribusi Klaster K-Means (Scatter Plot Interaktif, Skala Logaritmik) -->
+      <section class="bg-light-surface rounded-md border border-light-outline-variant shadow-sm p-5 relative" data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated">
+        <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-2 mb-4">
+          <div>
+            <h2 class="font-headline text-headline-sm text-light-primary" data-design-text-token="headline-sm">Distribusi Klaster K-Means (RFM Model, K=4)</h2>
+            <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Sumbu X: Recency (skala log) • Sumbu Y: Monetary (skala log) — Arahkan kursor ke titik untuk ID Pelanggan &amp; Frequency (F)</p>
+          </div>
+          <div class="flex flex-wrap items-center gap-3">
+            <span class="inline-flex items-center gap-1.5 font-label text-label-sm text-light-on-surface" data-design-text-token="label-sm">
+              <span class="w-2.5 h-2.5 rounded-full bg-chart-1 inline-block"></span><span>Klaster 0 (Champions)</span>
+            </span>
+            <span class="inline-flex items-center gap-1.5 font-label text-label-sm text-light-on-surface" data-design-text-token="label-sm">
+              <span class="w-2.5 h-2.5 rounded-full bg-chart-5 inline-block"></span><span>Klaster 1 (Loyal)</span>
+            </span>
+            <span class="inline-flex items-center gap-1.5 font-label text-label-sm text-light-on-surface" data-design-text-token="label-sm">
+              <span class="w-2.5 h-2.5 rounded-full bg-chart-6 inline-block"></span><span>Klaster 2 (At Risk)</span>
+            </span>
+            <span class="inline-flex items-center gap-1.5 font-label text-label-sm text-light-on-surface" data-design-text-token="label-sm">
+              <span class="w-2.5 h-2.5 rounded-full bg-chart-3 inline-block"></span><span>Klaster 3 (Hibernating)</span>
+            </span>
+          </div>
+        </div>
+
+        <div class="relative w-full overflow-x-auto">
+          <svg id="kmeans-scatter-svg" viewBox="0 0 920 270" class="w-full h-64 min-w-[640px]" role="img" aria-label="Scatter plot klaster K-Means RFM skala logaritmik"></svg>
+          <div id="scatter-tooltip" class="hidden pointer-events-none absolute z-20 bg-light-primary text-light-on-primary rounded-sm px-3 py-2 shadow-md font-body text-body-sm tabular-nums"></div>
+        </div>
+      </section>
+
+      <!-- Bottom Row: Komponen 3 (pd.crosstab Stacked Column) & Komponen 4 (Demografi Usia & Gender) -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 items-stretch">
+        <!-- Komponen 3: Komparasi Segmen (pd.crosstab Stacked Column) -->
+        <section class="lg:col-span-7 bg-light-surface rounded-md border border-light-outline-variant shadow-sm p-5 flex flex-col justify-between" data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-4">
+            <div>
+              <h2 class="font-headline text-headline-sm text-light-primary" data-design-text-token="headline-sm">Komparasi Segmen (Crosstab Klaster vs Customer_Segment)</h2>
+              <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Tumpang tindih klaster K-Means RFM dengan segmen bawaan dataset</p>
+            </div>
+            <div class="flex flex-wrap items-center gap-2.5 shrink-0">
+              <span class="inline-flex items-center gap-1 font-label text-label-sm text-light-on-surface"><span class="w-2.5 h-2.5 rounded-sm bg-chart-1 inline-block"></span>Consumer</span>
+              <span class="inline-flex items-center gap-1 font-label text-label-sm text-light-on-surface"><span class="w-2.5 h-2.5 rounded-sm bg-chart-2 inline-block"></span>Corporate</span>
+              <span class="inline-flex items-center gap-1 font-label text-label-sm text-light-on-surface"><span class="w-2.5 h-2.5 rounded-sm bg-chart-3 inline-block"></span>Home Office</span>
+            </div>
+          </div>
+
+          <div id="crosstab-chart" class="grid grid-cols-4 gap-4 items-end h-44 pt-4 border-b border-light-outline-variant"></div>
+        </section>
+
+        <!-- Komponen 4: Demografi Sederhana (Usia & Gender) -->
+        <section class="lg:col-span-5 bg-light-surface rounded-md border border-light-outline-variant shadow-sm p-5 flex flex-col justify-between gap-4" data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated">
+          <div>
+            <h2 class="font-headline text-headline-sm text-light-primary" data-design-text-token="headline-sm">Demografi Pelanggan</h2>
+            <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Distribusi rentang usia (Customer_Age) dan gender</p>
+          </div>
+
+          <!-- Age Distribution Bars -->
+          <div id="age-bars" class="flex flex-col gap-2"></div>
+
+          <!-- Gender Split Bar -->
+          <div class="pt-3 border-t border-light-outline-variant">
+            <div class="flex items-center justify-between mb-1.5">
+              <span id="gender-female-label" class="font-label text-label-md text-light-primary tabular-nums" data-design-text-token="label-md">Female 54%</span>
+              <span id="gender-male-label" class="font-label text-label-md text-light-on-surface-variant tabular-nums" data-design-text-token="label-md">Male 46%</span>
+            </div>
+            <div class="w-full h-4 rounded-full overflow-hidden flex bg-light-surface-container">
+              <div id="gender-female-bar" class="bg-chart-1 h-full" style="width: 54%"></div>
+              <div id="gender-male-bar" class="bg-chart-3 h-full" style="width: 46%"></div>
+            </div>
+          </div>
+        </section>
+      </div>
+    </main>
+  </div>
+
+  <script>
+    (function () {
+      const YEAR_DATA = {
+        all: {
+          customers: '4,820', rating: '4.38 / 5.0', female: 54,
+          ages: [
+            { range: '18–25', pct: 18 }, { range: '26–35', pct: 34 },
+            { range: '36–45', pct: 27 }, { range: '46–55', pct: 14 }, { range: '56+', pct: 7 }
+          ],
+          crosstab: [
+            { label: 'Klaster 0', consumer: 48, corporate: 34, home: 18 },
+            { label: 'Klaster 1', consumer: 52, corporate: 29, home: 19 },
+            { label: 'Klaster 2', consumer: 58, corporate: 24, home: 18 },
+            { label: 'Klaster 3', consumer: 61, corporate: 20, home: 19 }
+          ]
+        },
+        '2025': {
+          customers: '1,640', rating: '4.46 / 5.0', female: 56,
+          ages: [
+            { range: '18–25', pct: 20 }, { range: '26–35', pct: 36 },
+            { range: '36–45', pct: 25 }, { range: '46–55', pct: 13 }, { range: '56+', pct: 6 }
+          ],
+          crosstab: [
+            { label: 'Klaster 0', consumer: 46, corporate: 36, home: 18 },
+            { label: 'Klaster 1', consumer: 50, corporate: 31, home: 19 },
+            { label: 'Klaster 2', consumer: 55, corporate: 26, home: 19 },
+            { label: 'Klaster 3', consumer: 59, corporate: 22, home: 19 }
+          ]
+        },
+        '2024': {
+          customers: '1,490', rating: '4.41 / 5.0', female: 55,
+          ages: [
+            { range: '18–25', pct: 19 }, { range: '26–35', pct: 35 },
+            { range: '36–45', pct: 26 }, { range: '46–55', pct: 14 }, { range: '56+', pct: 6 }
+          ],
+          crosstab: [
+            { label: 'Klaster 0', consumer: 47, corporate: 35, home: 18 },
+            { label: 'Klaster 1', consumer: 51, corporate: 30, home: 19 },
+            { label: 'Klaster 2', consumer: 57, corporate: 25, home: 18 },
+            { label: 'Klaster 3', consumer: 60, corporate: 21, home: 19 }
+          ]
+        },
+        '2023': {
+          customers: '1,310', rating: '4.33 / 5.0', female: 53,
+          ages: [
+            { range: '18–25', pct: 17 }, { range: '26–35', pct: 33 },
+            { range: '36–45', pct: 28 }, { range: '46–55', pct: 15 }, { range: '56+', pct: 7 }
+          ],
+          crosstab: [
+            { label: 'Klaster 0', consumer: 49, corporate: 33, home: 18 },
+            { label: 'Klaster 1', consumer: 53, corporate: 28, home: 19 },
+            { label: 'Klaster 2', consumer: 59, corporate: 23, home: 18 },
+            { label: 'Klaster 3', consumer: 62, corporate: 19, home: 19 }
+          ]
+        },
+        '2022': {
+          customers: '1,180', rating: '4.29 / 5.0', female: 52,
+          ages: [
+            { range: '18–25', pct: 16 }, { range: '26–35', pct: 32 },
+            { range: '36–45', pct: 29 }, { range: '46–55', pct: 15 }, { range: '56+', pct: 8 }
+          ],
+          crosstab: [
+            { label: 'Klaster 0', consumer: 50, corporate: 32, home: 18 },
+            { label: 'Klaster 1', consumer: 54, corporate: 27, home: 19 },
+            { label: 'Klaster 2', consumer: 60, corporate: 22, home: 18 },
+            { label: 'Klaster 3', consumer: 63, corporate: 18, home: 19 }
+          ]
+        }
+      };
+
+      const POINTS = [
+        // Klaster 0 (Low Recency, High Monetary)
+        { id: 'CUST-10482', k: 0, r: 3, m: 14200, f: 24 }, { id: 'CUST-10914', k: 0, r: 5, m: 11800, f: 19 },
+        { id: 'CUST-11205', k: 0, r: 2, m: 16900, f: 28 }, { id: 'CUST-11873', k: 0, r: 8, m: 9400, f: 16 },
+        { id: 'CUST-12401', k: 0, r: 4, m: 12500, f: 21 }, { id: 'CUST-13022', k: 0, r: 7, m: 8100, f: 15 },
+        { id: 'CUST-13590', k: 0, r: 6, m: 10300, f: 18 },
+        // Klaster 1 (Moderate Recency, Solid Monetary)
+        { id: 'CUST-20114', k: 1, r: 16, m: 4200, f: 11 }, { id: 'CUST-20892', k: 1, r: 24, m: 3600, f: 9 },
+        { id: 'CUST-21455', k: 1, r: 19, m: 5100, f: 12 }, { id: 'CUST-22019', k: 1, r: 32, m: 2900, f: 8 },
+        { id: 'CUST-22784', k: 1, r: 28, m: 4500, f: 10 }, { id: 'CUST-23410', k: 1, r: 14, m: 5800, f: 13 },
+        { id: 'CUST-24108', k: 1, r: 38, m: 3100, f: 7 },
+        // Klaster 2 (Higher Recency, Mid-Low Monetary)
+        { id: 'CUST-30412', k: 2, r: 64, m: 1450, f: 5 }, { id: 'CUST-31198', k: 2, r: 88, m: 1120, f: 4 },
+        { id: 'CUST-31940', k: 2, r: 72, m: 1890, f: 6 }, { id: 'CUST-32605', k: 2, r: 110, m: 950, f: 4 },
+        { id: 'CUST-33219', k: 2, r: 95, m: 1300, f: 5 }, { id: 'CUST-33981', k: 2, r: 55, m: 1680, f: 6 },
+        // Klaster 3 (High Recency, Low Monetary)
+        { id: 'CUST-40128', k: 3, r: 185, m: 320, f: 2 }, { id: 'CUST-40874', k: 3, r: 240, m: 210, f: 1 },
+        { id: 'CUST-41502', k: 3, r: 310, m: 145, f: 1 }, { id: 'CUST-42190', k: 3, r: 160, m: 480, f: 2 },
+        { id: 'CUST-42885', k: 3, r: 275, m: 180, f: 1 }, { id: 'CUST-43412', k: 3, r: 210, m: 260, f: 2 }
+      ];
+
+      const CLUSTER_COLORS = ['#4B3587', '#15803D', '#EA580C', '#9983DA'];
+
+      function renderScatter() {
+        const svg = document.getElementById('kmeans-scatter-svg');
+        const tooltip = document.getElementById('scatter-tooltip');
+        const W = 920, H = 270, padL = 68, padR = 28, padT = 18, padB = 38;
+        const plotW = W - padL - padR;
+        const plotH = H - padT - padB;
+
+        const minLogX = Math.log10(1), maxLogX = Math.log10(400);
+        const minLogY = Math.log10(80), maxLogY = Math.log10(25000);
+
+        const getX = (r) => padL + ((Math.log10(r) - minLogX) / (maxLogX - minLogX)) * plotW;
+        const getY = (m) => padT + (1 - (Math.log10(m) - minLogY) / (maxLogY - minLogY)) * plotH;
+
+        let html = '';
+        // Log Y gridlines
+        [100, 500, 2000, 10000, 20000].forEach((val) => {
+          const y = getY(val);
+          html += `<line x1="${padL}" y1="${y}" x2="${W - padR}" y2="${y}" stroke="#E7E0EE" stroke-width="1" />`;
+          html += `<text x="${padL - 8}" y="${y + 4}" text-anchor="end" font-size="11" fill="#494551" font-family="Commissioner, sans-serif">$${val >= 1000 ? (val / 1000) + 'K' : val}</text>`;
+        });
+
+        // Log X gridlines
+        [1, 5, 10, 30, 100, 365].forEach((val) => {
+          const x = getX(val);
+          html += `<line x1="${x}" y1="${padT}" x2="${x}" y2="${padT + plotH}" stroke="#F2ECF4" stroke-width="1" />`;
+          html += `<text x="${x}" y="${H - 14}" text-anchor="middle" font-size="11" fill="#494551" font-family="Commissioner, sans-serif">${val}d</text>`;
+        });
+
+        POINTS.forEach((pt) => {
+          const cx = getX(pt.r);
+          const cy = getY(pt.m);
+          const col = CLUSTER_COLORS[pt.k];
+          html += `<circle cx="${cx.toFixed(1)}" cy="${cy.toFixed(1)}" r="7" fill="${col}" fill-opacity="0.85" stroke="#FFFFFF" stroke-width="1.5" class="cursor-pointer" data-id="${pt.id}" data-k="${pt.k}" data-r="${pt.r}" data-m="${pt.m}" data-f="${pt.f}" />`;
+        });
+
+        svg.innerHTML = html;
+
+        svg.querySelectorAll('circle[data-id]').forEach((dot) => {
+          dot.addEventListener('mouseenter', () => {
+            const id = dot.getAttribute('data-id');
+            const k = dot.getAttribute('data-k');
+            const f = dot.getAttribute('data-f');
+            const r = dot.getAttribute('data-r');
+            const m = Number(dot.getAttribute('data-m')).toLocaleString();
+            tooltip.innerHTML = `<div class="font-mono">${id}</div><div>Klaster ${k} • Frequency (F): ${f}</div><div>Recency: ${r} hari • Monetary: $${m}</div>`;
+            tooltip.classList.remove('hidden');
+            const rect = svg.getBoundingClientRect();
+            const dotRect = dot.getBoundingClientRect();
+            tooltip.style.left = Math.min(rect.width - 210, Math.max(8, dotRect.left - rect.left + 12)) + 'px';
+            tooltip.style.top = Math.max(8, dotRect.top - rect.top - 12) + 'px';
+          });
+          dot.addEventListener('mouseleave', () => tooltip.classList.add('hidden'));
+        });
+      }
+
+      function renderCrosstab(rows) {
+        const container = document.getElementById('crosstab-chart');
+        container.innerHTML = rows.map((row) => `
+          <div class="flex flex-col items-center gap-2 h-full justify-end">
+            <div class="w-16 sm:w-20 h-32 flex flex-col-reverse rounded-t-sm overflow-hidden border border-light-outline-variant">
+              <div class="bg-chart-1 w-full flex items-center justify-center text-on-sidebar-bg font-label text-label-sm tabular-nums" style="height: ${row.consumer}%">${row.consumer}%</div>
+              <div class="bg-chart-2 w-full flex items-center justify-center text-on-filter-header font-label text-label-sm tabular-nums" style="height: ${row.corporate}%">${row.corporate}%</div>
+              <div class="bg-chart-3 w-full flex items-center justify-center text-light-on-surface font-label text-label-sm tabular-nums" style="height: ${row.home}%">${row.home}%</div>
+            </div>
+            <span class="font-label text-label-md text-light-on-surface pb-1" data-design-text-token="label-md">${row.label}</span>
+          </div>
+        `).join('');
+      }
+
+      function renderDemographics(ages, femalePct) {
+        const ageContainer = document.getElementById('age-bars');
+        ageContainer.innerHTML = ages.map((a) => `
+          <div class="grid grid-cols-12 items-center gap-2">
+            <span class="col-span-2 font-label text-label-sm text-light-on-surface-variant tabular-nums">${a.range}</span>
+            <div class="col-span-8 bg-light-surface-container rounded-sm h-4 overflow-hidden">
+              <div class="bg-chart-2 h-full rounded-sm" style="width: ${a.pct * 2.4}%"></div>
+            </div>
+            <span class="col-span-2 font-label text-label-sm text-light-on-surface text-right tabular-nums">${a.pct}%</span>
+          </div>
+        `).join('');
+
+        const malePct = 100 - femalePct;
+        document.getElementById('gender-female-label').textContent = `Female ${femalePct}%`;
+        document.getElementById('gender-male-label').textContent = `Male ${malePct}%`;
+        document.getElementById('gender-female-bar').style.width = `${femalePct}%`;
+        document.getElementById('gender-male-bar').style.width = `${malePct}%`;
+      }
+
+      function updateView(yearKey) {
+        const d = YEAR_DATA[yearKey] || YEAR_DATA.all;
+        document.getElementById('kpi-customers').textContent = d.customers;
+        document.getElementById('kpi-rating').textContent = d.rating;
+        renderCrosstab(d.crosstab);
+        renderDemographics(d.ages, d.female);
+      }
+
+      document.getElementById('global-year-filter').addEventListener('change', (e) => updateView(e.target.value));
+      renderScatter();
+      updateView('all');
+    })();
+  </script>
+
+
+</body></html>

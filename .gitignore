@@ -1,0 +1,13 @@
+node_modules/
+nuri-dashboard/node_modules/
+nuri-dashboard/dist/
+dist/
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
+.env
+.env.local
+.vscode/

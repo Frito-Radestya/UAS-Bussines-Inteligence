@@ -1,0 +1,542 @@
+<!DOCTYPE html><html lang="id"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NURI Retail Analytics — Performance Overview</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'sidebar-bg': '#4B3587',
+        'on-sidebar-bg': '#FFFFFF',
+        'filter-header': '#6650A3',
+        'on-filter-header': '#FFFFFF',
+        'canvas-bg': '#E8E6F7',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'chart-1': '#4B3587',
+        'chart-2': '#6650A3',
+        'chart-3': '#9983DA',
+        'chart-4': '#CEBDFF',
+        'chart-5': '#15803D',
+        'chart-6': '#EA580C',
+        'light-primary': '#341C6F',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#4B3587',
+        'light-on-primary-container': '#E8DDFF',
+        'light-secondary': '#62597C',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#E0D4FD',
+        'light-on-secondary-container': '#342B4B',
+        'light-tertiary': '#422900',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#603D00',
+        'light-on-tertiary-container': '#FFDDB4',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#E8E6F7',
+        'light-on-background': '#1C1B20',
+        'light-surface': '#FFFFFF',
+        'light-surface-dim': '#DED8E0',
+        'light-surface-bright': '#FDF7FF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F8F2FA',
+        'light-surface-container': '#F2ECF4',
+        'light-surface-container-high': '#ECE6EE',
+        'light-surface-container-highest': '#E6E1E8',
+        'light-on-surface': '#1C1B20',
+        'light-surface-variant': '#E7E0EE',
+        'light-on-surface-variant': '#494551',
+        'light-outline': '#7A7582',
+        'light-outline-variant': '#CAC4D2',
+        'dark-primary': '#CEBDFF',
+        'dark-on-primary': '#371F72',
+        'dark-primary-container': '#4B3587',
+        'dark-on-primary-container': '#E8DDFF',
+        'dark-secondary': '#CCC1E8',
+        'dark-on-secondary': '#342B4B',
+        'dark-secondary-container': '#4A4263',
+        'dark-on-secondary-container': '#E8DDFF',
+        'dark-tertiary': '#F2BD77',
+        'dark-on-tertiary': '#452B00',
+        'dark-tertiary-container': '#603D00',
+        'dark-on-tertiary-container': '#FFDDB4',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#141318',
+        'dark-on-background': '#E6E1E8',
+        'dark-surface': '#1C1B20',
+        'dark-surface-dim': '#141318',
+        'dark-surface-bright': '#3B383E',
+        'dark-surface-container-lowest': '#0F0D13',
+        'dark-surface-container-low': '#1C1B20',
+        'dark-surface-container': '#211F24',
+        'dark-surface-container-high': '#2B292F',
+        'dark-surface-container-highest': '#36343A',
+        'dark-on-surface': '#E6E1E8',
+        'dark-surface-variant': '#494551',
+        'dark-on-surface-variant': '#CAC4D2',
+        'dark-outline': '#948E9C',
+        'dark-outline-variant': '#494551',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '24px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Red Hat Display"', 'sans-serif'],
+        'headline': ['"Red Hat Display"', 'sans-serif'],
+        'title': ['"Commissioner"', 'sans-serif'],
+        'body': ['"Commissioner"', 'sans-serif'],
+        'label': ['"Commissioner"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-sm': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.25px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '220ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Commissioner:wght@400;500;600;700&amp;family=Red+Hat+Display:wght@600;700&amp;family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-canvas-bg text-light-on-surface font-body antialiased">
+  <div class="min-h-[1024px] flex flex-col lg:flex-row" data-stitch-vh="min-h-[1024px]===min-h-screen">
+    <!-- Persistent Left Sidebar -->
+    <aside class="w-full lg:w-56 shrink-0 bg-sidebar-bg text-on-sidebar-bg lg:min-h-[1024px] flex flex-col justify-between lg:rounded-r-xl shadow-md" data-stitch-vh="lg:min-h-[1024px]===lg:min-h-screen">
+      <div>
+        <!-- Brand Logo & Title -->
+        <div class="px-5 pt-6 pb-6 flex items-center gap-3">
+          <div class="w-10 h-10 rounded-md bg-light-surface flex items-center justify-center shrink-0 shadow-sm">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <rect x="3" y="12" width="4" height="9" rx="1" fill="#4B3587"></rect>
+              <rect x="10" y="7" width="4" height="14" rx="1" fill="#6650A3"></rect>
+              <rect x="17" y="3" width="4" height="18" rx="1" fill="#15803D"></rect>
+            </svg>
+          </div>
+          <div class="min-w-0">
+            <p class="font-headline text-headline-sm text-on-sidebar-bg leading-tight" data-design-text-token="headline-sm">NURI</p>
+            <p class="font-label text-label-sm text-light-on-primary-container" data-design-text-token="label-sm">Retail Analytics</p>
+          </div>
+        </div>
+
+        <!-- Primary Navigation Tabs -->
+        <nav aria-label="Menu Utama" class="flex lg:flex-col gap-1 pl-3 pb-4 lg:pb-0">
+          <a href="PerformanceOverview.html" aria-current="page" class="flex items-center gap-3 px-4 py-3 rounded-l-lg bg-light-surface text-light-primary font-label text-label-lg shadow-sm">
+            <span class="material-symbols-outlined" style="font-variation-settings: &#39;FILL&#39; 1;">analytics</span>
+            <span data-design-text-token="label-lg">Overview</span>
+          </a>
+          <a href="../products/ProductInventoryAnalysis.html" class="flex items-center gap-3 px-4 py-3 rounded-l-lg text-on-sidebar-bg hover:bg-light-primary transition-colors duration-state-change font-label text-label-lg">
+            <span class="material-symbols-outlined">inventory_2</span>
+            <span data-design-text-token="label-lg">Products</span>
+          </a>
+          <a href="../customers/CustomerDemographicsBehavior.html" class="flex items-center gap-3 px-4 py-3 rounded-l-lg text-on-sidebar-bg hover:bg-light-primary transition-colors duration-state-change font-label text-label-lg">
+            <span class="material-symbols-outlined">group</span>
+            <span data-design-text-token="label-lg">Customers</span>
+          </a>
+        </nav>
+      </div>
+
+      <!-- Sidebar Footer -->
+      <div class="hidden lg:block px-5 py-5 border-t border-light-primary">
+        <p class="font-label text-label-sm text-light-on-primary-container" data-design-text-token="label-sm">OLAP Data Warehouse</p>
+        <p class="font-body text-body-sm text-on-sidebar-bg mt-0.5 tabular-nums" data-design-text-token="body-sm">Periode 2022–2025</p>
+      </div>
+    </aside>
+
+    <!-- Main Dashboard Content -->
+    <main class="flex-1 p-6 flex flex-col gap-5 min-w-0">
+      <!-- Top Header & Global Filter -->
+      <header class="flex flex-col md:flex-row md:items-center justify-between gap-4">
+        <div>
+          <h1 class="font-headline text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">Performance Overview</h1>
+          <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Keuangan &amp; Penjualan — Ringkasan metrik bisnis OLAP</p>
+        </div>
+
+        <!-- Global Filter: Rentang Waktu (2022-2025) -->
+        <!-- COMPONENT: select-native -->
+        <label class="block w-full md:w-60 rounded-md overflow-hidden border border-light-outline-variant shadow-sm bg-light-surface shrink-0" data-component-id="select-native" data-component-type="select" data-component-variant="native">
+          <span class="block bg-filter-header text-on-filter-header px-3 py-1.5 font-label text-label-md" data-design-text-token="label-md">Rentang Waktu (Tahun)</span>
+          <div class="p-2 bg-light-surface">
+            <select id="global-year-filter" class="w-full rounded-sm border border-light-outline-variant bg-light-surface text-light-on-surface font-body text-body-md py-1.5 px-2 focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+              <option value="all" selected data-design-text-token="body-md">Semua Tahun (2022–2025)</option>
+              <option value="2025" data-design-text-token="body-md">Tahun 2025</option>
+              <option value="2024" data-design-text-token="body-md">Tahun 2024</option>
+              <option value="2023" data-design-text-token="body-md">Tahun 2023</option>
+              <option value="2022" data-design-text-token="body-md">Tahun 2022</option>
+            </select>
+          </div>
+        </label>
+      </header>
+
+      <!-- Komponen 1: Key Metrics Cards -->
+      <section aria-label="Metrik Utama Keuangan" class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-4 items-stretch">
+        <!-- Total Sales Amount (Netral) -->
+        <article class="bg-light-surface rounded-md border border-light-outline-variant shadow-sm overflow-hidden flex items-stretch h-full" data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated">
+          <div class="w-3 bg-sidebar-bg shrink-0"></div>
+          <div class="flex-1 p-4 flex flex-col items-center justify-center text-center gap-1">
+            <p id="kpi-sales" class="font-display text-display-lg-mobile text-light-on-surface tabular-nums" data-design-text-token="display-lg-mobile">$18.42M</p>
+            <p class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Total Sales Amount</p>
+          </div>
+        </article>
+
+        <!-- Total Profit (Hijau jika positif) -->
+        <article class="bg-light-surface rounded-md border border-light-outline-variant shadow-sm overflow-hidden flex items-stretch h-full" data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated">
+          <div class="w-3 bg-sidebar-bg shrink-0"></div>
+          <div class="flex-1 p-4 flex flex-col items-center justify-center text-center gap-1">
+            <p id="kpi-profit" class="font-display text-display-lg-mobile text-success tabular-nums" data-design-text-token="display-lg-mobile">+$4.58M</p>
+            <p class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Total Profit</p>
+          </div>
+        </article>
+
+        <!-- Average Profit Margin % -->
+        <article class="bg-light-surface rounded-md border border-light-outline-variant shadow-sm overflow-hidden flex items-stretch h-full" data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated">
+          <div class="w-3 bg-sidebar-bg shrink-0"></div>
+          <div class="flex-1 p-4 flex flex-col items-center justify-center text-center gap-1">
+            <p id="kpi-margin" class="font-display text-display-lg-mobile text-light-on-surface tabular-nums" data-design-text-token="display-lg-mobile">24.86%</p>
+            <p class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Average Profit Margin %</p>
+          </div>
+        </article>
+
+        <!-- Total Transaction Volume -->
+        <article class="bg-light-surface rounded-md border border-light-outline-variant shadow-sm overflow-hidden flex items-stretch h-full" data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated">
+          <div class="w-3 bg-sidebar-bg shrink-0"></div>
+          <div class="flex-1 p-4 flex flex-col items-center justify-center text-center gap-1">
+            <p id="kpi-volume" class="font-display text-display-lg-mobile text-light-on-surface tabular-nums" data-design-text-token="display-lg-mobile">18,000</p>
+            <p class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Total Transaction Volume</p>
+          </div>
+        </article>
+      </section>
+
+      <!-- Komponen 2: Tren Revenue & Profit per Kuartal (Dual-Axis Line Chart) -->
+      <section class="bg-light-surface rounded-md border border-light-outline-variant shadow-sm p-5 relative" data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-4">
+          <div>
+            <h2 class="font-headline text-headline-sm text-light-primary" data-design-text-token="headline-sm">Tren Revenue &amp; Profit per Kuartal</h2>
+            <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Grafik dua sumbu (Y1 Revenue, Y2 Profit) — Arahkan kursor ke titik untuk detail</p>
+          </div>
+          <div class="flex items-center gap-4">
+            <span class="inline-flex items-center gap-1.5 font-label text-label-md text-light-on-surface" data-design-text-token="label-md">
+              <span class="w-3 h-3 rounded-full bg-chart-1 inline-block"></span>
+              <span>Revenue (Y1)</span>
+            </span>
+            <span class="inline-flex items-center gap-1.5 font-label text-label-md text-light-on-surface" data-design-text-token="label-md">
+              <span class="w-3 h-3 rounded-full bg-chart-5 inline-block"></span>
+              <span>Profit (Y2)</span>
+            </span>
+          </div>
+        </div>
+
+        <div class="relative w-full overflow-x-auto">
+          <svg id="trend-chart-svg" viewBox="0 0 920 260" class="w-full h-64 min-w-[640px]" role="img" aria-label="Grafik tren Revenue dan Profit per kuartal"></svg>
+          <div id="trend-tooltip" class="hidden pointer-events-none absolute z-20 bg-light-primary text-light-on-primary rounded-sm px-3 py-2 shadow-md font-body text-body-sm tabular-nums"></div>
+        </div>
+      </section>
+
+      <!-- Bottom Row: Komponen 3 (Regional Horizontal Bar) & Komponen 4 (Sales Channel Donut) -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 items-stretch">
+        <!-- Komponen 3: Kontribusi Regional (7 cols) -->
+        <section class="lg:col-span-7 bg-light-surface rounded-md border border-light-outline-variant shadow-sm p-5 flex flex-col justify-between" data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated">
+          <div class="mb-4">
+            <h2 class="font-headline text-headline-sm text-light-primary" data-design-text-token="headline-sm">Kontribusi Regional</h2>
+            <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Sales Amount per Region diurutkan dari terbesar ke terkecil</p>
+          </div>
+          <div id="region-bars" class="flex flex-col gap-3.5 flex-1 justify-center"></div>
+        </section>
+
+        <!-- Komponen 4: Performa Sales Channel (5 cols) -->
+        <section class="lg:col-span-5 bg-light-surface rounded-md border border-light-outline-variant shadow-sm p-5 flex flex-col justify-between" data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated">
+          <div class="mb-4">
+            <h2 class="font-headline text-headline-sm text-light-primary" data-design-text-token="headline-sm">Performa Sales Channel</h2>
+            <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Proporsi omset berdasarkan kanal penjualan</p>
+          </div>
+          <div class="flex flex-col sm:flex-row items-center gap-4 flex-1 justify-center">
+            <div class="relative w-36 h-36 shrink-0">
+              <svg id="channel-donut-svg" viewBox="0 0 180 180" class="w-full h-full" role="img" aria-label="Donut chart performa sales channel"></svg>
+              <div class="absolute inset-0 flex flex-col items-center justify-center pointer-events-none text-center">
+                <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Total</span>
+                <span id="donut-center-total" class="font-headline text-headline-sm text-light-on-surface tabular-nums" data-design-text-token="headline-sm">$18.42M</span>
+              </div>
+            </div>
+            <ul id="channel-legend" class="flex flex-col gap-2.5 flex-1 min-w-0"></ul>
+          </div>
+        </section>
+      </div>
+    </main>
+  </div>
+
+  <script>
+    (function () {
+      const DATA = {
+        all: {
+          sales: '$18.42M',
+          profit: '+$4.58M',
+          margin: '24.86%',
+          volume: '18,000',
+          quarters: [
+            { q: 'Q1 22', rev: 0.92, prof: 0.21 }, { q: 'Q2 22', rev: 0.98, prof: 0.23 },
+            { q: 'Q3 22', rev: 1.04, prof: 0.25 }, { q: 'Q4 22', rev: 1.15, prof: 0.29 },
+            { q: 'Q1 23', rev: 1.02, prof: 0.24 }, { q: 'Q2 23', rev: 1.10, prof: 0.27 },
+            { q: 'Q3 23', rev: 1.14, prof: 0.28 }, { q: 'Q4 23', rev: 1.24, prof: 0.31 },
+            { q: 'Q1 24', rev: 1.12, prof: 0.28 }, { q: 'Q2 24', rev: 1.19, prof: 0.30 },
+            { q: 'Q3 24', rev: 1.23, prof: 0.31 }, { q: 'Q4 24', rev: 1.32, prof: 0.34 },
+            { q: 'Q1 25', rev: 1.18, prof: 0.30 }, { q: 'Q2 25', rev: 1.22, prof: 0.31 },
+            { q: 'Q3 25', rev: 1.26, prof: 0.32 }, { q: 'Q4 25', rev: 1.31, prof: 0.34 }
+          ],
+          regions: [
+            { name: 'England', amount: 5.84 },
+            { name: 'Northeast', amount: 4.32 },
+            { name: 'West', amount: 3.68 },
+            { name: 'Midwest', amount: 2.64 },
+            { name: 'Southeast', amount: 1.94 }
+          ],
+          channels: [
+            { name: 'Online', pct: 42.5, val: '$7.83M', color: '#4B3587' },
+            { name: 'Retail Store', pct: 31.2, val: '$5.75M', color: '#6650A3' },
+            { name: 'B2B Portal', pct: 17.8, val: '$3.28M', color: '#9983DA' },
+            { name: 'Phone Order', pct: 8.5, val: '$1.56M', color: '#CEBDFF' }
+          ]
+        },
+        '2025': {
+          sales: '$4.97M', profit: '+$1.27M', margin: '25.55%', volume: '4,820',
+          quarters: [
+            { q: 'Q1 25', rev: 1.18, prof: 0.30 }, { q: 'Q2 25', rev: 1.22, prof: 0.31 },
+            { q: 'Q3 25', rev: 1.26, prof: 0.32 }, { q: 'Q4 25', rev: 1.31, prof: 0.34 }
+          ],
+          regions: [
+            { name: 'England', amount: 1.61 }, { name: 'Northeast', amount: 1.18 },
+            { name: 'West', amount: 0.99 }, { name: 'Midwest', amount: 0.69 }, { name: 'Southeast', amount: 0.50 }
+          ],
+          channels: [
+            { name: 'Online', pct: 45.1, val: '$2.24M', color: '#4B3587' },
+            { name: 'Retail Store', pct: 29.4, val: '$1.46M', color: '#6650A3' },
+            { name: 'B2B Portal', pct: 18.0, val: '$0.89M', color: '#9983DA' },
+            { name: 'Phone Order', pct: 7.5, val: '$0.38M', color: '#CEBDFF' }
+          ]
+        },
+        '2024': {
+          sales: '$4.86M', profit: '+$1.23M', margin: '25.31%', volume: '4,690',
+          quarters: [
+            { q: 'Q1 24', rev: 1.12, prof: 0.28 }, { q: 'Q2 24', rev: 1.19, prof: 0.30 },
+            { q: 'Q3 24', rev: 1.23, prof: 0.31 }, { q: 'Q4 24', rev: 1.32, prof: 0.34 }
+          ],
+          regions: [
+            { name: 'England', amount: 1.54 }, { name: 'Northeast', amount: 1.14 },
+            { name: 'West', amount: 0.97 }, { name: 'Midwest', amount: 0.70 }, { name: 'Southeast', amount: 0.51 }
+          ],
+          channels: [
+            { name: 'Online', pct: 43.2, val: '$2.10M', color: '#4B3587' },
+            { name: 'Retail Store', pct: 30.8, val: '$1.50M', color: '#6650A3' },
+            { name: 'B2B Portal', pct: 17.6, val: '$0.85M', color: '#9983DA' },
+            { name: 'Phone Order', pct: 8.4, val: '$0.41M', color: '#CEBDFF' }
+          ]
+        },
+        '2023': {
+          sales: '$4.50M', profit: '+$1.10M', margin: '24.44%', volume: '4,380',
+          quarters: [
+            { q: 'Q1 23', rev: 1.02, prof: 0.24 }, { q: 'Q2 23', rev: 1.10, prof: 0.27 },
+            { q: 'Q3 23', rev: 1.14, prof: 0.28 }, { q: 'Q4 23', rev: 1.24, prof: 0.31 }
+          ],
+          regions: [
+            { name: 'England', amount: 1.41 }, { name: 'Northeast', amount: 1.05 },
+            { name: 'West', amount: 0.90 }, { name: 'Midwest', amount: 0.65 }, { name: 'Southeast', amount: 0.49 }
+          ],
+          channels: [
+            { name: 'Online', pct: 41.0, val: '$1.84M', color: '#4B3587' },
+            { name: 'Retail Store', pct: 32.1, val: '$1.44M', color: '#6650A3' },
+            { name: 'B2B Portal', pct: 17.9, val: '$0.81M', color: '#9983DA' },
+            { name: 'Phone Order', pct: 9.0, val: '$0.41M', color: '#CEBDFF' }
+          ]
+        },
+        '2022': {
+          sales: '$4.09M', profit: '+$0.98M', margin: '23.96%', volume: '4,110',
+          quarters: [
+            { q: 'Q1 22', rev: 0.92, prof: 0.21 }, { q: 'Q2 22', rev: 0.98, prof: 0.23 },
+            { q: 'Q3 22', rev: 1.04, prof: 0.25 }, { q: 'Q4 22', rev: 1.15, prof: 0.29 }
+          ],
+          regions: [
+            { name: 'England', amount: 1.28 }, { name: 'Northeast', amount: 0.95 },
+            { name: 'West', amount: 0.82 }, { name: 'Midwest', amount: 0.60 }, { name: 'Southeast', amount: 0.44 }
+          ],
+          channels: [
+            { name: 'Online', pct: 39.8, val: '$1.63M', color: '#4B3587' },
+            { name: 'Retail Store', pct: 33.0, val: '$1.35M', color: '#6650A3' },
+            { name: 'B2B Portal', pct: 17.6, val: '$0.72M', color: '#9983DA' },
+            { name: 'Phone Order', pct: 9.6, val: '$0.39M', color: '#CEBDFF' }
+          ]
+        }
+      };
+
+      function renderTrendChart(quarters) {
+        const svg = document.getElementById('trend-chart-svg');
+        const tooltip = document.getElementById('trend-tooltip');
+        const W = 920, H = 260, padL = 56, padR = 56, padT = 22, padB = 36;
+        const plotW = W - padL - padR;
+        const plotH = H - padT - padB;
+        const maxRev = 1.5, minRev = 0.6;
+        const maxProf = 0.40, minProf = 0.15;
+
+        let html = '';
+        // Gridlines + Y1 (left) + Y2 (right)
+        for (let i = 0; i <= 4; i++) {
+          const y = padT + (plotH * i) / 4;
+          const revLabel = (maxRev - ((maxRev - minRev) * i) / 4).toFixed(2) + 'M';
+          const profLabel = (maxProf - ((maxProf - minProf) * i) / 4).toFixed(2) + 'M';
+          html += `<line x1="${padL}" y1="${y}" x2="${W - padR}" y2="${y}" stroke="#E7E0EE" stroke-width="1" />`;
+          html += `<text x="${padL - 8}" y="${y + 4}" text-anchor="end" font-size="11" fill="#494551" font-family="Commissioner, sans-serif">$${revLabel}</text>`;
+          html += `<text x="${W - padR + 8}" y="${y + 4}" text-anchor="start" font-size="11" fill="#15803D" font-family="Commissioner, sans-serif">$${profLabel}</text>`;
+        }
+
+        const n = quarters.length;
+        const getX = (idx) => n === 1 ? padL + plotW / 2 : padL + (plotW * idx) / (n - 1);
+        const getYRev = (v) => padT + plotH * (1 - (v - minRev) / (maxRev - minRev));
+        const getYProf = (v) => padT + plotH * (1 - (v - minProf) / (maxProf - minProf));
+
+        const revPts = quarters.map((d, i) => `${getX(i).toFixed(1)},${getYRev(d.rev).toFixed(1)}`).join(' ');
+        const profPts = quarters.map((d, i) => `${getX(i).toFixed(1)},${getYProf(d.prof).toFixed(1)}`).join(' ');
+
+        html += `<polyline fill="none" stroke="#4B3587" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" points="${revPts}" />`;
+        html += `<polyline fill="none" stroke="#15803D" stroke-width="2.5" stroke-dasharray="5 3" stroke-linecap="round" stroke-linejoin="round" points="${profPts}" />`;
+
+        quarters.forEach((d, i) => {
+          const x = getX(i);
+          const yr = getYRev(d.rev);
+          const yp = getYProf(d.prof);
+          html += `<text x="${x}" y="${H - 12}" text-anchor="middle" font-size="11" fill="#494551" font-family="Commissioner, sans-serif">${d.q}</text>`;
+          html += `<circle cx="${x}" cy="${yr}" r="4.5" fill="#FFFFFF" stroke="#4B3587" stroke-width="2.5" />`;
+          html += `<circle cx="${x}" cy="${yp}" r="4" fill="#FFFFFF" stroke="#15803D" stroke-width="2.5" />`;
+          html += `<rect x="${x - 18}" y="${padT}" width="36" height="${plotH}" fill="transparent" class="cursor-pointer" data-q="${d.q}" data-rev="${d.rev.toFixed(2)}" data-prof="${d.prof.toFixed(2)}" />`;
+        });
+
+        svg.innerHTML = html;
+
+        svg.querySelectorAll('rect[data-q]').forEach((hit) => {
+          hit.addEventListener('mouseenter', (e) => {
+            const q = hit.getAttribute('data-q');
+            const rev = hit.getAttribute('data-rev');
+            const prof = hit.getAttribute('data-prof');
+            tooltip.innerHTML = `<div class="font-semibold">${q}</div><div>Revenue: $${rev}M</div><div>Profit: +$${prof}M</div>`;
+            tooltip.classList.remove('hidden');
+            const rect = svg.getBoundingClientRect();
+            const hitRect = hit.getBoundingClientRect();
+            tooltip.style.left = Math.min(rect.width - 140, Math.max(8, hitRect.left - rect.left - 30)) + 'px';
+            tooltip.style.top = '8px';
+          });
+          hit.addEventListener('mouseleave', () => tooltip.classList.add('hidden'));
+        });
+      }
+
+      function renderRegions(regions) {
+        const container = document.getElementById('region-bars');
+        const maxVal = regions[0].amount;
+        container.innerHTML = regions.map((r) => {
+          const pct = Math.round((r.amount / maxVal) * 100);
+          return `
+            <div class="grid grid-cols-12 items-center gap-3">
+              <span class="col-span-3 font-label text-label-md text-light-on-surface text-right truncate" data-design-text-token="label-md">${r.name}</span>
+              <div class="col-span-7 bg-light-surface-container rounded-sm h-6 overflow-hidden">
+                <div class="bg-chart-2 h-full rounded-sm transition-all duration-state-change" style="width: ${pct}%"></div>
+              </div>
+              <span class="col-span-2 font-body text-body-md text-light-on-surface tabular-nums" data-design-text-token="body-md">$${r.amount.toFixed(2)}M</span>
+            </div>
+          `;
+        }).join('');
+      }
+
+      function renderDonut(channels, totalSales) {
+        const svg = document.getElementById('channel-donut-svg');
+        const legend = document.getElementById('channel-legend');
+        document.getElementById('donut-center-total').textContent = totalSales;
+
+        const cx = 90, cy = 90, r = 64, circ = 2 * Math.PI * r;
+        let offset = 0;
+        let paths = '';
+        channels.forEach((c) => {
+          const dash = (c.pct / 100) * circ;
+          paths += `<circle cx="${cx}" cy="${cy}" r="${r}" fill="none" stroke="${c.color}" stroke-width="26" stroke-dasharray="${dash.toFixed(2)} ${(circ - dash).toFixed(2)}" stroke-dashoffset="${(-offset).toFixed(2)}" transform="rotate(-90 ${cx} ${cy})" />`;
+          offset += dash;
+        });
+        svg.innerHTML = paths;
+
+        legend.innerHTML = channels.map((c) => `
+          <li class="flex items-center justify-between gap-2">
+            <span class="inline-flex items-center gap-2 font-body text-body-sm text-light-on-surface" data-design-text-token="body-sm">
+              <span class="w-3 h-3 rounded-sm shrink-0" style="background-color: ${c.color};"></span>
+              <span>${c.name}</span>
+            </span>
+            <span class="font-label text-label-sm text-light-on-surface tabular-nums shrink-0" data-design-text-token="label-sm">${c.val} (${c.pct}%)</span>
+          </li>
+        `).join('');
+      }
+
+      function updateDashboard(yearKey) {
+        const d = DATA[yearKey] || DATA.all;
+        document.getElementById('kpi-sales').textContent = d.sales;
+        document.getElementById('kpi-profit').textContent = d.profit;
+        document.getElementById('kpi-margin').textContent = d.margin;
+        document.getElementById('kpi-volume').textContent = d.volume;
+        renderTrendChart(d.quarters);
+        renderRegions(d.regions);
+        renderDonut(d.channels, d.sales);
+      }
+
+      const selectEl = document.getElementById('global-year-filter');
+      selectEl.addEventListener('change', (e) => updateDashboard(e.target.value));
+      updateDashboard('all');
+    })();
+  </script>
+
+
+</body></html>

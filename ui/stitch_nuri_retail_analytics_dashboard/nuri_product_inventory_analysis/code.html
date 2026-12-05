@@ -1,0 +1,544 @@
+<!DOCTYPE html><html lang="id"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NURI Retail Analytics — Product &amp; Inventory Analysis</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'sidebar-bg': '#4B3587',
+        'on-sidebar-bg': '#FFFFFF',
+        'filter-header': '#6650A3',
+        'on-filter-header': '#FFFFFF',
+        'canvas-bg': '#E8E6F7',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'chart-1': '#4B3587',
+        'chart-2': '#6650A3',
+        'chart-3': '#9983DA',
+        'chart-4': '#CEBDFF',
+        'chart-5': '#15803D',
+        'chart-6': '#EA580C',
+        'light-primary': '#341C6F',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#4B3587',
+        'light-on-primary-container': '#E8DDFF',
+        'light-secondary': '#62597C',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#E0D4FD',
+        'light-on-secondary-container': '#342B4B',
+        'light-tertiary': '#422900',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#603D00',
+        'light-on-tertiary-container': '#FFDDB4',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#E8E6F7',
+        'light-on-background': '#1C1B20',
+        'light-surface': '#FFFFFF',
+        'light-surface-dim': '#DED8E0',
+        'light-surface-bright': '#FDF7FF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F8F2FA',
+        'light-surface-container': '#F2ECF4',
+        'light-surface-container-high': '#ECE6EE',
+        'light-surface-container-highest': '#E6E1E8',
+        'light-on-surface': '#1C1B20',
+        'light-surface-variant': '#E7E0EE',
+        'light-on-surface-variant': '#494551',
+        'light-outline': '#7A7582',
+        'light-outline-variant': '#CAC4D2',
+        'dark-primary': '#CEBDFF',
+        'dark-on-primary': '#371F72',
+        'dark-primary-container': '#4B3587',
+        'dark-on-primary-container': '#E8DDFF',
+        'dark-secondary': '#CCC1E8',
+        'dark-on-secondary': '#342B4B',
+        'dark-secondary-container': '#4A4263',
+        'dark-on-secondary-container': '#E8DDFF',
+        'dark-tertiary': '#F2BD77',
+        'dark-on-tertiary': '#452B00',
+        'dark-tertiary-container': '#603D00',
+        'dark-on-tertiary-container': '#FFDDB4',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#141318',
+        'dark-on-background': '#E6E1E8',
+        'dark-surface': '#1C1B20',
+        'dark-surface-dim': '#141318',
+        'dark-surface-bright': '#3B383E',
+        'dark-surface-container-lowest': '#0F0D13',
+        'dark-surface-container-low': '#1C1B20',
+        'dark-surface-container': '#211F24',
+        'dark-surface-container-high': '#2B292F',
+        'dark-surface-container-highest': '#36343A',
+        'dark-on-surface': '#E6E1E8',
+        'dark-surface-variant': '#494551',
+        'dark-on-surface-variant': '#CAC4D2',
+        'dark-outline': '#948E9C',
+        'dark-outline-variant': '#494551',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '24px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Red Hat Display"', 'sans-serif'],
+        'headline': ['"Red Hat Display"', 'sans-serif'],
+        'title': ['"Commissioner"', 'sans-serif'],
+        'body': ['"Commissioner"', 'sans-serif'],
+        'label': ['"Commissioner"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-sm': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.25px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '220ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Commissioner:wght@400;500;600;700&amp;family=Red+Hat+Display:wght@600;700&amp;family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-canvas-bg text-light-on-surface font-body antialiased">
+  <div class="min-h-[1024px] flex flex-col lg:flex-row" data-stitch-vh="min-h-[1024px]===min-h-screen">
+    <!-- Persistent Left Sidebar -->
+    <aside class="w-full lg:w-56 shrink-0 bg-sidebar-bg text-on-sidebar-bg lg:min-h-[1024px] flex flex-col justify-between lg:rounded-r-xl shadow-md" data-stitch-vh="lg:min-h-[1024px]===lg:min-h-screen">
+      <div>
+        <!-- Brand Logo & Title -->
+        <div class="px-5 pt-6 pb-6 flex items-center gap-3">
+          <div class="w-10 h-10 rounded-md bg-light-surface flex items-center justify-center shrink-0 shadow-sm">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <rect x="3" y="12" width="4" height="9" rx="1" fill="#4B3587"></rect>
+              <rect x="10" y="7" width="4" height="14" rx="1" fill="#6650A3"></rect>
+              <rect x="17" y="3" width="4" height="18" rx="1" fill="#15803D"></rect>
+            </svg>
+          </div>
+          <div class="min-w-0">
+            <p class="font-headline text-headline-sm text-on-sidebar-bg leading-tight" data-design-text-token="headline-sm">NURI</p>
+            <p class="font-label text-label-sm text-light-on-primary-container" data-design-text-token="label-sm">Retail Analytics</p>
+          </div>
+        </div>
+
+        <!-- Primary Navigation Tabs -->
+        <nav aria-label="Menu Utama" class="flex lg:flex-col gap-1 pl-3 pb-4 lg:pb-0">
+          <a href="../overview/PerformanceOverview.html" class="flex items-center gap-3 px-4 py-3 rounded-l-lg text-on-sidebar-bg hover:bg-light-primary transition-colors duration-state-change font-label text-label-lg">
+            <span class="material-symbols-outlined">analytics</span>
+            <span data-design-text-token="label-lg">Overview</span>
+          </a>
+          <a href="ProductInventoryAnalysis.html" aria-current="page" class="flex items-center gap-3 px-4 py-3 rounded-l-lg bg-light-surface text-light-primary font-label text-label-lg shadow-sm">
+            <span class="material-symbols-outlined" style="font-variation-settings: &#39;FILL&#39; 1;">inventory_2</span>
+            <span data-design-text-token="label-lg">Products</span>
+          </a>
+          <a href="../customers/CustomerDemographicsBehavior.html" class="flex items-center gap-3 px-4 py-3 rounded-l-lg text-on-sidebar-bg hover:bg-light-primary transition-colors duration-state-change font-label text-label-lg">
+            <span class="material-symbols-outlined">group</span>
+            <span data-design-text-token="label-lg">Customers</span>
+          </a>
+        </nav>
+      </div>
+
+      <!-- Sidebar Footer -->
+      <div class="hidden lg:block px-5 py-5 border-t border-light-primary">
+        <p class="font-label text-label-sm text-light-on-primary-container" data-design-text-token="label-sm">OLAP Data Warehouse</p>
+        <p class="font-body text-body-sm text-on-sidebar-bg mt-0.5 tabular-nums" data-design-text-token="body-sm">Periode 2022–2025</p>
+      </div>
+    </aside>
+
+    <!-- Main Dashboard Content -->
+    <main class="flex-1 p-6 flex flex-col gap-5 min-w-0">
+      <!-- Top Header & Global Filter -->
+      <header class="flex flex-col md:flex-row md:items-center justify-between gap-4">
+        <div>
+          <h1 class="font-headline text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">Product &amp; Inventory Analysis</h1>
+          <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Detail performa kategori, tingkat retur, dan persediaan produk</p>
+        </div>
+
+        <!-- Global Filter: Rentang Waktu (2022-2025) -->
+        <!-- COMPONENT: select-native -->
+        <label class="block w-full md:w-60 rounded-md overflow-hidden border border-light-outline-variant shadow-sm bg-light-surface shrink-0" data-component-id="select-native" data-component-type="select" data-component-variant="native">
+          <span class="block bg-filter-header text-on-filter-header px-3 py-1.5 font-label text-label-md" data-design-text-token="label-md">Rentang Waktu (Tahun)</span>
+          <div class="p-2 bg-light-surface">
+            <select id="global-year-filter" class="w-full rounded-sm border border-light-outline-variant bg-light-surface text-light-on-surface font-body text-body-md py-1.5 px-2 focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+              <option value="all" selected data-design-text-token="body-md">Semua Tahun (2022–2025)</option>
+              <option value="2025" data-design-text-token="body-md">Tahun 2025</option>
+              <option value="2024" data-design-text-token="body-md">Tahun 2024</option>
+              <option value="2023" data-design-text-token="body-md">Tahun 2023</option>
+              <option value="2022" data-design-text-token="body-md">Tahun 2022</option>
+            </select>
+          </div>
+        </label>
+      </header>
+
+      <!-- Komponen 1: Metrics Cards (3 Columns) -->
+      <section aria-label="Metrik Produk dan Inventaris" class="grid grid-cols-1 md:grid-cols-3 gap-4 items-stretch">
+        <article class="bg-light-surface rounded-md border border-light-outline-variant shadow-sm overflow-hidden flex items-stretch h-full" data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated">
+          <div class="w-3 bg-sidebar-bg shrink-0"></div>
+          <div class="flex-1 p-4 flex flex-col items-center justify-center text-center gap-1">
+            <p id="kpi-top-cat" class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Electronics ($1.94M)</p>
+            <p class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Top Performing Category (Profit)</p>
+          </div>
+        </article>
+
+        <article class="bg-light-surface rounded-md border border-light-outline-variant shadow-sm overflow-hidden flex items-stretch h-full" data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated">
+          <div class="w-3 bg-sidebar-bg shrink-0"></div>
+          <div class="flex-1 p-4 flex flex-col items-center justify-center text-center gap-1">
+            <p id="kpi-return-rate" class="font-display text-display-lg-mobile text-warning tabular-nums" data-design-text-token="display-lg-mobile">6.42%</p>
+            <p class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Overall Return Rate % (Is_Returned)</p>
+          </div>
+        </article>
+
+        <article class="bg-light-surface rounded-md border border-light-outline-variant shadow-sm overflow-hidden flex items-stretch h-full" data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated">
+          <div class="w-3 bg-sidebar-bg shrink-0"></div>
+          <div class="flex-1 p-4 flex flex-col items-center justify-center text-center gap-1">
+            <p id="kpi-delivery" class="font-display text-display-lg-mobile text-light-on-surface tabular-nums" data-design-text-token="display-lg-mobile">3.4 Hari</p>
+            <p class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Average Delivery Days</p>
+          </div>
+        </article>
+      </section>
+
+      <!-- Middle Row: Komponen 2 (Heatmap) & Komponen 3 (Stacked Bar Return Analysis) -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 items-stretch">
+        <!-- Komponen 2: Profit Margin per Kategori & Kuartal (Heatmap) -->
+        <section class="lg:col-span-6 bg-light-surface rounded-md border border-light-outline-variant shadow-sm p-5 flex flex-col justify-between" data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated">
+          <div class="flex items-start justify-between gap-2 mb-4">
+            <div>
+              <h2 class="font-headline text-headline-sm text-light-primary" data-design-text-token="headline-sm">Profit Margin per Kategori &amp; Kuartal</h2>
+              <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Pivot Table Heatmap — Semakin gelap semakin tinggi margin (%)</p>
+            </div>
+            <div class="flex items-center gap-1.5 shrink-0">
+              <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">18%</span>
+              <div class="flex h-3 w-16 rounded-sm overflow-hidden border border-light-outline-variant">
+                <span class="flex-1 bg-light-secondary-container"></span>
+                <span class="flex-1 bg-chart-3"></span>
+                <span class="flex-1 bg-chart-2"></span>
+                <span class="flex-1 bg-sidebar-bg"></span>
+              </div>
+              <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">32%</span>
+            </div>
+          </div>
+
+          <div id="heatmap-grid" class="overflow-x-auto"></div>
+        </section>
+
+        <!-- Komponen 3: Analisis Retur (Stacked Bar Chart) -->
+        <section class="lg:col-span-6 bg-light-surface rounded-md border border-light-outline-variant shadow-sm p-5 flex flex-col justify-between" data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-4">
+            <div>
+              <h2 class="font-headline text-headline-sm text-light-primary" data-design-text-token="headline-sm">Analisis Retur per Kategori</h2>
+              <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Perbandingan transaksi Returned vs Not Returned</p>
+            </div>
+            <div class="flex items-center gap-3 shrink-0">
+              <span class="inline-flex items-center gap-1.5 font-label text-label-sm text-light-on-surface" data-design-text-token="label-sm">
+                <span class="w-3 h-3 rounded-sm bg-chart-2 inline-block"></span>
+                <span>Not Returned</span>
+              </span>
+              <span class="inline-flex items-center gap-1.5 font-label text-label-sm text-light-on-surface" data-design-text-token="label-sm">
+                <span class="w-3 h-3 rounded-sm bg-chart-6 inline-block"></span>
+                <span>Returned</span>
+              </span>
+            </div>
+          </div>
+
+          <div id="return-bars" class="flex flex-col gap-3 flex-1 justify-center"></div>
+        </section>
+      </div>
+
+      <!-- Komponen 4: Data Table Detail Produk (Scrollable + Sortable Headers) -->
+      <section class="bg-light-surface rounded-md border border-light-outline-variant shadow-sm p-5" data-component-id="card-action" data-component-type="card" data-component-variant="action">
+        <header class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-3">
+          <div>
+            <h2 class="font-headline text-headline-sm text-light-primary" data-design-text-token="headline-sm">Data Table Detail Produk</h2>
+            <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Klik header kolom untuk mengurutkan data produk &amp; tingkat inventaris</p>
+          </div>
+          <span class="font-label text-label-md text-light-on-surface-variant tabular-nums" data-design-text-token="label-md">8 Produk Utama</span>
+        </header>
+
+        <!-- COMPONENT: table-interactive -->
+        <div class="w-full max-h-64 overflow-y-auto overflow-x-auto bg-light-surface rounded-md border border-light-outline-variant" data-component-id="table-interactive" data-component-type="table" data-component-variant="interactive">
+          <table class="w-full text-left border-collapse">
+            <thead class="bg-light-surface-container-low border-b border-light-outline-variant sticky top-0 z-10">
+              <tr>
+                <th scope="col" aria-sort="none" data-sort-key="name" class="px-4 py-2.5 font-label text-label-md text-light-primary cursor-pointer hover:bg-light-surface-container select-none">
+                  <span class="inline-flex items-center gap-1" data-design-text-token="label-md">Nama Produk <span class="material-symbols-outlined">unfold_more</span></span>
+                </th>
+                <th scope="col" aria-sort="none" data-sort-key="category" class="px-4 py-2.5 font-label text-label-md text-light-primary cursor-pointer hover:bg-light-surface-container select-none">
+                  <span class="inline-flex items-center gap-1" data-design-text-token="label-md">Kategori <span class="material-symbols-outlined">unfold_more</span></span>
+                </th>
+                <th scope="col" aria-sort="none" data-sort-key="price" class="px-4 py-2.5 font-label text-label-md text-light-primary cursor-pointer hover:bg-light-surface-container select-none text-right">
+                  <span class="inline-flex items-center justify-end gap-1" data-design-text-token="label-md">Unit Price <span class="material-symbols-outlined">unfold_more</span></span>
+                </th>
+                <th scope="col" aria-sort="descending" data-sort-key="sales" class="px-4 py-2.5 font-label text-label-md text-light-primary cursor-pointer hover:bg-light-surface-container select-none text-right">
+                  <span class="inline-flex items-center justify-end gap-1" data-design-text-token="label-md">Sales Amount <span class="material-symbols-outlined">arrow_downward</span></span>
+                </th>
+                <th scope="col" aria-sort="none" data-sort-key="inventory" class="px-4 py-2.5 font-label text-label-md text-light-primary cursor-pointer hover:bg-light-surface-container select-none text-right">
+                  <span class="inline-flex items-center justify-end gap-1" data-design-text-token="label-md">Inventory Level <span class="material-symbols-outlined">unfold_more</span></span>
+                </th>
+              </tr>
+            </thead>
+            <tbody id="product-table-body" class="divide-y divide-light-outline-variant"></tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script>
+    (function () {
+      const YEAR_DATA = {
+        all: {
+          topCat: 'Electronics ($1.94M)', returnRate: '6.42%', delivery: '3.4 Hari',
+          heatmap: [
+            { cat: 'Electronics', vals: [28.4, 29.1, 30.2, 31.8] },
+            { cat: 'Furniture', vals: [21.2, 22.0, 21.8, 23.4] },
+            { cat: 'Office Supplies', vals: [25.6, 26.2, 26.9, 27.5] },
+            { cat: 'Home & Living', vals: [22.8, 23.5, 24.1, 25.0] },
+            { cat: 'Apparel', vals: [18.9, 19.4, 20.1, 21.2] }
+          ],
+          returns: [
+            { cat: 'Electronics', notRet: 4820, ret: 390 },
+            { cat: 'Furniture', notRet: 3180, ret: 265 },
+            { cat: 'Office Supplies', notRet: 3640, ret: 155 },
+            { cat: 'Home & Living', notRet: 2890, ret: 180 },
+            { cat: 'Apparel', notRet: 2315, ret: 165 }
+          ]
+        },
+        '2025': {
+          topCat: 'Electronics ($0.54M)', returnRate: '5.91%', delivery: '3.1 Hari',
+          heatmap: [
+            { cat: 'Electronics', vals: [29.8, 30.4, 31.1, 32.2] },
+            { cat: 'Furniture', vals: [22.4, 22.8, 23.1, 24.0] },
+            { cat: 'Office Supplies', vals: [26.8, 27.1, 27.6, 28.1] },
+            { cat: 'Home & Living', vals: [23.9, 24.2, 24.8, 25.6] },
+            { cat: 'Apparel', vals: [19.8, 20.3, 20.9, 21.7] }
+          ],
+          returns: [
+            { cat: 'Electronics', notRet: 1310, ret: 94 },
+            { cat: 'Furniture', notRet: 860, ret: 62 },
+            { cat: 'Office Supplies', notRet: 980, ret: 39 },
+            { cat: 'Home & Living', notRet: 790, ret: 46 },
+            { cat: 'Apparel', notRet: 595, ret: 44 }
+          ]
+        },
+        '2024': {
+          topCat: 'Electronics ($0.51M)', returnRate: '6.25%', delivery: '3.3 Hari',
+          heatmap: [
+            { cat: 'Electronics', vals: [28.9, 29.5, 30.4, 31.5] },
+            { cat: 'Furniture', vals: [21.6, 22.1, 22.4, 23.2] },
+            { cat: 'Office Supplies', vals: [26.0, 26.4, 27.0, 27.4] },
+            { cat: 'Home & Living', vals: [23.1, 23.6, 24.0, 24.9] },
+            { cat: 'Apparel', vals: [19.2, 19.6, 20.2, 21.1] }
+          ],
+          returns: [
+            { cat: 'Electronics', notRet: 1260, ret: 98 },
+            { cat: 'Furniture', notRet: 825, ret: 68 },
+            { cat: 'Office Supplies', notRet: 945, ret: 41 },
+            { cat: 'Home & Living', notRet: 750, ret: 45 },
+            { cat: 'Apparel', notRet: 617, ret: 41 }
+          ]
+        },
+        '2023': {
+          topCat: 'Electronics ($0.47M)', returnRate: '6.68%', delivery: '3.5 Hari',
+          heatmap: [
+            { cat: 'Electronics', vals: [27.9, 28.6, 29.7, 30.8] },
+            { cat: 'Furniture', vals: [20.8, 21.4, 21.7, 22.6] },
+            { cat: 'Office Supplies', vals: [25.1, 25.8, 26.2, 26.9] },
+            { cat: 'Home & Living', vals: [22.2, 22.9, 23.5, 24.3] },
+            { cat: 'Apparel', vals: [18.5, 19.0, 19.7, 20.6] }
+          ],
+          returns: [
+            { cat: 'Electronics', notRet: 1170, ret: 102 },
+            { cat: 'Furniture', notRet: 775, ret: 70 },
+            { cat: 'Office Supplies', notRet: 880, ret: 38 },
+            { cat: 'Home & Living', notRet: 700, ret: 44 },
+            { cat: 'Apparel', notRet: 561, ret: 40 }
+          ]
+        },
+        '2022': {
+          topCat: 'Electronics ($0.42M)', returnRate: '6.94%', delivery: '3.8 Hari',
+          heatmap: [
+            { cat: 'Electronics', vals: [27.0, 27.8, 28.9, 30.1] },
+            { cat: 'Furniture', vals: [20.1, 20.9, 21.2, 22.0] },
+            { cat: 'Office Supplies', vals: [24.4, 25.0, 25.6, 26.2] },
+            { cat: 'Home & Living', vals: [21.5, 22.1, 22.8, 23.6] },
+            { cat: 'Apparel', vals: [17.9, 18.4, 19.0, 19.9] }
+          ],
+          returns: [
+            { cat: 'Electronics', notRet: 1080, ret: 96 },
+            { cat: 'Furniture', notRet: 720, ret: 65 },
+            { cat: 'Office Supplies', notRet: 835, ret: 37 },
+            { cat: 'Home & Living', notRet: 650, ret: 45 },
+            { cat: 'Apparel', notRet: 542, ret: 40 }
+          ]
+        }
+      };
+
+      const PRODUCTS = [
+        { name: 'UltraWide Monitor 34"', category: 'Electronics', price: 649, sales: 892400, inventory: 142 },
+        { name: 'Ergonomic Mesh Chair', category: 'Furniture', price: 389, sales: 741200, inventory: 88 },
+        { name: 'Wireless ANC Headphones', category: 'Electronics', price: 299, sales: 684900, inventory: 215 },
+        { name: 'Standing Desk Oak 160cm', category: 'Furniture', price: 540, sales: 612800, inventory: 54 },
+        { name: 'Smart Laser Printer Pro', category: 'Office Supplies', price: 420, sales: 518300, inventory: 67 },
+        { name: 'Air Purifier HEPA H13', category: 'Home & Living', price: 245, sales: 469500, inventory: 194 },
+        { name: 'Mechanical Keyboard Tactile', category: 'Electronics', price: 159, sales: 394200, inventory: 310 },
+        { name: 'Merino Knit Blazer', category: 'Apparel', price: 185, sales: 318600, inventory: 126 }
+      ];
+
+      let sortKey = 'sales';
+      let sortDir = 'desc';
+
+      function heatColorClass(val) {
+        if (val >= 29) return 'bg-sidebar-bg text-on-sidebar-bg';
+        if (val >= 25) return 'bg-chart-2 text-on-filter-header';
+        if (val >= 22) return 'bg-chart-3 text-light-on-surface';
+        return 'bg-light-secondary-container text-light-on-secondary-container';
+      }
+
+      function renderHeatmap(rows) {
+        const container = document.getElementById('heatmap-grid');
+        let html = '<table class="w-full border-separate border-spacing-1.5">';
+        html += '<thead><tr><th class="text-left font-label text-label-md text-light-on-surface-variant pb-1">Kategori</th>';
+        ['Q1', 'Q2', 'Q3', 'Q4'].forEach((q) => {
+          html += `<th class="text-center font-label text-label-md text-light-on-surface-variant pb-1">${q}</th>`;
+        });
+        html += '</tr></thead><tbody>';
+        rows.forEach((r) => {
+          html += `<tr><td class="font-label text-label-md text-light-on-surface pr-2 whitespace-nowrap">${r.cat}</td>`;
+          r.vals.forEach((v) => {
+            html += `<td class="rounded-sm py-2 px-2 text-center font-label text-label-md tabular-nums ${heatColorClass(v)}">${v.toFixed(1)}%</td>`;
+          });
+          html += '</tr>';
+        });
+        html += '</tbody></table>';
+        container.innerHTML = html;
+      }
+
+      function renderReturns(rows) {
+        const container = document.getElementById('return-bars');
+        const maxTotal = Math.max(...rows.map((r) => r.notRet + r.ret));
+        container.innerHTML = rows.map((r) => {
+          const total = r.notRet + r.ret;
+          const notRetPct = ((r.notRet / maxTotal) * 100).toFixed(1);
+          const retPct = ((r.ret / maxTotal) * 100).toFixed(1);
+          const retRate = ((r.ret / total) * 100).toFixed(1);
+          return `
+            <div class="grid grid-cols-12 items-center gap-3">
+              <span class="col-span-3 font-label text-label-md text-light-on-surface truncate">${r.cat}</span>
+              <div class="col-span-6 bg-light-surface-container rounded-sm h-6 flex overflow-hidden">
+                <div class="bg-chart-2 h-full" style="width: ${notRetPct}%" title="Not Returned: ${r.notRet}"></div>
+                <div class="bg-chart-6 h-full" style="width: ${retPct}%" title="Returned: ${r.ret}"></div>
+              </div>
+              <span class="col-span-3 font-body text-body-sm text-light-on-surface-variant text-right tabular-nums">${total.toLocaleString()} (${retRate}% ret)</span>
+            </div>
+          `;
+        }).join('');
+      }
+
+      function renderTable() {
+        const sorted = [...PRODUCTS].sort((a, b) => {
+          const av = a[sortKey], bv = b[sortKey];
+          if (typeof av === 'string') return sortDir === 'asc' ? av.localeCompare(bv) : bv.localeCompare(av);
+          return sortDir === 'asc' ? av - bv : bv - av;
+        });
+
+        const tbody = document.getElementById('product-table-body');
+        tbody.innerHTML = sorted.map((p) => `
+          <tr class="hover:bg-light-surface-container-low transition-colors duration-state-change">
+            <td class="px-4 py-2.5 font-body text-body-md text-light-on-surface" data-design-text-token="body-md">${p.name}</td>
+            <td class="px-4 py-2.5 font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">${p.category}</td>
+            <td class="px-4 py-2.5 font-body text-body-md text-light-on-surface text-right tabular-nums" data-design-text-token="body-md">$${p.price.toLocaleString()}</td>
+            <td class="px-4 py-2.5 font-label text-label-md text-light-on-surface text-right tabular-nums" data-design-text-token="label-md">$${p.sales.toLocaleString()}</td>
+            <td class="px-4 py-2.5 font-body text-body-md text-light-on-surface text-right tabular-nums" data-design-text-token="body-md">${p.inventory} unit</td>
+          </tr>
+        `).join('');
+      }
+
+      document.querySelectorAll('th[data-sort-key]').forEach((th) => {
+        th.addEventListener('click', () => {
+          const key = th.getAttribute('data-sort-key');
+          if (sortKey === key) {
+            sortDir = sortDir === 'asc' ? 'desc' : 'asc';
+          } else {
+            sortKey = key;
+            sortDir = typeof PRODUCTS[0][key] === 'string' ? 'asc' : 'desc';
+          }
+          document.querySelectorAll('th[data-sort-key]').forEach((header) => {
+            header.setAttribute('aria-sort', 'none');
+            const icon = header.querySelector('.material-symbols-outlined');
+            if (icon) icon.textContent = 'unfold_more';
+          });
+          th.setAttribute('aria-sort', sortDir === 'asc' ? 'ascending' : 'descending');
+          const activeIcon = th.querySelector('.material-symbols-outlined');
+          if (activeIcon) activeIcon.textContent = sortDir === 'asc' ? 'arrow_upward' : 'arrow_downward';
+          renderTable();
+        });
+      });
+
+      function updateView(yearKey) {
+        const d = YEAR_DATA[yearKey] || YEAR_DATA.all;
+        document.getElementById('kpi-top-cat').textContent = d.topCat;
+        document.getElementById('kpi-return-rate').textContent = d.returnRate;
+        document.getElementById('kpi-delivery').textContent = d.delivery;
+        renderHeatmap(d.heatmap);
+        renderReturns(d.returns);
+      }
+
+      document.getElementById('global-year-filter').addEventListener('change', (e) => updateView(e.target.value));
+      updateView('all');
+      renderTable();
+    })();
+  </script>
+
+
+</body></html>
