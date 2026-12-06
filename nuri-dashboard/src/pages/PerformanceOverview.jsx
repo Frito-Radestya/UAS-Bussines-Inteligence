@@ -14,6 +14,7 @@ import {
   Pie,
 } from 'recharts';
 import KpiCard from '../components/KpiCard';
+import CountryFlag, { getRegionMeta } from '../components/CountryFlag';
 import { OVERVIEW_DATA } from '../data/analyticsData';
 
 function TrendTooltip({ active, payload, label }) {
@@ -34,13 +35,41 @@ function TrendTooltip({ active, payload, label }) {
 function RegionTooltip({ active, payload }) {
   if (!active || !payload || !payload.length) return null;
   const r = payload[0].payload;
+  const meta = getRegionMeta(r.name);
   return (
     <div className="bg-light-primary text-light-on-primary rounded-sm px-3 py-2 shadow-md font-body text-body-sm tabular-nums">
-      <div className="font-semibold">{r.name}</div>
+      <div className="font-semibold flex items-center gap-2 mb-0.5">
+        <CountryFlag code={meta.code} width={18} height={12} className="shrink-0" />
+        <span>
+          {r.name}
+          {meta.country ? ` (${meta.country})` : ''}
+        </span>
+      </div>
       <div>Sales: ${r.amount.toFixed(3)}M</div>
       <div className="text-success-container">Profit: +${r.profit.toFixed(3)}M</div>
       <div className="text-light-on-primary-container">Margin: {r.margin.toFixed(2)}%</div>
     </div>
+  );
+}
+
+function RegionYAxisTick({ x, y, payload }) {
+  const name = payload.value;
+  const meta = getRegionMeta(name);
+  return (
+    <g transform={`translate(${x},${y})`}>
+      <CountryFlag code={meta.code} width={18} height={12} x={-124} y={-6} />
+      <text
+        x={-100}
+        y={4}
+        textAnchor="start"
+        fill="#1C1B20"
+        fontSize={12}
+        fontWeight={600}
+        fontFamily="Commissioner, sans-serif"
+      >
+        {name}
+      </text>
+    </g>
   );
 }
 
@@ -175,8 +204,8 @@ export default function PerformanceOverview({ selectedYear }) {
                 <YAxis
                   type="category"
                   dataKey="name"
-                  width={98}
-                  tick={{ fill: '#1C1B20', fontSize: 12, fontWeight: 600, fontFamily: 'Commissioner, sans-serif' }}
+                  width={132}
+                  tick={<RegionYAxisTick />}
                   axisLine={false}
                   tickLine={false}
                 />

@@ -1,6 +1,7 @@
 node_modules/
 nuri-dashboard/node_modules/
 nuri-dashboard/dist/
+nuri-dashboard/.vite/
 dist/
 *.log
 npm-debug.log*
